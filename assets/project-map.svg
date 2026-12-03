@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">KernelGhost project map</title>
+  <desc id="desc">A four-layer map of programming language, operating system, Linux deployment, and edge projects.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1422"/><stop offset="1" stop-color="#14263C"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5DD9BD"/><stop offset="1" stop-color="#6DA8FF"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="42" y="48" fill="#8FA8C3" font-size="13" letter-spacing="3">THE WORK, AT A GLANCE</text>
+    <path d="M72 160H1128" stroke="url(#line)" stroke-width="2" opacity=".58"/>
+    <g>
+      <rect x="40" y="86" width="250" height="145" rx="13" fill="#142A40" stroke="#59D7BD" stroke-opacity=".75"/>
+      <circle cx="72" cy="120" r="13" fill="#59D7BD" fill-opacity=".16" stroke="#59D7BD"/>
+      <text x="72" y="124" fill="#7CE7D0" font-size="11" text-anchor="middle">01</text>
+      <text x="96" y="125" fill="#A9C1D9" font-size="11" letter-spacing="1.5">LANGUAGE &amp; TOOLS</text>
+      <text x="62" y="169" fill="#F4F7FB" font-size="24" font-weight="700">Tell Code</text>
+      <text x="62" y="198" fill="#96AEC8" font-size="13">Syntax · Runtime · Compiler</text>
+    </g>
+    <g>
+      <rect x="340" y="86" width="250" height="145" rx="13" fill="#142A40" stroke="#6AA8FF" stroke-opacity=".75"/>
+      <circle cx="372" cy="120" r="13" fill="#6AA8FF" fill-opacity=".16" stroke="#6AA8FF"/>
+      <text x="372" y="124" fill="#A9CAFF" font-size="11" text-anchor="middle">02</text>
+      <text x="396" y="125" fill="#A9C1D9" font-size="11" letter-spacing="1.5">OS &amp; DESKTOP</text>
+      <text x="362" y="169" fill="#F4F7FB" font-size="24" font-weight="700">SZH / BrainOS</text>
+      <text x="362" y="198" fill="#96AEC8" font-size="13">Kernel · Userspace · Qt / QML</text>
+    </g>
+    <g>
+      <rect x="640" y="86" width="250" height="145" rx="13" fill="#142A40" stroke="#B19BFF" stroke-opacity=".75"/>
+      <circle cx="672" cy="120" r="13" fill="#B19BFF" fill-opacity=".16" stroke="#B19BFF"/>
+      <text x="672" y="124" fill="#C9BAFF" font-size="11" text-anchor="middle">03</text>
+      <text x="696" y="125" fill="#A9C1D9" font-size="11" letter-spacing="1.5">LINUX DEPLOYMENT</text>
+      <text x="662" y="169" fill="#F4F7FB" font-size="24" font-weight="700">uDroid / Kernel</text>
+      <text x="662" y="198" fill="#96AEC8" font-size="13">ARM64 · Images · Termux:X11</text>
+    </g>
+    <g>
+      <rect x="940" y="86" width="220" height="145" rx="13" fill="#142A40" stroke="#F1B56B" stroke-opacity=".75"/>
+      <circle cx="972" cy="120" r="13" fill="#F1B56B" fill-opacity=".16" stroke="#F1B56B"/>
+      <text x="972" y="124" fill="#FFD09A" font-size="11" text-anchor="middle">04</text>
+      <text x="996" y="125" fill="#A9C1D9" font-size="11" letter-spacing="1.5">EDGE SYSTEMS</text>
+      <text x="962" y="169" fill="#F4F7FB" font-size="24" font-weight="700">CarFramework</text>
+      <text x="962" y="198" fill="#96AEC8" font-size="13">Raspberry Pi · Arduino</text>
+    </g>
+    <g fill="#78DCCB"><circle cx="315" cy="160" r="4"/><circle cx="615" cy="160" r="4"/><circle cx="915" cy="160" r="4"/></g>
+    <text x="42" y="270" fill="#6F8BA8" font-size="11" letter-spacing="1.8">ONE COMMON THREAD: UNDERSTANDING THE STACK, NOT JUST THE SURFACE.</text>
+  </g>
+</svg>
