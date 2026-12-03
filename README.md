@@ -1,118 +1,98 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:173B63,100:2563EB&height=220&section=header&text=KernelGhost&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Systems%20%7C%20Linux%20%7C%20Developer%20Tools&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="KernelGhost — Systems, Linux, Developer Tools">
-
-<p>
-  <a href="https://github.com/KernelGhost-gif?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
-  </a>
-  <a href="https://github.com/KernelGhost-gif?tab=followers">
-    <img src="https://img.shields.io/github/followers/KernelGhost-gif?style=for-the-badge&logo=github&label=Followers&color=0F766E" alt="GitHub followers">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=KernelGhost-gif&style=for-the-badge&color=475569&label=PROFILE+VIEWS" alt="Profile views">
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="KernelGhost — building below the surface" width="100%">
 </p>
 
-### I like building software from the ground up.
-
-*From programming languages and command-line tools to Linux systems and desktop environments.*
-
-</div>
+<p align="center">
+  <strong>Independent developer</strong> &nbsp;·&nbsp; Systems &nbsp;·&nbsp; Linux &nbsp;·&nbsp; Programming languages
+  <br>
+  <a href="https://github.com/KernelGhost-gif?tab=repositories">Explore the repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KernelGhost-gif?tab=projects">Project board</a>
+</p>
 
 ---
 
-## About
+## The short version
 
-I'm an independent developer interested in how software works beneath the surface. I enjoy exploring the layers between source code and hardware—building tools, experimenting with operating systems, and connecting software components into something useful.
+I like working on the parts of software that usually sit behind the interface: language runtimes, operating systems, Linux userspaces, build systems, and the tools that connect them.
 
-Most of my work revolves around **systems programming, Linux, language runtimes, developer tooling, and desktop software**. I learn by building, testing, breaking things, and improving them.
+My projects range from **designing a programming language** to **assembling Linux environments**, building a **Qt desktop shell**, and experimenting with **hardware-connected software**. The common thread is understanding how the pieces fit together—and making them work together.
 
-## What I'm working on
+## The workbench
 
-- **Programming languages:** Designing Tell, a readable programming language with its own native runtime and developer tools.
-- **Operating systems:** Developing SZH, a lightweight Linux environment built around the kernel, Toybox, and a minimal userspace.
-- **Desktop environments:** Building BrainOS Desktop, a Qt/QML desktop shell with Linux integration.
-- **Linux on Android:** Working on ARM64 Linux desktop image builds and Termux:X11 integration.
-- **Automation and embedded systems:** Experimenting with Raspberry Pi, Arduino, camera streaming, and control software.
+<p align="center">
+  <img src="assets/project-map.svg" alt="A map of the KernelGhost project areas" width="100%">
+</p>
 
-## Featured projects
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/Tell-Code">Tell Code</a></h3>
-      <p>A programming language designed to make everyday code read more like clear instructions—without giving up real programming-language structure.</p>
-      <p><sub>Go · Language Runtime · CLI · Compiler Experiments</sub></p>
+      <h3><a href="https://github.com/KernelGhost-gif/Tell-Code">01 / Tell Code</a></h3>
+      <p>A programming language built around readable, sentence-shaped syntax—with a real parser, runtime, CLI, tests, and compiler experiments.</p>
+      <p><sub><strong>Go</strong> · Language design · Runtime · Tooling</sub></p>
+      <a href="https://github.com/KernelGhost-gif/Tell-Code">
+        <img src="https://raw.githubusercontent.com/KernelGhost-gif/Tell-Code/main/assets/tell-clips/intro.gif" alt="Tell Code introduction" width="100%">
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/szh">SZH — Toybox Linux</a></h3>
-      <p>A lightweight Linux environment combining a custom userspace, Toybox utilities, a Linux kernel, and foundations for a graphical desktop.</p>
-      <p><sub>C · Linux · Toybox · musl · Wayland</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KernelGhost-gif/szh">02 / SZH — Toybox Linux</a></h3>
+      <p>A lightweight Linux system built around the kernel, Toybox utilities, a minimal userspace, and the foundations for a graphical environment.</p>
+      <p><sub><strong>C</strong> · Linux kernel · Toybox · musl · QEMU</sub></p>
       <h3><a href="https://github.com/KernelGhost-gif/brainos-desktop">BrainOS Desktop</a></h3>
-      <p>A Qt 6 and QML desktop shell with application windows, a dock, system panels, utilities, and integration with the SZH environment.</p>
-      <p><sub>C++ · Qt 6 · QML · Linux</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/udroid-download">uDroid Download</a></h3>
-      <p>Linux image-building work focused on ARM64 desktop environments, automated provisioning, and running Linux desktops through Termux:X11.</p>
-      <p><sub>Shell · Ubuntu · Debian · Android · CI</sub></p>
+      <p>A Qt 6 / QML desktop shell with windows, a dock, system panels, built-in utilities, and integration with the SZH environment.</p>
+      <p><sub><strong>C++</strong> · Qt 6 · QML · Wayland</sub></p>
+      <p align="right">
+        <img src="https://raw.githubusercontent.com/KernelGhost-gif/brainos-desktop/main/kit/brainos-qt/qml/assets/brainos-mark.svg" alt="BrainOS mark" width="54">
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/CarFramework">CarFramework</a></h3>
-      <p>A connected-car experiment linking a Raspberry Pi camera sender with a remote viewer and an optional Arduino controller bridge.</p>
-      <p><sub>Python · Raspberry Pi · Arduino · Computer Vision</sub></p>
+      <h3><a href="https://github.com/KernelGhost-gif/udroid-download">03 / uDroid Download</a></h3>
+      <p>Build tooling for ARM64 Linux desktop images, with Ubuntu and Debian variants and workflows for running Linux desktops through Termux:X11.</p>
+      <p><sub><strong>Shell</strong> · Linux image builds · ARM64 · CI</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/linux">Linux Kernel Tree</a></h3>
-      <p>A personal Linux kernel source-tree fork, kept in sync with upstream development.</p>
-      <p><sub>C · Linux Kernel · Git</sub></p>
+      <h3><a href="https://github.com/KernelGhost-gif/CarFramework">04 / CarFramework</a></h3>
+      <p>A connected-car experiment joining a Raspberry Pi camera sender, a remote viewer, computer-vision features, and an optional Arduino controller bridge.</p>
+      <p><sub><strong>Python</strong> · Raspberry Pi · Arduino · Computer vision</sub></p>
     </td>
   </tr>
 </table>
 
-## Technology
+### Other work
+
+- **[Linux kernel fork](https://github.com/KernelGhost-gif/linux)** — a personal kernel source tree, tracked against upstream Linux.
+- **[BrainOS](https://github.com/KernelGhost-gif/BrainOS)** — the broader idea behind a desktop-focused operating system combining a familiar UI, application compatibility, and Linux development tools.
+- **[uDroid Wiki](https://github.com/KernelGhost-gif/udroid-wiki)** — documentation for the uDroid ecosystem.
+
+## Tools I reach for
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/QML-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="QML">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell">
+  <img src="https://img.shields.io/badge/Qt%20%2F%20QML-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt and QML">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827" alt="Linux">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
-## GitHub activity
+I care about reproducible builds, useful diagnostics, and tests that exercise the actual system. A successful compile is a start; booting it and checking what really works is the interesting part.
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="KernelGhost GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Most used programming languages">
-</div>
+## Follow the work
 
-<div align="center">
-  <img width="72%" src="https://github-readme-activity-graph.vercel.app/graph?username=KernelGhost-gif&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph">
-</div>
+Most of the experiments, source code, build notes, and ongoing changes live in the public repositories.
 
----
+<p align="center">
+  <a href="https://github.com/KernelGhost-gif?tab=repositories">
+    <img src="https://img.shields.io/badge/Browse%20all%20projects-111827?style=for-the-badge&logo=github&logoColor=white" alt="Browse all projects">
+  </a>
+</p>
 
-## Collaboration
-
-Interested in **systems programming, programming languages, Linux, desktop environments, and developer tools**? Explore the repositories, open an issue, or contribute to a project.
-
-<div align="center">
-
-<a href="https://github.com/KernelGhost-gif?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20the%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore the code">
-</a>
-
-<br><br>
-
-<sub>Build. Experiment. Understand. Improve.</sub>
-
-</div>
+<p align="center">
+  <sub>Build it. Boot it. Break it. Understand it.</sub>
+</p>
