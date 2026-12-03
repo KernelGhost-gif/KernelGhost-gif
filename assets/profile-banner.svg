@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
+  <title id="title">KernelGhost — building below the surface</title>
+  <desc id="desc">A dark technical banner showing interconnected layers for programming languages, operating systems, Linux and embedded systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset=".55" stop-color="#101D32"/>
+      <stop offset="1" stop-color="#142B45"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62E6C7"/>
+      <stop offset="1" stop-color="#65A9FF"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#357CC7" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#357CC7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#A8C4E8" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#A8C4E8" fill-opacity=".16"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="430" rx="22" fill="url(#bg)"/>
+  <rect width="1440" height="430" rx="22" fill="url(#grid)"/>
+  <circle cx="1160" cy="215" r="390" fill="url(#glow)"/>
+  <path d="M0 365H1440" stroke="#9BB9D8" stroke-opacity=".12"/>
+  <path d="M800 0V430" stroke="#9BB9D8" stroke-opacity=".10"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="86" y="92" fill="#75E4CF" font-size="15" letter-spacing="4">KERNELGHOST <tspan fill="#7792B2">/ INDEPENDENT BUILDER</tspan></text>
+    <rect x="86" y="124" width="54" height="4" rx="2" fill="url(#accent)"/>
+    <text x="82" y="209" fill="#F4F7FB" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">BUILDING BELOW</text>
+    <text x="82" y="282" fill="#F4F7FB" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">THE <tspan fill="url(#accent)">SURFACE.</tspan></text>
+    <text x="88" y="333" fill="#A9BCD2" font-size="17" letter-spacing="1.5">LANGUAGES  ·  LINUX  ·  SYSTEMS  ·  DEVELOPER TOOLS</text>
+    <text x="88" y="384" fill="#7088A4" font-size="12" letter-spacing="2">DESIGN IT  /  BUILD IT  /  TEST IT  /  UNDERSTAND IT</text>
+  </g>
+  <g transform="translate(900 72)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <circle cx="220" cy="142" r="145" fill="none" stroke="#74DCC7" stroke-opacity=".20" stroke-width="1.5"/>
+    <circle cx="220" cy="142" r="112" fill="none" stroke="#77A9E8" stroke-opacity=".24" stroke-dasharray="5 9"/>
+    <path d="M220 8V276M86 142H354M125 47L315 237M315 47L125 237" stroke="#88A9CA" stroke-opacity=".15"/>
+    <path d="M220 142L110 63M220 142L337 75M220 142L338 213M220 142L103 224" stroke="url(#accent)" stroke-opacity=".62" stroke-width="1.6"/>
+    <rect x="159" y="108" width="122" height="68" rx="12" fill="#142944" stroke="#73DCC8" stroke-opacity=".75"/>
+    <text x="220" y="135" text-anchor="middle" fill="#F3F8FE" font-size="13" letter-spacing="2">KERNEL</text>
+    <text x="220" y="156" text-anchor="middle" fill="#79DCCB" font-size="10" letter-spacing="2">LAB</text>
+    <g fill="#152B45" stroke="#6FBEDB" stroke-width="1.3">
+      <rect x="57" y="40" width="106" height="42" rx="8"/>
+      <rect x="286" y="52" width="106" height="42" rx="8"/>
+      <rect x="288" y="193" width="106" height="42" rx="8"/>
+      <rect x="52" y="203" width="112" height="42" rx="8"/>
+    </g>
+    <g fill="#C3D9EE" font-size="10" letter-spacing="1.2" text-anchor="middle">
+      <text x="110" y="66">LANGUAGES</text>
+      <text x="339" y="78">LINUX</text>
+      <text x="341" y="219">DESKTOP</text>
+      <text x="108" y="229">EDGE / IOT</text>
+    </g>
+    <g fill="#75E4CF">
+      <circle cx="220" cy="8" r="3"/><circle cx="354" cy="142" r="3"/><circle cx="86" cy="142" r="3"/><circle cx="220" cy="276" r="3"/>
+    </g>
+  </g>
+</svg>
