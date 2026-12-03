@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img" aria-labelledby="title desc">
+  <title id="title">KernelGhost selected projects</title>
+  <desc id="desc">Four equal project cards for Tell Code, SZH Toybox Linux, BrainOS Desktop, and uDroid Linux on Android, each with a custom technical illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080F1A"/><stop offset="1" stop-color="#101E30"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#76F0D1"/><stop offset="1" stop-color="#2EAFA9"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8BC5FF"/><stop offset="1" stop-color="#477FE0"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D4B8FF"/><stop offset="1" stop-color="#8A71E8"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD99D"/><stop offset="1" stop-color="#D99651"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9DB7D4" stroke-opacity=".035"/><circle cx="0" cy="0" r="1" fill="#9DB7D4" fill-opacity=".10"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity=".24"/></filter>
+  </defs>
+  <rect width="1440" height="880" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="880" rx="24" fill="url(#grid)"/>
+  <circle cx="1270" cy="110" r="300" fill="#3D79C7" opacity=".055"/>
+  <circle cx="130" cy="810" r="260" fill="#38BCA6" opacity=".04"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="58" y="66" fill="#7EDFCB" font-size="14" font-weight="700" letter-spacing="3.4">SELECTED WORK</text>
+    <text x="58" y="108" fill="#F2F6FC" font-size="27" font-weight="700" letter-spacing="-.3">Four areas. One obsession: understanding the whole stack.</text>
+    <text x="1380" y="65" fill="#7187A2" font-size="12" text-anchor="end" letter-spacing="2">01 — 04  /  PROJECT INDEX</text>
+
+    <g transform="translate(48 145)" filter="url(#shadow)">
+      <rect width="660" height="332" rx="18" fill="#111E2D" stroke="#365A61" stroke-opacity=".8"/><rect width="4" height="332" rx="2" fill="url(#mint)"/>
+      <text x="30" y="43" fill="#79E4CB" font-size="12" font-weight="700" letter-spacing="2">01  /  LANGUAGE DESIGN</text>
+      <text x="30" y="98" fill="#F4F7FB" font-size="36" font-weight="700" letter-spacing="-1.1">Tell Code</text>
+      <text x="30" y="139" fill="#B6C5D7" font-size="17">Readable syntax.</text><text x="30" y="164" fill="#B6C5D7" font-size="17">A real language underneath.</text>
+      <text x="30" y="282" fill="#7B9AAB" font-size="12" font-weight="600" letter-spacing="1.2">GO  ·  PARSER  ·  RUNTIME  ·  TOOLING</text>
+      <g transform="translate(330 62)">
+        <rect width="292" height="214" rx="12" fill="#091321" stroke="#426A70" stroke-opacity=".8"/><path d="M0 37H292" stroke="#36515E"/>
+        <circle cx="18" cy="18" r="4" fill="#F48C91"/><circle cx="33" cy="18" r="4" fill="#E8C779"/><circle cx="48" cy="18" r="4" fill="#75D9B7"/>
+        <text x="70" y="22" fill="#6F8A9D" font-size="10" letter-spacing="1">hello.tell</text>
+        <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">
+          <text x="18" y="65" fill="#668094">01</text><text x="43" y="65" fill="#80DCC7">Let</text><text x="67" y="65" fill="#DCE8F2"> developer be</text><text x="155" y="65" fill="#EBCB91"> "Ada".</text>
+          <text x="18" y="91" fill="#668094">02</text><text x="43" y="91" fill="#80DCC7">Let</text><text x="67" y="91" fill="#DCE8F2"> project be</text><text x="139" y="91" fill="#EBCB91"> "useful".</text>
+          <text x="18" y="117" fill="#668094">03</text><text x="43" y="117" fill="#80DCC7">Say</text><text x="67" y="117" fill="#EBCB91"> "Hello, {developer}."</text>
+        </g>
+        <rect x="16" y="145" width="260" height="52" rx="7" fill="#132B36" stroke="#326A68" stroke-opacity=".7"/>
+        <text x="28" y="166" fill="#76DDC6" font-size="9" font-weight="700" letter-spacing="1.4">OUTPUT</text><text x="28" y="185" fill="#E0EEF1" font-size="13">Hello, Ada.</text>
+      </g>
+    </g>
+
+    <g transform="translate(732 145)" filter="url(#shadow)">
+      <rect width="660" height="332" rx="18" fill="#111E2D" stroke="#3B587F" stroke-opacity=".85"/><rect width="4" height="332" rx="2" fill="url(#blue)"/>
+      <text x="30" y="43" fill="#91BEFF" font-size="12" font-weight="700" letter-spacing="2">02  /  OPERATING SYSTEMS</text>
+      <text x="30" y="98" fill="#F4F7FB" font-size="36" font-weight="700" letter-spacing="-1.1">SZH</text>
+      <text x="30" y="139" fill="#B6C5D7" font-size="17">A minimal Linux system,</text><text x="30" y="164" fill="#B6C5D7" font-size="17">assembled layer by layer.</text>
+      <text x="30" y="282" fill="#7F9AB9" font-size="12" font-weight="600" letter-spacing="1.1">KERNEL  ·  TOYBOX  ·  MUSL  ·  WAYLAND</text>
+      <g transform="translate(330 62)">
+        <rect width="292" height="214" rx="12" fill="#081321" stroke="#405F84" stroke-opacity=".9"/><path d="M0 37H292" stroke="#304B69"/>
+        <circle cx="18" cy="18" r="4" fill="#F48C91"/><circle cx="33" cy="18" r="4" fill="#E8C779"/><circle cx="48" cy="18" r="4" fill="#75D9B7"/>
+        <text x="70" y="22" fill="#7791AE" font-size="10" letter-spacing="1">szh / boot.log</text>
+        <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">
+          <text x="18" y="66" fill="#72B9FF">[ OK ]</text><text x="66" y="66" fill="#D6E2EF"> kernel initialized</text>
+          <text x="18" y="92" fill="#72B9FF">[ OK ]</text><text x="66" y="92" fill="#D6E2EF"> root filesystem mounted</text>
+          <text x="18" y="118" fill="#72B9FF">[ OK ]</text><text x="66" y="118" fill="#D6E2EF"> Toybox userspace ready</text>
+          <text x="18" y="144" fill="#72B9FF">[ OK ]</text><text x="66" y="144" fill="#D6E2EF"> init sequence complete</text>
+        </g>
+        <rect x="16" y="163" width="260" height="34" rx="7" fill="#132B43" stroke="#436A99" stroke-opacity=".65"/>
+        <text x="29" y="185" fill="#9BC9FF" font-family="ui-monospace, monospace" font-size="12">root@szh:~# <tspan fill="#E7F0F9">_</tspan></text>
+      </g>
+    </g>
+
+    <g transform="translate(48 505)" filter="url(#shadow)">
+      <rect width="660" height="332" rx="18" fill="#111E2D" stroke="#62558A" stroke-opacity=".85"/><rect width="4" height="332" rx="2" fill="url(#violet)"/>
+      <text x="30" y="43" fill="#C8B2FF" font-size="12" font-weight="700" letter-spacing="2">03  /  DESKTOP ENVIRONMENT</text>
+      <text x="30" y="98" fill="#F4F7FB" font-size="34" font-weight="700" letter-spacing="-1.1">BrainOS Desktop</text>
+      <text x="30" y="139" fill="#B6C5D7" font-size="17">A Qt / QML Wayland shell</text><text x="30" y="164" fill="#B6C5D7" font-size="17">with its own system tools.</text>
+      <text x="30" y="282" fill="#9A8FBC" font-size="12" font-weight="600" letter-spacing="1.1">C++  ·  QT 6  ·  QML  ·  LINUX</text>
+      <g transform="translate(330 62)">
+        <rect x="14" y="0" width="264" height="174" rx="12" fill="#0B1423" stroke="#7164A0" stroke-opacity=".85"/>
+        <rect x="22" y="9" width="248" height="22" rx="6" fill="#202B42"/>
+        <circle cx="36" cy="20" r="3" fill="#E8A6B5"/><circle cx="47" cy="20" r="3" fill="#E8D18B"/><circle cx="58" cy="20" r="3" fill="#9BDBBF"/>
+        <rect x="34" y="44" width="72" height="116" rx="7" fill="#172A42" stroke="#3D5476"/><rect x="44" y="56" width="52" height="42" rx="5" fill="#283D5C"/>
+        <path d="M50 88L63 72L75 82L89 64" fill="none" stroke="#9AC5FF" stroke-width="2"/>
+        <rect x="118" y="44" width="140" height="54" rx="7" fill="#182A40" stroke="#3D5476"/><text x="130" y="65" fill="#DDE6F4" font-size="10">System overview</text>
+        <rect x="130" y="75" width="82" height="5" rx="2" fill="#8E7DE1"/>
+        <rect x="118" y="108" width="140" height="52" rx="7" fill="#182A40" stroke="#3D5476"/>
+        <rect x="132" y="121" width="24" height="24" rx="6" fill="#4A477A"/><rect x="164" y="121" width="24" height="24" rx="6" fill="#335B72"/><rect x="196" y="121" width="24" height="24" rx="6" fill="#665182"/>
+        <rect x="76" y="181" width="140" height="24" rx="8" fill="#293A58" stroke="#6C6199"/>
+        <circle cx="94" cy="193" r="4" fill="#C5B5FF"/><circle cx="113" cy="193" r="4" fill="#9CC4FF"/><circle cx="132" cy="193" r="4" fill="#9DDFC9"/><circle cx="151" cy="193" r="4" fill="#F2C58A"/>
+      </g>
+    </g>
+
+    <g transform="translate(732 505)" filter="url(#shadow)">
+      <rect width="660" height="332" rx="18" fill="#111E2D" stroke="#765E43" stroke-opacity=".85"/><rect width="4" height="332" rx="2" fill="url(#amber)"/>
+      <text x="30" y="43" fill="#F0C58F" font-size="12" font-weight="700" letter-spacing="2">04  /  LINUX ON ANDROID</text>
+      <text x="30" y="98" fill="#F4F7FB" font-size="36" font-weight="700" letter-spacing="-1.1">uDroid</text>
+      <text x="30" y="139" fill="#B6C5D7" font-size="17">ARM64 Linux desktops</text><text x="30" y="164" fill="#B6C5D7" font-size="17">built for Termux:X11.</text>
+      <text x="30" y="282" fill="#B99B78" font-size="12" font-weight="600" letter-spacing="1.1">UBUNTU  ·  DEBIAN  ·  ARM64  ·  ANDROID</text>
+      <g transform="translate(330 55)">
+        <rect x="74" y="0" width="142" height="222" rx="22" fill="#07111D" stroke="#D0A56E" stroke-width="2"/>
+        <rect x="82" y="17" width="126" height="190" rx="13" fill="#14283A"/><rect x="124" y="8" width="42" height="4" rx="2" fill="#8D9AA9"/><circle cx="145" cy="216" r="4" fill="#7E8D9E"/>
+        <circle cx="145" cy="57" r="28" fill="#2B5A4F"/><path d="M129 55L145 41L161 55L145 70Z" fill="#91D5B6"/>
+        <text x="145" y="101" fill="#E6F0F2" font-size="12" font-weight="700" text-anchor="middle">Linux session</text>
+        <rect x="98" y="116" width="94" height="56" rx="7" fill="#071522" stroke="#517A78"/>
+        <text x="108" y="135" fill="#8FE0C1" font-family="ui-monospace, monospace" font-size="8">$ start-desktop</text>
+        <text x="108" y="150" fill="#C2D8D7" font-family="ui-monospace, monospace" font-size="8">ARM64 ready</text><text x="108" y="163" fill="#C2D8D7" font-family="ui-monospace, monospace" font-size="8">Termux:X11</text>
+        <rect x="105" y="181" width="80" height="5" rx="2" fill="#4F8174"/>
+      </g>
+    </g>
+  </g>
+</svg>
