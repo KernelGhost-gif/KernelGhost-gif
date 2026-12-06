@@ -3,8 +3,8 @@ name: Waka Readme
 on:
   workflow_dispatch:
   schedule:
-    # Daily at 05:30 IST (00:00 UTC)
-    - cron: "0 0 * * *"
+    # Every 5 minutes
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
