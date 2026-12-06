@@ -45,17 +45,14 @@ jobs:
           python3 - <<'PY'
           import os
           import pathlib
-          import re
-
           readme = pathlib.Path("README.md")
           content = readme.read_text(encoding="utf-8")
-          updated, count = re.subn(
-              r"(streak-black\\.svg)(?:\\?v=[^\\"\\s)]*)?",
-              lambda match: f"{match.group(1)}?v={os.environ['RUN_ID']}",
-              content,
-          )
-          if count != 1:
-              raise SystemExit(f"Expected exactly one streak image reference, found {count}")
+          marker = "streak-black.svg"
+          if content.count(marker) != 1:
+              raise SystemExit("Expected exactly one streak image reference")
+          start = content.index(marker) + len(marker)
+          end = content.index('"', start)
+          updated = content[:start] + f"?v={os.environ['RUN_ID']}" + content[end:]
           readme.write_text(updated, encoding="utf-8")
           PY
 
