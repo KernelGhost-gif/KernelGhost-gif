@@ -50,6 +50,20 @@ I like understanding how the layers fit—not just making a demo appear on scree
 - Repeatable Linux builds, initramfs generation, and boot testing across SZH and BrainOS.
 - ARM64 Linux desktop images and Android-based desktop workflows.
 
+## Coding activity
+
+<!--START_SECTION:waka-->
+
+```txt
+From: 05 December 2026 - To: 05 December 2026
+
+Total Time: 0 secs
+
+No activity tracked
+```
+
+<!--END_SECTION:waka-->
+
 ## Toolbox
 <h3 align="left"><b>Languages and Tools:</b></h3>
 
@@ -57,7 +71,7 @@ I like understanding how the layers fit—not just making a demo appear on scree
 
 **Systems and tools:** Linux · Qt 6 / QML · Wayland · Git · GitHub Actions · QEMU · Termux:X11
 
-<p align="center"><a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=kernelghost-gif&theme=dark&hide_border=true" alt="GitHub Streak" /></a></p>
+<p align="center"><a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=kernelghost-gif&theme=dark&background=000000&border=000000&stroke=292929&ring=E0A458&fire=E0A458&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=B8B8B8&dates=888888&hide_border=true" alt="GitHub Streak" /></a></p>
 
 ---
 
