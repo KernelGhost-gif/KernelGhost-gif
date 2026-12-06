@@ -16,6 +16,9 @@
 ---
 
 ## What I work on
+<a href="https://github.com/KernelGhost-gif">
+  <img src="https://terminal-identity-opal.vercel.app/api?name=KernelGhost-gif&username=kernelghost-gif&role=linux+developer&tagline=Building+tiny+tools+with+taste.&status=available+for+cool+internet+projects&command=npx+terminal-identity&theme=amber%2Fsolar&avatar=KG&pattern=grid&width=980&height=auto&showLangs=on&langCount=6&barStyle=blocks&langStyle=icons&iconSize=lg&motion=boot" width="100%" alt="Terminal identity card" />
+</a>
 
 I build software close to the metal: programming-language runtimes, Linux userspaces, operating-system tooling, desktop environments, and the build systems that bring them together.
 
