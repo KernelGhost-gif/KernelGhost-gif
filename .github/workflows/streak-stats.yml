@@ -2,31 +2,31 @@ name: Update streak stats
 
 on:
   schedule:
-    - cron: "0 3 * * *" # Run every day at 03:00
+    - cron: "0 3 * * *" # Run every day at 03:00 UTC
   push:
     paths:
-      - ".github/workflows/streak-stats.yml" # Run any time this file is modified
-  workflow_dispatch: # Run manually from the Actions tab
+      - ".github/workflows/streak-stats.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
     steps:
       - uses: actions/checkout@v7
 
-      - name: Generate streak stats
+      - name: Generate black streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=default&disable_animations=true
-          path: profile/streak.svg
+          options: 'user=${{ github.repository_owner }}&theme=dark&background=000000&border=242424&stroke=242424&ring=E0A458&fire=E0A458&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A6A6A6&dates=A6A6A6&hide_border=true&disable_animations=true'
+          path: profile/streak-black.svg
 
       - name: Commit streak stats
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
-          git commit -m "Update streak stats" || exit 0
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/streak-black.svg
+          git commit -m "Update black streak stats" || exit 0
           git push
