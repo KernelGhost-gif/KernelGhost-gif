@@ -71,7 +71,7 @@ No activity tracked
 
 **Systems and tools:** Linux · Qt 6 / QML · Wayland · Git · GitHub Actions · QEMU · Termux:X11
 
-<p align="center"><a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=kernelghost-gif&theme=dark&hide_border=true" alt="GitHub Streak" /></a></p>
+<p align="center"><a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com/?user=kernelghost-gif&theme=black&hide_border=true" alt="GitHub Streak" /></a></p>
 
 ---
 
