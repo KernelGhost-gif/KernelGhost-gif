@@ -50,6 +50,11 @@ I like understanding how the layers fit—not just making a demo appear on scree
 - Repeatable Linux builds, initramfs generation, and boot testing across SZH and BrainOS.
 - ARM64 Linux desktop images and Android-based desktop workflows.
 
+## Coding activity
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
 ## Toolbox
 <h3 align="left"><b>Languages and Tools:</b></h3>
 
