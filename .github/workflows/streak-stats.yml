@@ -1,11 +1,20 @@
 name: Update streak stats
 
 on:
+  # Five-minute backup refresh. Offset from :00 to reduce scheduler congestion.
   schedule:
-    - cron: "*/5 * * * *" # Run every 5 minutes
+    - cron: "2-59/5 * * * *"
+
+  # Refresh for every push made directly to the profile repository.
   push:
-    paths:
-      - ".github/workflows/streak-stats.yml"
+    branches:
+      - main
+
+  # Allow other repositories to notify this profile repository after a contribution.
+  repository_dispatch:
+    types:
+      - refresh-profile-stats
+
   workflow_dispatch:
 
 permissions:
@@ -13,20 +22,47 @@ permissions:
 
 jobs:
   build:
+    # Prevent the workflow's own generated commit from triggering an infinite loop.
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Generate black streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: 'user=${{ github.repository_owner }}&theme=dark&background=000000&border=242424&stroke=242424&ring=E0A458&fire=E0A458&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A6A6A6&dates=A6A6A6&hide_border=true&disable_animations=true'
+          options: 'user=${{ github.repository_owner }}&theme=dark&background=000000&border=242424&stroke=242424&ring=E0A458&fire=E0A458&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A6A6A6&dates=A6A6A6&hide_border=true&disable_animations=true&timezone=Asia%2FKolkata'
           path: profile/streak-black.svg
+          # Add STREAK_STATS_TOKEN in repository secrets to include private contributions.
+          token: ${{ secrets.STREAK_STATS_TOKEN }}
 
-      - name: Commit streak stats
+      - name: Bust GitHub's cached README image URL
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import pathlib
+          import re
+
+          readme = pathlib.Path("README.md")
+          content = readme.read_text(encoding="utf-8")
+          updated, count = re.subn(
+              r"(streak-black\\.svg)(?:\\?v=[^\\"\\s)]*)?",
+              lambda match: f"{match.group(1)}?v={os.environ['RUN_ID']}",
+              content,
+          )
+          if count != 1:
+              raise SystemExit(f"Expected exactly one streak image reference, found {count}")
+          readme.write_text(updated, encoding="utf-8")
+          PY
+
+      - name: Commit refreshed stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/streak-black.svg
-          git commit -m "Update black streak stats" || exit 0
+          git add profile/streak-black.svg README.md
+          git commit -m "chore: refresh profile contribution stats"
           git push
