@@ -9,6 +9,9 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "README.md"
+      - "profile/streak-black.svg"
 
   # Allow other repositories to notify this profile repository after a contribution.
   repository_dispatch:
@@ -19,6 +22,11 @@ on:
 
 permissions:
   contents: write
+
+# WakaTime also writes README.md; serialize both writers under the same lock.
+concurrency:
+  group: profile-stats-main-write
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -62,4 +70,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/streak-black.svg README.md
           git commit -m "chore: refresh profile contribution stats"
-          git push
+          # Rebase onto the latest main in case a human or another integration
+          # pushed while this job was generating the card.
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
