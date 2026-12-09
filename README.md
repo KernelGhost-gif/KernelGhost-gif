@@ -1,4 +1,3 @@
-
 <!-- Profile README for KernelGhost-gif -->
 
 <p align="center">
@@ -6,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Systems · Linux · Programming languages · Developer tools</strong>
+  <strong>Systems · Linux · Language runtimes · Developer tools</strong>
   <br>
   <a href="https://github.com/KernelGhost-gif?tab=repositories">Explore repositories</a>
   &nbsp;·&nbsp;
@@ -15,14 +14,11 @@
 
 ---
 
-## What I work on
-<a href="https://github.com/KernelGhost-gif">
-  <img src="https://terminal-identity-opal.vercel.app/api?name=KernelGhost-gif&username=kernelghost-gif&role=linux+developer&tagline=Building+tiny+tools+with+taste.&status=available+for+cool+internet+projects&command=npx+terminal-identity&theme=amber%2Fsolar&avatar=KG&pattern=grid&width=980&height=auto&showLangs=on&langCount=6&barStyle=blocks&langStyle=icons&iconSize=lg&motion=boot" width="100%" alt="Terminal identity card" />
-</a>
+## About
 
-I build software close to the metal: programming-language runtimes, Linux userspaces, operating-system tooling, desktop environments, and the build systems that bring them together.
+I build software close to the metal: programming-language runtimes, Linux userspaces, operating-system tooling, desktop environments, and the systems that bring them together.
 
-I like understanding how the layers fit—not just making a demo appear on screen. That means reading source, writing tools, automating builds, and testing what actually runs.
+My work tends to span the full stack—from source code and build pipelines to bootable images and working desktop sessions. I value reproducible builds, inspectable systems, and testing what actually runs.
 
 ## Selected projects
 
@@ -32,9 +28,9 @@ I like understanding how the layers fit—not just making a demo appear on scree
 
 **[01 · Tell Code](https://github.com/KernelGhost-gif/Tell-Code)** — A sentence-shaped programming language with a standalone Go runtime, parser, CLI, tests, and experiments in bytecode and native compilation.
 
-**[02 · SZH — Toybox Linux](https://github.com/KernelGhost-gif/szh)** — A minimal Linux system combining the Linux kernel, Toybox utilities, a musl-based userspace, startup configuration, and a Wayland foundation.
+**[02 · SZH — Toybox Linux](https://github.com/KernelGhost-gif/szh)** — A minimal Linux system combining the kernel, Toybox utilities, a musl-based userspace, startup configuration, and a Wayland foundation.
 
-**[03 · BrainOS Desktop](https://github.com/KernelGhost-gif/brainos-desktop)** — A Qt 6 / QML Wayland desktop shell with windows, dock, system panels, built-in utilities, and integration tooling for the SZH environment.
+**[03 · BrainOS Desktop](https://github.com/KernelGhost-gif/brainos-desktop)** — A Qt 6 / QML Wayland desktop shell with windows, a dock, system panels, built-in utilities, and integration tooling for SZH.
 
 **[04 · uDroid Download](https://github.com/KernelGhost-gif/udroid-download)** — Build tooling for ARM64 Ubuntu and Debian desktop images, including GNOME and Plasma workflows designed for Termux:X11.
 
@@ -46,32 +42,25 @@ I like understanding how the layers fit—not just making a demo appear on scree
 
 ## Current focus
 
-- Language tooling and runtime development in Tell.
+- Language tooling, runtime development, and compiler experiments in Tell Code.
 - Repeatable Linux builds, initramfs generation, and boot testing across SZH and BrainOS.
 - ARM64 Linux desktop images and Android-based desktop workflows.
 
-## Coding activity
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 05 December 2026 - To: 08 December 2026
-
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
 ## Toolbox
-<h3 align="left"><b>Languages and Tools:</b></h3>
 
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+**Languages:** Go · C · C++ · Python · Kotlin · JavaScript
 
-**Systems and tools:** Linux · Qt 6 / QML · Wayland · Git · GitHub Actions · QEMU · Termux:X11
+**Systems:** Linux · musl · Toybox · QEMU · initramfs · Wayland
 
-<p align="center"><a href="https://git.io/streak-stats"><img src="./profile/streak-black.svg?v=48273091994" alt="GitHub Streak" /></a></p>
+**Desktop and devices:** Qt 6 · QML · Termux:X11 · Raspberry Pi · Arduino
+
+**Workflow:** Git · GitHub Actions · CI · build automation · testing
+
+## GitHub activity
+
+<p align="center">
+  <img src="profile/streak-black.svg?v=48273091994" alt="GitHub contribution streak statistics" width="495">
+</p>
 
 ---
 
