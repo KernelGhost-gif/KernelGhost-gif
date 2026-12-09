@@ -55,7 +55,7 @@ I like understanding how the layers fit—not just making a demo appear on scree
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 December 2026 - To: 07 December 2026
+From: 05 December 2026 - To: 08 December 2026
 
 Total Time: 0 secs
 
