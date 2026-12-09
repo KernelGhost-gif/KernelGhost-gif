@@ -10,6 +10,9 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "README.md"
+      - "profile/streak-black.svg"
   repository_dispatch:
     types:
       - refresh-profile-stats
@@ -18,6 +21,12 @@ on:
 
 permissions:
   contents: write
+
+# Both profile-stat workflows write to README.md. Share one lock so their
+# commits cannot race and reject each other as non-fast-forward.
+concurrency:
+  group: profile-stats-main-write
+  cancel-in-progress: false
 
 jobs:
   update-readme:
