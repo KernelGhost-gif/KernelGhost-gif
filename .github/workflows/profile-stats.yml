@@ -5,12 +5,7 @@ on:
   schedule:
     - cron: "4-59/5 * * * *"
 
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - ".github/workflows/**"
-
+  # stats.yml relays contribution events as repository_dispatch.
   repository_dispatch:
     types:
       - refresh-profile-stats
