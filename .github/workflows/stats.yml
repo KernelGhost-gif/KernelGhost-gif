@@ -1,0 +1,29 @@
+name: Refresh Profile Statistics
+
+on:
+  push:
+  pull_request:
+    types: [opened, closed]
+  issues:
+    types: [opened]
+  pull_request_review:
+    types: [submitted]
+
+jobs:
+  dispatch:
+    if: github.event_name != 'pull_request' || github.event.action == 'opened' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.PROFILE_STATS_TOKEN }}
+          script: |
+            await github.rest.repos.createDispatchEvent({
+              owner: "KernelGhost-gif",
+              repo: "KernelGhost-gif",
+              event_type: "refresh-profile-stats",
+              client_payload: {
+                repository: context.repo.full_name,
+                event: context.eventName
+              }
+            });
