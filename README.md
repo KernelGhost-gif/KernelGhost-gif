@@ -65,9 +65,7 @@ My work tends to span the full stack—from source code and build pipelines to b
 ---
 
 <p align="center">
-  <a href="https://github.com/KernelGhost-gif?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20THE%20CODE-17283B?style=for-the-badge&logo=github&logoColor=white" alt="Explore the code">
-  </a>
+  <a href="https://github.com/KernelGhost-gif?tab=repositories"><strong>Explore the code</strong></a>
   <br><br>
   <sub>Build it. Boot it. Break it. Understand it.</sub>
 </p>
