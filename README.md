@@ -59,7 +59,7 @@ My work tends to span the full stack—from source code and build pipelines to b
 ## GitHub activity
 
 <p align="center">
-  <img src="profile/streak-black.svg?v=50007822989" alt="GitHub contribution streak statistics" width="495">
+  <img src="profile/streak-black.svg?v=50083567324" alt="GitHub contribution streak statistics" width="495">
 </p>
 
 ---
