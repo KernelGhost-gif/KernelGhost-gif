@@ -3,99 +3,160 @@
   "projects": [
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "actions",
+        "state": "failure",
+        "updated_at": "2026-12-18T16:36:22Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50339866846",
+        "workflow": ".github/workflows/xray.yml"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-09T14:24:04Z",
+        "message": "docs: render animated graphical README section demos",
+        "sha": "6a10003962f9e23bb57dd6100ece729b3dff90db",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/6a10003962f9e23bb57dd6100ece729b3dff90db"
+      },
       "name": "Tell Code",
-      "release": null,
+      "release": {
+        "name": "v0.3.8",
+        "published_at": "2026-11-18T16:25:43Z",
+        "tag": "v0.3.8",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/releases/tag/v0.3.8"
+      },
       "repo": "KernelGhost-gif/Tell-Code",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/Tell-Code",
       "visibility": "public"
     },
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-11-01T13:16:47Z",
+        "url": "https://github.com/KernelGhost-gif/szh/actions/runs/41310301809",
+        "workflow": "Move Linux Distro to Repository Root"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-11-27T09:30:40Z",
+        "message": "Add one-time GitHub profile repository bootstrap",
+        "sha": "0214fcc7ae18e6ca8333fcc797f29b818a938f02",
+        "url": "https://github.com/KernelGhost-gif/szh/commit/0214fcc7ae18e6ca8333fcc797f29b818a938f02"
+      },
       "name": "SZH",
       "release": null,
       "repo": "KernelGhost-gif/szh",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/szh",
       "visibility": "public"
     },
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-11-16T14:39:41Z",
+        "url": "https://github.com/KernelGhost-gif/brainos-desktop/actions/runs/43887643288",
+        "workflow": "BrainOS Desktop CI"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-11-16T14:37:12Z",
+        "message": "fix: include Noble Mesa Gallium runtime for software rendering",
+        "sha": "b67c52c1917284647bdb1d30fb73c47e0c07fbd2",
+        "url": "https://github.com/KernelGhost-gif/brainos-desktop/commit/b67c52c1917284647bdb1d30fb73c47e0c07fbd2"
+      },
       "name": "BrainOS Desktop",
       "release": null,
       "repo": "KernelGhost-gif/brainos-desktop",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/brainos-desktop",
       "visibility": "public"
     },
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "actions",
+        "state": "failure",
+        "updated_at": "2026-11-19T14:12:41Z",
+        "url": "https://github.com/KernelGhost-gif/udroid-download/actions/runs/44538764714",
+        "workflow": "Build and Release"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-11-20T09:45:12Z",
+        "message": "Delete .github/workflows/build-and-release.yml",
+        "sha": "5826ad60effbd1e28b957c67860649c767a37beb",
+        "url": "https://github.com/KernelGhost-gif/udroid-download/commit/5826ad60effbd1e28b957c67860649c767a37beb"
+      },
       "name": "uDroid Download",
       "release": null,
       "repo": "KernelGhost-gif/udroid-download",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/udroid-download",
       "visibility": "public"
     },
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "commit-status",
+        "state": "no_signal",
+        "updated_at": null,
+        "url": null,
+        "workflow": "Commit status"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "master",
+      "last_commit": {
+        "date": "2026-11-14T07:27:07Z",
+        "message": "Merge branch 'Neonwave175:master' into master",
+        "sha": "2b006052ad7e0cb92e4402ec4a7e62b2f8da5dcc",
+        "url": "https://github.com/KernelGhost-gif/CarFramework/commit/2b006052ad7e0cb92e4402ec4a7e62b2f8da5dcc"
+      },
       "name": "CarFramework",
       "release": null,
       "repo": "KernelGhost-gif/CarFramework",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/CarFramework",
       "visibility": "public"
     },
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "commit-status",
+        "state": "no_signal",
+        "updated_at": null,
+        "url": null,
+        "workflow": "Commit status"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "master",
+      "last_commit": {
+        "date": "2026-12-14T16:15:40Z",
+        "message": "Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost",
+        "sha": "741be8d29b7ed4f9410ff8e70589e93b816f150a",
+        "url": "https://github.com/KernelGhost-gif/linux/commit/741be8d29b7ed4f9410ff8e70589e93b816f150a"
+      },
       "name": "Linux Kernel",
       "release": null,
       "repo": "KernelGhost-gif/linux",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/linux",
       "visibility": "public"
     },
     {
       "ci": {
-        "source": "none",
-        "state": "unknown"
+        "source": "commit-status",
+        "state": "no_signal",
+        "updated_at": null,
+        "url": null,
+        "workflow": "Commit status"
       },
-      "default_branch": "unknown",
-      "last_commit": null,
+      "default_branch": "wiki-main",
+      "last_commit": {
+        "date": "2026-12-03T13:42:33Z",
+        "message": "Update ubuntu-25.04.md with GNOME command",
+        "sha": "5bfe54e1af0d8450242e627bf5bb19b5988324ba",
+        "url": "https://github.com/KernelGhost-gif/udroid-wiki/commit/5bfe54e1af0d8450242e627bf5bb19b5988324ba"
+      },
       "name": "uDroid Wiki",
       "release": null,
       "repo": "KernelGhost-gif/udroid-wiki",
-      "source_state": "unknown",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/udroid-wiki",
       "visibility": "public"
     }

@@ -47,8 +47,8 @@ My work spans source code, build pipelines, bootable images, and working desktop
 A compact, automatically compiled view of public engineering evidence across the projects above. It reports the latest default-branch CI result, latest commit date, latest published release, and the freshness of the source data.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=56db4066bfeb">
-  <img src="profile/engineering-pulse-dark.svg?v=56db4066bfeb" alt="Engineering proof ledger showing CI outcomes, latest commits, releases, and source freshness across public projects" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=3df9e9239d41">
+  <img src="profile/engineering-pulse-dark.svg?v=3df9e9239d41" alt="Engineering proof ledger showing CI outcomes, latest commits, releases, and source freshness across public projects" width="100%">
 </picture>
 
 **How to read it:** PASS / FAIL / RUNNING describe the latest visible default-branch workflow run, not a code-quality score. NO SIGNAL means no verifiable CI status was exposed by GitHub. CACHED means the API was unavailable and the last successful observation is being retained; UNKNOWN means no trustworthy observation exists yet. A missing release is reported as “NO RELEASE”, not inferred from tags.
