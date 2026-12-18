@@ -50,9 +50,9 @@ def validate_svg(path: Path) -> None:
                     fail(f"{path}: unexpected XML namespace")
             elif re.search(r"https?://|javascript:|data:", value, re.IGNORECASE):
                 fail(f"{path}: external or executable reference in SVG")
-            if "url(" in value and not re.search(r"url\\(#[A-Za-z0-9_.-]+\\)", value):
+            if "url(" in value and not re.search(r"url\(#[A-Za-z0-9_.-]+\)", value):
                 fail(f"{path}: non-local SVG resource reference")
-            if local_attribute == "style" and re.search(r"@import|expression\\s*\\(|javascript:", value, re.IGNORECASE):
+            if local_attribute == "style" and re.search(r"@import|expression\s*\(|javascript:", value, re.IGNORECASE):
                 fail(f"{path}: unsafe SVG style value")
     if tags < 10:
         fail(f"{path}: unexpectedly small SVG")
