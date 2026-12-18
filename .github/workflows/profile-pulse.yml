@@ -1,0 +1,79 @@
+name: Compile Engineering Proof Ledger
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-pulse.yml"
+      - "profile/projects.json"
+      - "scripts/**"
+      - "tests/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engineering-proof-ledger-main
+  cancel-in-progress: false
+
+jobs:
+  compile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Collect public repository evidence
+        run: python3 scripts/collect_pulse.py
+
+      - name: Render dark and light profile assets
+        run: python3 scripts/render_pulse.py --input profile/pulse-data.json --output-dir profile --readme README.md
+
+      - name: Exercise the fixture renderer
+        run: |
+          python3 scripts/render_pulse.py --input tests/fixtures/pulse.json --output-dir "$RUNNER_TEMP/pulse-fixture" --no-readme
+          test -s "$RUNNER_TEMP/pulse-fixture/engineering-pulse-dark.svg"
+          test -s "$RUNNER_TEMP/pulse-fixture/engineering-pulse-light.svg"
+
+      - name: Validate generated files and workflow policy
+        run: python3 scripts/validate_pulse.py
+
+      - name: Run deterministic tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Commit only changed evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/cache.json profile/pulse-data.json profile/engineering-pulse-dark.svg profile/engineering-pulse-light.svg README.md
+          if git diff --cached --quiet; then
+            echo "Evidence is unchanged; skipping commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh engineering proof ledger"
+          git push origin HEAD:main
+
+      - name: Package complete profile repository
+        if: github.event_name == 'push'
+        run: |
+          zip -q -r "$RUNNER_TEMP/KernelGhost-gif-main.zip" . -x "./.git/*" "./.git"
+          test -s "$RUNNER_TEMP/KernelGhost-gif-main.zip"
+
+      - name: Upload repository archive
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: KernelGhost-gif-main
+          path: ${{ runner.temp }}/KernelGhost-gif-main.zip
+          if-no-files-found: error
+          retention-days: 5
+          compression-level: 1

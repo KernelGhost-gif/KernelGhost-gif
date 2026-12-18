@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "owner": "KernelGhost-gif",
+  "projects": [
+    {
+      "name": "Tell Code",
+      "repo": "KernelGhost-gif/Tell-Code",
+      "url": "https://github.com/KernelGhost-gif/Tell-Code",
+      "visibility": "public",
+      "default_branch": "main",
+      "source_state": "live",
+      "last_commit": {
+        "sha": "6a10003962f9e23bb57dd6100ece729b3dff90db",
+        "date": "2026-12-18T16:36:22Z",
+        "message": "test: fixture build",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/6a10003962f9e23bb57dd6100ece729b3dff90db"
+      },
+      "ci": {
+        "state": "failure",
+        "workflow": "Build and Test",
+        "updated_at": "2026-12-18T16:36:22Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50339866846",
+        "source": "actions"
+      },
+      "release": {
+        "tag": "v1.2.0",
+        "name": "Fixture release",
+        "published_at": "2026-12-01T10:00:00Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/releases/tag/v1.2.0"
+      }
+    },
+    {
+      "name": "SZH",
+      "repo": "KernelGhost-gif/szh",
+      "url": "https://github.com/KernelGhost-gif/szh",
+      "visibility": "public",
+      "default_branch": "main",
+      "source_state": "live",
+      "last_commit": {
+        "sha": "1234567890abcdef1234567890abcdef12345678",
+        "date": "2026-12-17T08:30:00Z",
+        "message": "test: fixture success",
+        "url": "https://github.com/KernelGhost-gif/szh/commit/1234567890abcdef1234567890abcdef12345678"
+      },
+      "ci": {
+        "state": "success",
+        "workflow": "Build and boot validation",
+        "updated_at": "2026-12-17T08:40:00Z",
+        "url": "https://github.com/KernelGhost-gif/szh/actions",
+        "source": "actions"
+      },
+      "release": null
+    },
+    {
+      "name": "BrainOS Desktop",
+      "repo": "KernelGhost-gif/brainos-desktop",
+      "url": "https://github.com/KernelGhost-gif/brainos-desktop",
+      "visibility": "public",
+      "default_branch": "main",
+      "source_state": "cached",
+      "last_commit": {
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "date": "2026-12-12T12:00:00Z",
+        "message": "test: cached snapshot",
+        "url": "https://github.com/KernelGhost-gif/brainos-desktop"
+      },
+      "ci": {
+        "state": "running",
+        "workflow": "Desktop integration",
+        "updated_at": "2026-12-12T12:01:00Z",
+        "url": "https://github.com/KernelGhost-gif/brainos-desktop/actions",
+        "source": "actions"
+      },
+      "release": {
+        "tag": "v0.3.0",
+        "name": "Desktop preview",
+        "published_at": "2026-11-30T12:00:00Z",
+        "url": "https://github.com/KernelGhost-gif/brainos-desktop/releases/tag/v0.3.0"
+      }
+    },
+    {
+      "name": "uDroid Download",
+      "repo": "KernelGhost-gif/udroid-download",
+      "url": "https://github.com/KernelGhost-gif/udroid-download",
+      "visibility": "public",
+      "default_branch": "main",
+      "source_state": "live",
+      "last_commit": null,
+      "ci": {
+        "state": "no_signal",
+        "workflow": "Commit status",
+        "updated_at": null,
+        "url": null,
+        "source": "commit-status"
+      },
+      "release": null
+    },
+    {
+      "name": "CarFramework",
+      "repo": "KernelGhost-gif/CarFramework",
+      "url": "https://github.com/KernelGhost-gif/CarFramework",
+      "visibility": "public",
+      "default_branch": "main",
+      "source_state": "unknown",
+      "last_commit": null,
+      "ci": {
+        "state": "unknown",
+        "workflow": "No verified run",
+        "updated_at": null,
+        "url": null,
+        "source": "none"
+      },
+      "release": null
+    }
+  ]
+}

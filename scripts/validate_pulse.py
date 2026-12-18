@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Validate profile data, GitHub-safe SVG output, workflow hardening, and README wiring."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SVG_NS = "{http://www.w3.org/2000/svg}"
+FORBIDDEN_TAGS = {"script", "foreignObject", "iframe", "object", "embed", "image", "use"}
+ALLOWED_TAGS = {"svg", "title", "desc", "rect", "text", "tspan", "path", "line", "circle"}
+
+
+def fail(message: str) -> None:
+    raise SystemExit(f"VALIDATION FAILED: {message}")
+
+
+def validate_svg(path: Path) -> None:
+    try:
+        tree = ET.parse(path)
+    except (ET.ParseError, OSError) as error:
+        fail(f"{path}: invalid XML: {error}")
+    root = tree.getroot()
+    if root.tag != SVG_NS + "svg":
+        fail(f"{path}: root element is not SVG")
+    if not root.get("viewBox") or root.get("role") != "img":
+        fail(f"{path}: missing viewBox or accessible image role")
+    tags = 0
+    for node in root.iter():
+        local_name = node.tag.rsplit("}", 1)[-1]
+        tags += 1
+        if local_name in FORBIDDEN_TAGS or local_name not in ALLOWED_TAGS:
+            fail(f"{path}: unsupported or unsafe SVG element {local_name!r}")
+        if local_name == "title" and not (node.text or "").strip():
+            fail(f"{path}: empty SVG title")
+        if local_name == "desc" and not (node.text or "").strip():
+            fail(f"{path}: empty SVG description")
+        for attribute, value in node.attrib.items():
+            local_attribute = attribute.rsplit("}", 1)[-1].lower()
+            if local_attribute.startswith("on") or local_attribute in {"href", "style"}:
+                fail(f"{path}: unsafe SVG attribute {attribute!r}")
+            if "http://" in value or "https://" in value or "javascript:" in value.lower():
+                fail(f"{path}: external or executable reference in SVG")
+    if tags < 10:
+        fail(f"{path}: unexpectedly small SVG")
+
+
+def validate_workflow(root: Path) -> None:
+    workflow_dir = root / ".github" / "workflows"
+    workflows = sorted(workflow_dir.glob("*.yml")) + sorted(workflow_dir.glob("*.yaml"))
+    if [path.name for path in workflows] != ["profile-pulse.yml"]:
+        fail(f"expected only profile-pulse.yml, found {[path.name for path in workflows]}")
+    path = workflows[0]
+    text = path.read_text(encoding="utf-8")
+    uses = re.findall(r"^\s+uses:\s+([^\s]+)", text, re.MULTILINE)
+    if not uses:
+        fail("workflow has no pinned actions")
+    for reference in uses:
+        if not re.search(r"@[0-9a-f]{40}$", reference):
+            fail(f"action is not pinned to a full commit SHA: {reference}")
+    if not re.search(r"^permissions:\s*\n\s+contents:\s+write\s*$", text, re.MULTILINE):
+        fail("workflow must grant only the required contents: write permission")
+    if "pull_request:" in text or "pull_request_target:" in text:
+        fail("workflow must not run write-capable collector code on pull requests")
+    if "STREAK_STATS_TOKEN" in text or "PROFILE_STATS_TOKEN" in text:
+        fail("legacy external statistics tokens remain referenced")
+    for output_path in (
+        "profile/cache.json",
+        "profile/pulse-data.json",
+        "profile/engineering-pulse-dark.svg",
+        "profile/engineering-pulse-light.svg",
+    ):
+        if output_path in text.split("paths:", 1)[-1].split("concurrency:", 1)[0]:
+            fail(f"generated output can trigger the workflow recursively: {output_path}")
+    try:
+        subprocess.run(
+            ["ruby", "-e", "require 'yaml'; YAML.load_file(ARGV.fetch(0))", str(path)],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+    except FileNotFoundError:
+        print("NOTE: Ruby YAML parser unavailable; action pin and workflow policy checks still ran.")
+    except subprocess.CalledProcessError as error:
+        fail("workflow YAML parse failed: " + (error.stderr or error.stdout or "").strip())
+
+
+def validate_repository(root: Path) -> None:
+    config = json.loads((root / "profile" / "projects.json").read_text(encoding="utf-8"))
+    projects = config.get("projects", [])
+    if config.get("schema_version") != 1 or not 1 <= len(projects) <= 12:
+        fail("invalid projects.json schema or project count")
+    owner = config.get("owner")
+    for project in projects:
+        if project.get("repo", "").split("/", 1)[0].lower() != str(owner).lower():
+            fail("project allowlist crosses the profile owner boundary")
+
+    snapshot_path = root / "profile" / "pulse-data.json"
+    snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
+    if snapshot.get("schema_version") != 1 or len(snapshot.get("projects", [])) != len(projects):
+        fail("pulse-data.json does not match the configured project allowlist")
+    for project in snapshot["projects"]:
+        if project.get("ci", {}).get("state") not in {
+            "success", "failure", "running", "cancelled", "neutral", "no_signal", "unknown"
+        }:
+            fail(f"invalid CI state for {project.get('repo')}")
+
+    cache = json.loads((root / "profile" / "cache.json").read_text(encoding="utf-8"))
+    if cache.get("schema_version") != 1 or not isinstance(cache.get("entries"), dict):
+        fail("invalid atomic cache schema")
+
+    dark = root / "profile" / "engineering-pulse-dark.svg"
+    light = root / "profile" / "engineering-pulse-light.svg"
+    validate_svg(dark)
+    validate_svg(light)
+    if dark.read_bytes() == light.read_bytes():
+        fail("dark and light variants must not be identical")
+
+    readme = (root / "README.md").read_text(encoding="utf-8")
+    if "<picture>" not in readme or "prefers-color-scheme: light" not in readme:
+        fail("README does not provide a dark/light picture source")
+    if "streak-black.svg" in readme or "github-readme-streak-stats" in readme:
+        fail("README still references the retired streak card")
+    digest = hashlib.sha256((dark.read_text(encoding="utf-8") + light.read_text(encoding="utf-8")).encode("utf-8")).hexdigest()[:12]
+    for filename in ("engineering-pulse-dark.svg", "engineering-pulse-light.svg"):
+        if f"profile/{filename}?v={digest}" not in readme:
+            fail(f"README cache fingerprint does not match {filename}")
+
+    for asset in ("assets/profile-banner.svg", "assets/project-gallery.svg", "assets/project-map.svg"):
+        validate_svg(root / asset)
+
+    validate_workflow(root)
+    print(
+        f"VALID: {len(projects)} projects, {len(snapshot['projects']) + 5} SVG assets, "
+        "XML safety, light/dark pairing, cache fingerprint, workflow permissions, and pinned actions"
+    )
+
+
+def main() -> int:
+    validate_repository(ROOT)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

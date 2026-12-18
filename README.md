@@ -1,14 +1,12 @@
 <!-- Profile README for KernelGhost-gif -->
-
 <p align="center">
   <img src="assets/profile-banner.svg" alt="KernelGhost — building below the surface" width="100%">
 </p>
 
 <p align="center">
-  <strong>Systems · Linux · Language runtimes · Developer tools</strong>
-  <br>
+  <strong>Systems · Linux · Language runtimes · Developer tools</strong><br>
   <a href="https://github.com/KernelGhost-gif?tab=repositories">Explore repositories</a>
-  &nbsp;·&nbsp;
+  ·
   <a href="https://github.com/KernelGhost-gif?tab=activity">Recent activity</a>
 </p>
 
@@ -18,12 +16,12 @@
 
 I build software close to the metal: programming-language runtimes, Linux userspaces, operating-system tooling, desktop environments, and the systems that bring them together.
 
-My work tends to span the full stack—from source code and build pipelines to bootable images and working desktop sessions. I value reproducible builds, inspectable systems, and testing what actually runs.
+My work spans source code, build pipelines, bootable images, and working desktop sessions. I value reproducible builds, inspectable systems, and testing what actually runs.
 
 ## Selected projects
 
 <p align="center">
-  <img src="assets/project-gallery.svg" alt="Illustrated project index: Tell Code, SZH, BrainOS Desktop, and uDroid" width="100%">
+  <img src="assets/project-gallery.svg" alt="Selected projects: Tell Code, SZH Toybox Linux, BrainOS Desktop, and uDroid" width="100%">
 </p>
 
 **[01 · Tell Code](https://github.com/KernelGhost-gif/Tell-Code)** — A sentence-shaped programming language with a standalone Go runtime, parser, CLI, tests, and experiments in bytecode and native compilation.
@@ -40,10 +38,27 @@ My work tends to span the full stack—from source code and build pipelines to b
 - **[Linux kernel fork](https://github.com/KernelGhost-gif/linux)** — A personal kernel source tree tracked against upstream Linux.
 - **[uDroid Wiki](https://github.com/KernelGhost-gif/udroid-wiki)** — Documentation for the uDroid ecosystem.
 
+<p align="center">
+  <img src="assets/project-map.svg" alt="Project map spanning language tooling, operating systems, Linux deployment, and edge systems" width="100%">
+</p>
+
+## Engineering proof ledger
+
+A compact, automatically compiled view of public engineering evidence across the projects above. It reports the latest default-branch CI result, latest commit date, latest published release, and the freshness of the source data.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=initial">
+  <img src="profile/engineering-pulse-dark.svg?v=initial" alt="Engineering proof ledger showing CI outcomes, latest commits, releases, and source freshness across public projects" width="100%">
+</picture>
+
+**How to read it:** PASS / FAIL / RUNNING describe the latest visible default-branch workflow run, not a code-quality score. NO SIGNAL means no verifiable CI status was exposed by GitHub. CACHED means the API was unavailable and the last successful observation is being retained; UNKNOWN means no trustworthy observation exists yet. A missing release is reported as “NO RELEASE”, not inferred from tags.
+
+The collector reads public repositories only. It uses GitHub's REST API without a cross-repository personal access token, retains the last good response when an endpoint fails, and refreshes on a six-hour schedule. The SVGs are generated locally with Python and contain no JavaScript, remote images, or runtime API calls.
+
 ## Current focus
 
-- Language tooling, runtime development, and compiler experiments in Tell Code.
-- Repeatable Linux builds, initramfs generation, and boot testing across SZH and BrainOS.
+- Language tooling, runtime development, and compiler experiments.
+- Repeatable Linux builds, initramfs generation, and boot testing.
 - ARM64 Linux desktop images and Android-based desktop workflows.
 
 ## Toolbox
@@ -54,18 +69,11 @@ My work tends to span the full stack—from source code and build pipelines to b
 
 **Desktop and devices:** Qt 6 · QML · Termux:X11 · Raspberry Pi · Arduino
 
-**Workflow:** Git · GitHub Actions · CI · build automation · testing
-
-## GitHub activity
-
-<p align="center">
-  <img src="profile/streak-black.svg?v=50320576473" alt="GitHub contribution streak statistics" width="495">
-</p>
+**Workflow:** Git · GitHub Actions · reproducible builds · CI · testing
 
 ---
 
 <p align="center">
-  <a href="https://github.com/KernelGhost-gif?tab=repositories"><strong>Explore the code</strong></a>
-  <br><br>
+  <a href="https://github.com/KernelGhost-gif?tab=repositories"><strong>Explore the code</strong></a><br><br>
   <sub>Build it. Boot it. Break it. Understand it.</sub>
 </p>
