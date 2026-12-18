@@ -1,0 +1,104 @@
+{
+  "owner": "KernelGhost-gif",
+  "projects": [
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "Tell Code",
+      "release": null,
+      "repo": "KernelGhost-gif/Tell-Code",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/Tell-Code",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "SZH",
+      "release": null,
+      "repo": "KernelGhost-gif/szh",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/szh",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "BrainOS Desktop",
+      "release": null,
+      "repo": "KernelGhost-gif/brainos-desktop",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/brainos-desktop",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "uDroid Download",
+      "release": null,
+      "repo": "KernelGhost-gif/udroid-download",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/udroid-download",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "CarFramework",
+      "release": null,
+      "repo": "KernelGhost-gif/CarFramework",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/CarFramework",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "Linux Kernel",
+      "release": null,
+      "repo": "KernelGhost-gif/linux",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/linux",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "none",
+        "state": "unknown"
+      },
+      "default_branch": "unknown",
+      "last_commit": null,
+      "name": "uDroid Wiki",
+      "release": null,
+      "repo": "KernelGhost-gif/udroid-wiki",
+      "source_state": "unknown",
+      "url": "https://github.com/KernelGhost-gif/udroid-wiki",
+      "visibility": "public"
+    }
+  ],
+  "schema_version": 1
+}
