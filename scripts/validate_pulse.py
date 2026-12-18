@@ -13,8 +13,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SVG_NS = "{http://www.w3.org/2000/svg}"
-FORBIDDEN_TAGS = {"script", "foreignObject", "iframe", "object", "embed", "image", "use"}
-ALLOWED_TAGS = {"svg", "title", "desc", "rect", "text", "tspan", "path", "line", "circle"}
+FORBIDDEN_TAGS = {"script", "foreignObject", "iframe", "object", "embed", "image", "use", "animate", "set"}
+ALLOWED_TAGS = {"svg", "title", "desc", "defs", "g", "rect", "text", "tspan", "path", "line", "circle", "ellipse", "linearGradient", "radialGradient", "stop", "pattern", "filter", "feDropShadow", "clipPath", "mask"}
 
 
 def fail(message: str) -> None:
@@ -43,10 +43,17 @@ def validate_svg(path: Path) -> None:
             fail(f"{path}: empty SVG description")
         for attribute, value in node.attrib.items():
             local_attribute = attribute.rsplit("}", 1)[-1].lower()
-            if local_attribute.startswith("on") or local_attribute in {"href", "style"}:
+            if local_attribute.startswith("on") or local_attribute in {"href", "xlink"}:
                 fail(f"{path}: unsafe SVG attribute {attribute!r}")
-            if "http://" in value or "https://" in value or "javascript:" in value.lower():
+            if local_attribute == "xmlns":
+                if value not in {"http://www.w3.org/2000/svg", "http://www.w3.org/1999/xlink"}:
+                    fail(f"{path}: unexpected XML namespace")
+            elif re.search(r"https?://|javascript:|data:", value, re.IGNORECASE):
                 fail(f"{path}: external or executable reference in SVG")
+            if "url(" in value and not re.search(r"url\\(#[A-Za-z0-9_.-]+\\)", value):
+                fail(f"{path}: non-local SVG resource reference")
+            if local_attribute == "style" and re.search(r"@import|expression\\s*\\(|javascript:", value, re.IGNORECASE):
+                fail(f"{path}: unsafe SVG style value")
     if tags < 10:
         fail(f"{path}: unexpectedly small SVG")
 
