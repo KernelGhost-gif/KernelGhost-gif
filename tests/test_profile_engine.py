@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from collect_pulse import compact_source  # noqa: E402
 from render_pulse import render, render_svg, summarize  # noqa: E402
 
 
@@ -22,6 +23,27 @@ class ProfileEngineTests(unittest.TestCase):
         cls.fixture = json.loads(
             (ROOT / "tests" / "fixtures" / "pulse.json").read_text(encoding="utf-8")
         )
+
+
+    def test_cache_compaction_discards_unused_rest_fields(self) -> None:
+        raw = {
+            "workflow_runs": [{
+                "status": "completed",
+                "conclusion": "success",
+                "name": "Build",
+                "updated_at": "2026-12-18T10:00:00Z",
+                "html_url": "https://github.com/example/repo/actions/runs/1",
+                "head_sha": "unused",
+                "repository": {"private": False},
+                "large_unused_payload": "x" * 10000,
+            }],
+            "total_count": 1,
+        }
+        compact = compact_source("runs", raw)
+        self.assertEqual(compact["workflow_runs"][0]["conclusion"], "success")
+        self.assertNotIn("large_unused_payload", compact["workflow_runs"][0])
+        self.assertNotIn("head_sha", compact["workflow_runs"][0])
+        self.assertLess(len(json.dumps(compact)), 1000)
 
     def test_summary_counts_are_exact(self) -> None:
         self.assertEqual(

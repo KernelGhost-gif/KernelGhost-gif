@@ -114,11 +114,56 @@ def fetch_json(url: str, cached: dict[str, Any] | None) -> tuple[Any, dict[str, 
     return _cached_result(cached, "unknown")
 
 
+def compact_source(key: str, data: Any) -> Any:
+    """Keep only fields consumed by the profile compiler, not full REST payloads."""
+    if not isinstance(data, dict):
+        return data
+    if key == "repository":
+        return {field: data.get(field) for field in ("private", "default_branch")}
+    if key == "commit":
+        commit = data.get("commit") or {}
+        return {
+            "sha": data.get("sha"),
+            "html_url": data.get("html_url"),
+            "commit": {
+                field: commit.get(field)
+                for field in ("committer", "author", "message")
+            },
+        }
+    if key == "runs":
+        runs = data.get("workflow_runs") or []
+        fields = ("status", "conclusion", "name", "path", "updated_at", "run_started_at", "html_url")
+        return {"workflow_runs": [{field: run.get(field) for field in fields} for run in runs[:1]]}
+    if key == "status":
+        entries = data.get("statuses") or []
+        latest = max(entries, key=lambda entry: str(entry.get("updated_at") or ""), default=None)
+        fields = ("context", "updated_at", "target_url")
+        return {
+            "state": data.get("state"),
+            "total_count": data.get("total_count"),
+            "statuses": [{field: latest.get(field) for field in fields}] if latest else [],
+        }
+    if key == "release":
+        return {
+            field: data.get(field)
+            for field in ("tag_name", "name", "published_at", "html_url")
+        }
+    return data
+
+
 def get_source(
     repo_cache: dict[str, Any], key: str, url: str
 ) -> tuple[Any, str]:
-    data, record, state = fetch_json(url, repo_cache.get(key))
-    if state in ("live", "missing"):
+    cached = repo_cache.get(key)
+    data, record, state = fetch_json(url, cached)
+    if data is not None:
+        compacted = compact_source(key, data)
+        record = dict(record)
+        record["data"] = compacted
+        data = compacted
+        if state in ("live", "missing") or cached is not None:
+            repo_cache[key] = record
+    elif state == "missing":
         repo_cache[key] = record
     return data, state
 

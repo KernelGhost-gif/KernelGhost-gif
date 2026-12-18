@@ -12,6 +12,7 @@ on:
       - "profile/projects.json"
       - "scripts/**"
       - "tests/**"
+      - ".gitignore"
 
 permissions:
   contents: write
@@ -25,6 +26,8 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - name: Check out profile repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -65,7 +68,7 @@ jobs:
       - name: Package complete profile repository
         if: github.event_name == 'push'
         run: |
-          zip -q -r "$RUNNER_TEMP/KernelGhost-gif-main.zip" . -x "./.git/*" "./.git"
+          zip -q -r "$RUNNER_TEMP/KernelGhost-gif-main.zip" . -x "./.git/*" "./.git" "*/__pycache__/*" "*.pyc"
           test -s "$RUNNER_TEMP/KernelGhost-gif-main.zip"
 
       - name: Upload repository archive
