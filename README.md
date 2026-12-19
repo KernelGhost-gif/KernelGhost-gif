@@ -1,158 +1,98 @@
-<!--
-  KernelGhost-gif · Profile README
-  All custom SVG assets are static, accessible, and validated by scripts/validate_pulse.py.
-  The Engineering Proof Ledger refreshes automatically every 6 hours via GitHub Actions.
--->
+<!-- KernelGhost-gif · profile README -->
 
 <p align="center">
   <a href="https://kernelghost-gif.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner.svg">
-      <img src="assets/profile-banner.svg" alt="KernelGhost — Building below the surface" width="100%">
-    </picture>
+    <img src="assets/profile-banner.svg?v=2" alt="KernelGhost — Building below the surface" width="100%">
   </a>
 </p>
 
+<h2 align="center">KernelGhost</h2>
 <p align="center">
-  <a href="https://kernelghost-gif.github.io/"><img src="https://img.shields.io/badge/Website-kernelghost--gif.github.io-0F172A?style=for-the-badge&logo=googlechrome&logoColor=34D399" alt="Website"></a>
-  <a href="https://github.com/KernelGhost-gif/kernelghost-studio"><img src="https://img.shields.io/badge/Studio-KernelGhost-0F172A?style=for-the-badge&logo=sparkles&logoColor=22D3EE" alt="KernelGhost Studio"></a>
-  <a href="https://github.com/KernelGhost-gif?tab=repositories"><img src="https://img.shields.io/badge/Repos-26-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA" alt="Repositories"></a>
-  <a href="https://github.com/KernelGhost-gif"><img src="https://komarev.com/ghpvc/?username=KernelGhost-gif&style=for-the-badge&color=1E293B&labelColor=0F172A&label=VIEWS" alt="Profile views"></a>
+  <strong>Systems engineering · Linux · Rust · AI & infrastructure</strong>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Linux%20%C2%B7%20Rust%20%C2%B7%20AI%2FRL-A78BFA?style=flat-square&labelColor=0F172A" alt="Current focus">
+  <a href="https://kernelghost-gif.github.io/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KernelGhost-gif?tab=repositories">Repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KernelGhost-gif?tab=projects">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KernelGhost-gif?tab=activity">Activity</a>
 </p>
 
 ---
 
 ## About
 
-I build software close to the machine: Linux systems, operating-system tooling, programming-language runtimes, distributed infrastructure, and applied AI experiments. I care about the full engineering loop — designing the system, building it reproducibly, testing what actually runs, and documenting the evidence.
+I build software close to the machine: operating systems, Linux tooling, language runtimes, distributed infrastructure, and applied AI experiments.
 
-My work moves between low-level Linux engineering and higher-level tools that make complex systems easier to understand.
+My focus is the complete engineering loop — designing systems, making builds reproducible, testing what actually runs, and documenting the evidence.
 
-## Flagship builds
-
-<p align="center">
-  <img src="assets/project-gallery.svg" alt="Flagship projects: Orbit, ReplayLab, LunaOS, and Physical World Engine" width="100%">
-</p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/orbit">01 · Orbit</a></h3>
-      Distributed container orchestration built from scratch in Rust — powered by Linux kernel primitives, custom consensus, scheduling, and networking.
-      <p><sub><code>Rust</code> · <code>Linux</code> · <code>Consensus</code> · <code>Containers</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/replaylab">02 · ReplayLab</a></h3>
-      Experimental systems-debugging platform for deterministic execution recording, time-travel replay, causal bug analysis, and verified fixes.
-      <p><sub><code>Rust</code> · <code>Time-Travel Debug</code> · <code>Causality</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/lunaos">03 · LunaOS</a></h3>
-      A security-hardened operating system crafted for security enthusiasts, exploring isolation, boot integrity, and low-level system architecture.
-      <p><sub><code>Rust</code> · <code>OS</code> · <code>Security</code> · <code>Kernel</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/physical-world-engine">04 · Physical World Engine</a></h3>
-      AI-powered reconstruction and simulation engine transforming real-world video into interactive 3D environments with physical dynamics.
-      <p><sub><code>Rust</code> · <code>AI</code> · <code>3D Simulation</code> · <code>Physics</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/agent-engineering-toolkit">05 · Agent Engineering Toolkit</a></h3>
-      Local-first framework for AI coding agents — task enforcement, evidence-based verification, deep bug discovery, and real-browser visual QA.
-      <p><sub><code>Python</code> · <code>AI Agents</code> · <code>Verification</code> · <code>QA</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/KernelGhost-gif/Tell-Code">06 · Tell Code</a></h3>
-      A readable, sentence-shaped programming language featuring a standalone Go runtime, parser, CLI, test suite, and compiler experiments.
-      <p><sub><code>Go</code> · <code>Language Design</code> · <code>Runtime</code> · <code>Compilers</code></sub></p>
-    </td>
-  </tr>
-</table>
-
-## Systems map
+## Selected projects
 
 <p align="center">
-  <img src="assets/project-map.svg" alt="KernelGhost systems architecture map across four engineering domains" width="100%">
+  <img src="assets/project-gallery.svg?v=2" alt="Selected projects: Orbit, ReplayLab, LunaOS, and Physical World Engine" width="100%">
 </p>
 
-<details>
-<summary><b>Browse the full workbench</b> &nbsp;<sub>(14 additional active repositories)</sub></summary>
-<br>
+- **[Orbit](https://github.com/KernelGhost-gif/orbit)** — Rust-based container orchestration using Linux primitives, custom consensus, scheduling, and networking.
+- **[ReplayLab](https://github.com/KernelGhost-gif/replaylab)** — Deterministic execution recording, time-travel replay, causal debugging, and verified fixes.
+- **[LunaOS](https://github.com/KernelGhost-gif/lunaos)** — Operating-system engineering focused on isolation, boot integrity, and system architecture.
+- **[Physical World Engine](https://github.com/KernelGhost-gif/physical-world-engine)** — Reconstructing interactive 3D environments from real-world video.
+- **[Agent Engineering Toolkit](https://github.com/KernelGhost-gif/agent-engineering-toolkit)** — Local-first tooling for coding-agent task enforcement, verification, and visual QA.
+- **[Tell Code](https://github.com/KernelGhost-gif/Tell-Code)** — A sentence-shaped programming language with a standalone Go runtime, parser, CLI, and compiler experiments.
 
-#### Observability, Security & Diagnostics
-| Repository | Focus |
+## Engineering areas
+
+| Area | Work |
 |---|---|
-| [boottrace](https://github.com/KernelGhost-gif/boottrace) | Complete Linux boot-chain analysis and debugging toolkit |
-| [resource-autopsy](https://github.com/KernelGhost-gif/resource-autopsy) | Root-cause investigation for why a system becomes slow |
-| [runtime-permission-observer](https://github.com/KernelGhost-gif/runtime-permission-observer) | Discover what applications actually do while running |
-| [dependency-trust-engine](https://github.com/KernelGhost-gif/dependency-trust-engine) | Security intelligence engine for software dependencies |
-| [device-test-farm](https://github.com/KernelGhost-gif/device-test-farm) | Turn spare PCs, Android devices, and SBCs into a hardware test cluster |
+| **Operating systems** | Linux, kernels, boot chains, initramfs, userspace, Wayland |
+| **Distributed systems** | Container orchestration, consensus, peer-to-peer systems, device test farms |
+| **Runtime & security** | Language runtimes, dependency trust, runtime permission observation |
+| **AI & simulation** | AI agents, reinforcement learning, 3D and physical-world simulation |
+| **Developer infrastructure** | CI, reproducible builds, debugging, observability, automated testing |
 
-#### OS, Userspace & Networking
-| Repository | Focus |
-|---|---|
-| [szh](https://github.com/KernelGhost-gif/szh) | Minimal Toybox Linux system with C, musl userspace, and Wayland foundation |
-| [brainos-desktop](https://github.com/KernelGhost-gif/brainos-desktop) | Qt 6 and QML Wayland desktop shell with dock, panels, and SZH integration |
-| [peer-grid](https://github.com/KernelGhost-gif/peer-grid) | Self-organizing P2P network with replicated storage and fault-tolerant compute |
-| [udroid-download](https://github.com/KernelGhost-gif/udroid-download) | ARM64 Ubuntu/Debian desktop builder for Termux:X11 |
-| [linux](https://github.com/KernelGhost-gif/linux) | Personal Linux kernel source fork tracked against upstream |
-| [udroid-wiki](https://github.com/KernelGhost-gif/udroid-wiki) | Documentation and wiki for the uDroid ecosystem |
+## Engineering proof
 
-#### AI, Studio & Edge
-| Repository | Focus |
-|---|---|
-| [atlas-ai](https://github.com/KernelGhost-gif/atlas-ai) | An AI built from scratch, engineered to evolve |
-| [kernelghost-studio](https://github.com/KernelGhost-gif/kernelghost-studio) | Systems studio UI and visual showcase |
-| [CarFramework](https://github.com/KernelGhost-gif/CarFramework) | Unified framework for Raspberry Pi and Arduino UNO robotics |
-
-</details>
-
-## Engineering proof ledger
-
-Evidence beats vanity metrics. This panel refreshes automatically every 6 hours via GitHub Actions — tracking CI outcomes, latest commits, releases, and source freshness across tracked repositories using static, zero-JS SVGs.
+I prefer verifiable engineering signals over vanity metrics. This automatically refreshed panel tracks public CI outcomes, recent commits, releases, and source freshness across selected repositories.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=86ea9e4e8300">
-  <img src="profile/engineering-pulse-dark.svg?v=86ea9e4e8300" alt="Engineering proof ledger showing CI outcomes, latest commits, releases, and source freshness across public projects" width="100%">
+  <img src="profile/engineering-pulse-dark.svg?v=86ea9e4e8300" alt="Engineering proof ledger showing CI outcomes, recent commits, releases, and source freshness" width="100%">
 </picture>
 
-<sub>`PASS` / `FAIL` / `RUNNING` reflect the latest visible default-branch workflow run. `NO SIGNAL` means GitHub exposed no verifiable CI status; `CACHED` retains the last valid observation if an API call fails; missing releases are shown explicitly as `NO RELEASE`.</sub>
+<sub>PASS / FAIL / RUNNING represent the latest visible default-branch workflow run. NO SIGNAL means GitHub exposed no verifiable CI status. CACHED retains the last valid observation if an API call fails. Missing releases are reported as NO RELEASE.</sub>
 
-## Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,cpp,go,python,bash,js,linux,ubuntu,docker,git,github,githubactions,cmake,qt,raspberrypi,arduino&perline=9" alt="Stack icons: Rust, C, C++, Go, Python, Bash, JavaScript, Linux, Ubuntu, Docker, Git, GitHub, GitHub Actions, CMake, Qt, Raspberry Pi, Arduino">
-</p>
-
-| Layer | Technologies |
-|---|---|
-| **Languages** | Rust · C · C++ · Go · Python · Bash · JavaScript · QML · Kotlin |
-| **Systems & OS** | Linux · musl · Toybox · QEMU · initramfs · UEFI · Wayland |
-| **AI & Infra** | Reinforcement Learning · AI Agents · 3D Simulation · Containers · P2P |
-| **Tooling** | Git · GitHub Actions · Docker · CMake · Qt 6 · Raspberry Pi · Arduino |
-
-## Activity
+## Toolchain
 
 <p align="center">
-  <a href="https://github.com/KernelGhost-gif">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&hide=stars,issues&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&icon_color=22D3EE&font_family=Inter&include_all_commits=true&cache_seconds=1800" alt="KernelGhost GitHub activity, excluding star and issue counts">
-  </a>
-  <a href="https://github.com/KernelGhost-gif">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&font_family=Inter&langs_count=8&cache_seconds=1800" alt="Most used programming languages">
-  </a>
+  <img src="https://skillicons.dev/icons?i=rust,c,cpp,go,python,bash,linux,ubuntu,docker,git,github,githubactions,cmake,qt,raspberrypi,arduino&perline=8" alt="Rust, C, C++, Go, Python, Bash, Linux, Ubuntu, Docker, Git, GitHub, GitHub Actions, CMake, Qt, Raspberry Pi, and Arduino">
 </p>
+
+**Languages:** Rust · C · C++ · Go · Python · Bash · JavaScript · QML · Kotlin  
+**Systems:** Linux · musl · Toybox · QEMU · initramfs · UEFI · Wayland  
+**Infrastructure:** Git · GitHub Actions · Docker · CMake · distributed testing
+
+<details>
+<summary><strong>More projects</strong></summary>
+
+- [Boottrace](https://github.com/KernelGhost-gif/boottrace) — Linux boot-chain diagnostics and regression analysis.
+- [Resource Autopsy](https://github.com/KernelGhost-gif/resource-autopsy) — Root-cause analysis for slow Linux systems.
+- [Runtime Permission Observer](https://github.com/KernelGhost-gif/runtime-permission-observer) — Runtime behavior and permission intelligence.
+- [Dependency Trust Engine](https://github.com/KernelGhost-gif/dependency-trust-engine) — Software dependency and supply-chain trust analysis.
+- [Device Test Farm](https://github.com/KernelGhost-gif/device-test-farm) — Distributed testing across computers and physical devices.
+- [SZH](https://github.com/KernelGhost-gif/szh) — Minimal Linux system with Toybox, musl, and a Wayland foundation.
+- [BrainOS Desktop](https://github.com/KernelGhost-gif/brainos-desktop) — Qt 6 / QML Wayland desktop shell.
+- [uDroid Download](https://github.com/KernelGhost-gif/udroid-download) — ARM64 Ubuntu and Debian desktop builds for Termux:X11.
+- [Peer Grid](https://github.com/KernelGhost-gif/peer-grid) — Peer-to-peer networking, replicated storage, and fault-tolerant compute.
+- [Linux kernel fork](https://github.com/KernelGhost-gif/linux) — Personal kernel source tree tracked against upstream.
+- [CarFramework](https://github.com/KernelGhost-gif/CarFramework) — Raspberry Pi and Arduino robotics and camera integration.
+- [uDroid Wiki](https://github.com/KernelGhost-gif/udroid-wiki) — Documentation for the uDroid ecosystem.
+
+</details>
 
 ---
 
 <p align="center">
-  <b>Build it. Boot it. Break it. Understand it.</b><br>
-  <sub><a href="https://kernelghost-gif.github.io/">Website</a> · <a href="https://github.com/KernelGhost-gif?tab=repositories">Repositories</a> · <a href="https://github.com/KernelGhost-gif?tab=activity">Activity</a></sub>
+  <strong>Build it. Boot it. Break it. Understand it.</strong><br>
+  <sub>Engineering the layers most people never see.</sub>
 </p>
