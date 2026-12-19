@@ -21,20 +21,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KernelGhost-gif"><img src="https://img.shields.io/github/followers/KernelGhost-gif?style=flat-square&color=34D399&labelColor=0F172A&label=followers" alt="Followers"></a>
-  <a href="https://github.com/KernelGhost-gif?tab=repositories"><img src="https://img.shields.io/github/stars/KernelGhost-gif?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=22D3EE&labelColor=0F172A&label=stars" alt="Stars"></a>
-  <img src="https://img.shields.io/badge/focus-Linux%20%C2%B7%20Rust%20%C2%B7%20AI%2FRL-A78BFA?style=flat-square&labelColor=0F172A" alt="Focus">
+  <img src="https://img.shields.io/badge/FOCUS-Linux%20%C2%B7%20Rust%20%C2%B7%20AI%2FRL-A78BFA?style=flat-square&labelColor=0F172A" alt="Current focus">
 </p>
 
 ---
 
-```sh
-$ whoami
-KernelGhost — systems builder, Linux tinkerer & AI/RL experimenter.
-I design, boot, break, and verify software close to the metal:
-operating systems, container orchestrators, time-travel debuggers,
-custom languages, and evidence-driven AI tooling.
-```
+## Profile
+
+Systems builder focused on Linux, operating systems, developer infrastructure, and applied AI. I design, boot, debug, and verify software from the kernel boundary through to the tools built on top of it.
+
+## About
+
+I build software close to the machine: Linux systems, operating-system tooling, programming-language runtimes, distributed infrastructure, and applied AI experiments. I care about the full engineering loop — designing the system, building it reproducibly, testing what actually runs, and documenting the evidence.
+
+My work moves between low-level Linux engineering and higher-level tools that make complex systems easier to understand.
 
 ## Flagship builds
 
@@ -147,10 +147,10 @@ Evidence beats vanity metrics. This panel refreshes automatically every 6 hours 
 
 <p align="center">
   <a href="https://github.com/KernelGhost-gif">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&hide_border=true&rank_icon=github&bg_color=070B12&title_color=34D399&text_color=CBD5E1&icon_color=22D3EE&include_all_commits=true&cache_seconds=1800" alt="KernelGhost GitHub statistics">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&hide=stars,issues&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&icon_color=22D3EE&font_family=Inter&include_all_commits=true&cache_seconds=1800" alt="KernelGhost GitHub activity, excluding star and issue counts">
   </a>
   <a href="https://github.com/KernelGhost-gif">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&langs_count=8&cache_seconds=1800" alt="Most used programming languages">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&font_family=Inter&langs_count=8&cache_seconds=1800" alt="Most used programming languages">
   </a>
 </p>
 
