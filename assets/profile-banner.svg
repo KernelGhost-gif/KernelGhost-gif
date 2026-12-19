@@ -1,60 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
-  <title id="title">KernelGhost — building below the surface</title>
-  <desc id="desc">A dark technical banner showing interconnected layers for programming languages, operating systems, Linux and embedded systems.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="400" viewBox="0 0 1440 400" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">KernelGhost — Systems, Runtimes, and AI Built From First Principles</title>
+  <desc id="banner-desc">A dark technical hero banner for KernelGhost featuring a layered systems architecture schematic spanning hardware, Linux kernel, runtimes, distributed infrastructure, and AI simulation.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080D18"/>
-      <stop offset=".55" stop-color="#101D32"/>
-      <stop offset="1" stop-color="#142B45"/>
+      <stop offset="0" stop-color="#070B12"/>
+      <stop offset="0.52" stop-color="#0C1422"/>
+      <stop offset="1" stop-color="#0F1F33"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#62E6C7"/>
-      <stop offset="1" stop-color="#65A9FF"/>
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#60A5FA"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#357CC7" stop-opacity=".26"/>
-      <stop offset="1" stop-color="#357CC7" stop-opacity="0"/>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#132238" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0B1524" stop-opacity="0.92"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0.18" cy="0.48" r="0.48">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#A8C4E8" stroke-opacity=".075" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.2" fill="#A8C4E8" fill-opacity=".16"/>
+    <radialGradient id="glowRight" cx="0.8" cy="0.5" r="0.42">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94A3B8" fill-opacity="0.14"/>
     </pattern>
   </defs>
-  <rect width="1440" height="430" rx="22" fill="url(#bg)"/>
-  <rect width="1440" height="430" rx="22" fill="url(#grid)"/>
-  <circle cx="1160" cy="215" r="390" fill="url(#glow)"/>
-  <path d="M0 365H1440" stroke="#9BB9D8" stroke-opacity=".12"/>
-  <path d="M800 0V430" stroke="#9BB9D8" stroke-opacity=".10"/>
+
+  <!-- Canvas -->
+  <rect width="1440" height="400" rx="22" fill="url(#bg)"/>
+  <rect width="1440" height="400" rx="22" fill="url(#dotGrid)"/>
+  <rect width="1440" height="400" rx="22" fill="url(#glowLeft)"/>
+  <rect width="1440" height="400" rx="22" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="1438.5" height="398.5" rx="21.5" fill="none" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Structural hairlines -->
+  <line x1="0" y1="338" x2="1440" y2="338" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+  <line x1="870" y1="0" x2="870" y2="338" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Left editorial block -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <text x="86" y="92" fill="#75E4CF" font-size="15" letter-spacing="4">KERNELGHOST <tspan fill="#7792B2">/ INDEPENDENT BUILDER</tspan></text>
-    <rect x="86" y="124" width="54" height="4" rx="2" fill="url(#accent)"/>
-    <text x="82" y="209" fill="#F4F7FB" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">BUILDING BELOW</text>
-    <text x="82" y="282" fill="#F4F7FB" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">THE <tspan fill="url(#accent)">SURFACE.</tspan></text>
-    <text x="88" y="333" fill="#A9BCD2" font-size="17" letter-spacing="1.5">LANGUAGES  ·  LINUX  ·  SYSTEMS  ·  DEVELOPER TOOLS</text>
-    <text x="88" y="384" fill="#7088A4" font-size="12" letter-spacing="2">DESIGN IT  /  BUILD IT  /  TEST IT  /  UNDERSTAND IT</text>
+    <rect x="76" y="64" width="292" height="28" rx="14" fill="#0E2230" stroke="#34D399" stroke-opacity="0.38" stroke-width="1"/>
+    <circle cx="94" cy="78" r="4" fill="#34D399"/>
+    <text x="108" y="82.5" fill="#99F6E4" font-size="11.5" letter-spacing="1.6">KERNELGHOST  //  SYSTEMS LAB</text>
+
+    <text x="74" y="168" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.4">BUILDING BELOW</text>
+    <text x="74" y="240" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.4">THE <tspan fill="url(#accent)">SURFACE.</tspan></text>
+
+    <rect x="76" y="262" width="68" height="3.5" rx="2" fill="url(#accent)"/>
+
+    <text x="76" y="298" fill="#CBD5E1" font-size="16" letter-spacing="0.4">Operating systems, runtimes, distributed infrastructure &amp; AI — from first principles.</text>
+
+    <!-- Bottom telemetry rail -->
+    <text x="76" y="372" fill="#64748B" font-size="11.5" letter-spacing="1.8">RUST  ·  C  ·  GO  ·  PYTHON  ·  LINUX</text>
+    <text x="896" y="372" fill="#64748B" font-size="11.5" letter-spacing="1.8">BUILD IT  /  BOOT IT  /  BREAK IT  /  UNDERSTAND IT</text>
+    <circle cx="1364" cy="368" r="3.5" fill="#22D3EE"/>
+    <text x="1348" y="372" text-anchor="end" fill="#7DD3FC" font-size="11" letter-spacing="1.4">ACTIVE</text>
   </g>
-  <g transform="translate(900 72)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-    <circle cx="220" cy="142" r="145" fill="none" stroke="#74DCC7" stroke-opacity=".20" stroke-width="1.5"/>
-    <circle cx="220" cy="142" r="112" fill="none" stroke="#77A9E8" stroke-opacity=".24" stroke-dasharray="5 9"/>
-    <path d="M220 8V276M86 142H354M125 47L315 237M315 47L125 237" stroke="#88A9CA" stroke-opacity=".15"/>
-    <path d="M220 142L110 63M220 142L337 75M220 142L338 213M220 142L103 224" stroke="url(#accent)" stroke-opacity=".62" stroke-width="1.6"/>
-    <rect x="159" y="108" width="122" height="68" rx="12" fill="#142944" stroke="#73DCC8" stroke-opacity=".75"/>
-    <text x="220" y="135" text-anchor="middle" fill="#F3F8FE" font-size="13" letter-spacing="2">KERNEL</text>
-    <text x="220" y="156" text-anchor="middle" fill="#79DCCB" font-size="10" letter-spacing="2">LAB</text>
-    <g fill="#152B45" stroke="#6FBEDB" stroke-width="1.3">
-      <rect x="57" y="40" width="106" height="42" rx="8"/>
-      <rect x="286" y="52" width="106" height="42" rx="8"/>
-      <rect x="288" y="193" width="106" height="42" rx="8"/>
-      <rect x="52" y="203" width="112" height="42" rx="8"/>
-    </g>
-    <g fill="#C3D9EE" font-size="10" letter-spacing="1.2" text-anchor="middle">
-      <text x="110" y="66">LANGUAGES</text>
-      <text x="339" y="78">LINUX</text>
-      <text x="341" y="219">DESKTOP</text>
-      <text x="108" y="229">EDGE / IOT</text>
-    </g>
-    <g fill="#75E4CF">
-      <circle cx="220" cy="8" r="3"/><circle cx="354" cy="142" r="3"/><circle cx="86" cy="142" r="3"/><circle cx="220" cy="276" r="3"/>
-    </g>
+
+  <!-- Right layered stack schematic -->
+  <g transform="translate(918 52)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <!-- Vertical spine -->
+    <line x1="226" y1="22" x2="226" y2="238" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 5"/>
+
+    <!-- Layer 4: AI & Simulation -->
+    <rect x="26" y="0" width="400" height="50" rx="11" fill="url(#cardGrad)" stroke="#60A5FA" stroke-opacity="0.42" stroke-width="1.2"/>
+    <circle cx="52" cy="25" r="5" fill="#60A5FA"/>
+    <text x="70" y="22" fill="#E2E8F0" font-size="12.5" font-weight="700" letter-spacing="1.2">04 · AI &amp; SIMULATION</text>
+    <text x="70" y="39" fill="#94A3B8" font-size="10.5" letter-spacing="0.4">physical-world-engine · atlas-ai · agents</text>
+    <text x="404" y="29" text-anchor="end" fill="#60A5FA" font-size="10" letter-spacing="1">RL / 3D</text>
+
+    <!-- Layer 3: Distributed & Observability -->
+    <rect x="14" y="64" width="424" height="50" rx="11" fill="url(#cardGrad)" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="40" cy="89" r="5" fill="#22D3EE"/>
+    <text x="58" y="86" fill="#E2E8F0" font-size="12.5" font-weight="700" letter-spacing="1.2">03 · DISTRIBUTED &amp; DEBUG</text>
+    <text x="58" y="103" fill="#94A3B8" font-size="10.5" letter-spacing="0.4">orbit · replaylab · peer-grid · boottrace</text>
+    <text x="416" y="93" text-anchor="end" fill="#22D3EE" font-size="10" letter-spacing="1">CLUSTER</text>
+
+    <!-- Layer 2: Runtimes & Security -->
+    <rect x="26" y="128" width="400" height="50" rx="11" fill="url(#cardGrad)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="52" cy="153" r="5" fill="#34D399"/>
+    <text x="70" y="150" fill="#E2E8F0" font-size="12.5" font-weight="700" letter-spacing="1.2">02 · RUNTIMES &amp; SECURITY</text>
+    <text x="70" y="167" fill="#94A3B8" font-size="10.5" letter-spacing="0.4">Tell-Code · permission-observer · trust</text>
+    <text x="404" y="157" text-anchor="end" fill="#34D399" font-size="10" letter-spacing="1">LANG</text>
+
+    <!-- Layer 1: OS & Kernel -->
+    <rect x="0" y="192" width="452" height="54" rx="11" fill="#0B192C" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.4"/>
+    <circle cx="28" cy="219" r="5.5" fill="#34D399"/>
+    <text x="46" y="215" fill="#F8FAFC" font-size="13" font-weight="700" letter-spacing="1.4">01 · OPERATING SYSTEMS &amp; KERNEL</text>
+    <text x="46" y="233" fill="#99F6E4" font-size="10.5" letter-spacing="0.4">lunaos · szh · brainos-desktop · linux · udroid</text>
+    <text x="428" y="223" text-anchor="end" fill="#34D399" font-size="10" letter-spacing="1.2">RING 0</text>
   </g>
 </svg>
