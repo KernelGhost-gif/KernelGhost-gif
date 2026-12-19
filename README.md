@@ -26,10 +26,6 @@
 
 ---
 
-## Profile
-
-Systems builder focused on Linux, operating systems, developer infrastructure, and applied AI. I design, boot, debug, and verify software from the kernel boundary through to the tools built on top of it.
-
 ## About
 
 I build software close to the machine: Linux systems, operating-system tooling, programming-language runtimes, distributed infrastructure, and applied AI experiments. I care about the full engineering loop — designing the system, building it reproducibly, testing what actually runs, and documenting the evidence.
