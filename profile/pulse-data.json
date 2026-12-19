@@ -49,9 +49,9 @@
       "ci": {
         "source": "actions",
         "state": "failure",
-        "updated_at": "2026-12-19T03:52:53Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440056029",
-        "workflow": "LunaOS hostile kernel regression"
+        "updated_at": "2026-12-19T04:22:53Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440055993",
+        "workflow": "LunaOS formal verification"
       },
       "default_branch": "main",
       "last_commit": {
