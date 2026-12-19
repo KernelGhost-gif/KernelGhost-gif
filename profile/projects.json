@@ -3,8 +3,40 @@
   "owner": "KernelGhost-gif",
   "projects": [
     {
+      "repo": "KernelGhost-gif/orbit",
+      "name": "Orbit"
+    },
+    {
+      "repo": "KernelGhost-gif/replaylab",
+      "name": "ReplayLab"
+    },
+    {
+      "repo": "KernelGhost-gif/lunaos",
+      "name": "LunaOS"
+    },
+    {
+      "repo": "KernelGhost-gif/physical-world-engine",
+      "name": "Physical World Engine"
+    },
+    {
+      "repo": "KernelGhost-gif/agent-engineering-toolkit",
+      "name": "Agent Toolkit"
+    },
+    {
       "repo": "KernelGhost-gif/Tell-Code",
       "name": "Tell Code"
+    },
+    {
+      "repo": "KernelGhost-gif/boottrace",
+      "name": "Boottrace"
+    },
+    {
+      "repo": "KernelGhost-gif/resource-autopsy",
+      "name": "Resource Autopsy"
+    },
+    {
+      "repo": "KernelGhost-gif/device-test-farm",
+      "name": "Device Test Farm"
     },
     {
       "repo": "KernelGhost-gif/szh",
@@ -15,20 +47,8 @@
       "name": "BrainOS Desktop"
     },
     {
-      "repo": "KernelGhost-gif/udroid-download",
-      "name": "uDroid Download"
-    },
-    {
-      "repo": "KernelGhost-gif/CarFramework",
-      "name": "CarFramework"
-    },
-    {
-      "repo": "KernelGhost-gif/linux",
-      "name": "Linux Kernel"
-    },
-    {
-      "repo": "KernelGhost-gif/udroid-wiki",
-      "name": "uDroid Wiki"
+      "repo": "KernelGhost-gif/peer-grid",
+      "name": "Peer Grid"
     }
   ]
 }

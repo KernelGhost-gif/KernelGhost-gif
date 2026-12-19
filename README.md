@@ -147,10 +147,10 @@ Evidence beats vanity metrics. This panel refreshes automatically every 6 hours 
 
 <p align="center">
   <a href="https://github.com/KernelGhost-gif">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&hide_border=true&rank_icon=github&bg_color=070B12&title_color=34D399&text_color=CBD5E1&icon_color=22D3EE&include_all_commits=true" alt="KernelGhost GitHub statistics">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&hide_border=true&rank_icon=github&bg_color=070B12&title_color=34D399&text_color=CBD5E1&icon_color=22D3EE&include_all_commits=true&cache_seconds=1800" alt="KernelGhost GitHub statistics">
   </a>
   <a href="https://github.com/KernelGhost-gif">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&langs_count=8" alt="Most used programming languages">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&hide_border=true&bg_color=070B12&title_color=34D399&text_color=CBD5E1&langs_count=8&cache_seconds=1800" alt="Most used programming languages">
   </a>
 </p>
 

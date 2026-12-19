@@ -132,9 +132,9 @@ def render_svg(snapshot: dict[str, Any], theme: str = "dark") -> str:
     header_y = 275
     out.extend([
         f'<text x="54" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">PROJECT</text>',
-        f'<text x="480" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST CI</text>',
-        f'<text x="720" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">DEFAULT-BRANCH COMMIT</text>',
-        f'<text x="980" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST RELEASE</text>',
+        f'<text x="440" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST CI</text>',
+        f'<text x="755" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">DEFAULT-BRANCH COMMIT</text>',
+        f'<text x="985" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST RELEASE</text>',
     ])
 
     for index, project in enumerate(projects):
@@ -164,19 +164,19 @@ def render_svg(snapshot: dict[str, Any], theme: str = "dark") -> str:
         release_tag = safe_text(release.get("tag") or "NO RELEASE", 24)
         release_date = date_label(release.get("published_at")) if release else ""
         ci_date = date_label(ci.get("updated_at"))
-        ci_name = safe_text(ci.get("workflow") or ci.get("source") or "No verified run", 34)
+        ci_name = safe_text(ci.get("workflow") or ci.get("source") or "No verified run", 28)
         out.extend([
             f'<rect x="40" y="{y}" width="1160" height="62" rx="10" fill="{palette["panel"]}" stroke="{palette["border"]}"/>',
             f'<text x="58" y="{y + 25}" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="{palette["text"]}">{display_name}</text>',
             f'<text x="58" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{repo_name}</text>',
-            f'<rect x="480" y="{y + 14}" width="104" height="24" rx="12" fill="{state_color}" fill-opacity="0.14" stroke="{state_color}" stroke-opacity="0.65"/>',
-            f'<text x="532" y="{y + 30}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="{state_color}">{state_label}</text>',
-            f'<text x="600" y="{y + 25}" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="{palette["text"]}">{ci_date}</text>',
-            f'<text x="600" y="{y + 44}" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="{palette["subtle"]}">{ci_name}</text>',
-            f'<text x="720" y="{y + 27}" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{branch_date}</text>',
-            f'<text x="720" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{commit_sha}</text>',
-            f'<text x="980" y="{y + 27}" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{release_tag}</text>',
-            f'<text x="980" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{release_date or "No published release observed"}</text>',
+            f'<rect x="440" y="{y + 14}" width="104" height="24" rx="12" fill="{state_color}" fill-opacity="0.14" stroke="{state_color}" stroke-opacity="0.65"/>',
+            f'<text x="492" y="{y + 30}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="{state_color}">{state_label}</text>',
+            f'<text x="556" y="{y + 25}" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="{palette["text"]}">{ci_date}</text>',
+            f'<text x="556" y="{y + 44}" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="{palette["subtle"]}">{ci_name}</text>',
+            f'<text x="755" y="{y + 27}" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{branch_date}</text>',
+            f'<text x="755" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{commit_sha}</text>',
+            f'<text x="985" y="{y + 27}" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{release_tag}</text>',
+            f'<text x="985" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{release_date or "No published release observed"}</text>',
             f'<text x="1180" y="{y + 37}" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="{source_color}">{safe_text(source_state, 10)}</text>',
         ])
 
