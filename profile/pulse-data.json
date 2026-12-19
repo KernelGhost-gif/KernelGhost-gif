@@ -48,17 +48,17 @@
     {
       "ci": {
         "source": "actions",
-        "state": "failure",
-        "updated_at": "2026-12-19T04:22:53Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440055993",
-        "workflow": "LunaOS formal verification"
+        "state": "success",
+        "updated_at": "2026-12-19T14:42:58Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50500408056",
+        "workflow": "LunaOS security baseline"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T03:52:28Z",
-        "message": "Prepare sibling thread with NNP before verifying seccomp TSYNC",
-        "sha": "8655755c11e6efaa23bb093b24424bb8aa9a6e019c0f88a993f269d7f71276f8",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/8655755c11e6efaa23bb093b24424bb8aa9a6e019c0f88a993f269d7f71276f8"
+        "date": "2026-12-19T14:42:48Z",
+        "message": "Remove mock cgroup temp dir with remove_dir_all in unit test",
+        "sha": "993ae65e19bb6970341af2537ca6b70f99df40650222f54a8c6000aa691c01c6",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/993ae65e19bb6970341af2537ca6b70f99df40650222f54a8c6000aa691c01c6"
       },
       "name": "LunaOS",
       "release": null,
