@@ -68,8 +68,8 @@ A few things I'm actively exploring:
 <summary>Recent project CI snapshots</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=86ea9e4e8300">
-  <img src="profile/engineering-pulse-dark.svg?v=86ea9e4e8300" alt="Recent CI status, commits, releases, and data freshness across selected repositories" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=1ade02eb8864">
+  <img src="profile/engineering-pulse-dark.svg?v=1ade02eb8864" alt="Recent CI status, commits, releases, and data freshness across selected repositories" width="100%">
 </picture>
 
 <sub>This is an automatically refreshed snapshot of public repository signals. PASS / FAIL / RUNNING refer only to the latest visible default-branch workflow result; they are not a quality score.</sub>

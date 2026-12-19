@@ -49,9 +49,9 @@
       "ci": {
         "source": "actions",
         "state": "failure",
-        "updated_at": "2026-12-19T04:22:53Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440055993",
-        "workflow": "LunaOS formal verification"
+        "updated_at": "2026-12-19T03:52:53Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440056029",
+        "workflow": "LunaOS hostile kernel regression"
       },
       "default_branch": "main",
       "last_commit": {
@@ -142,16 +142,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-19T04:22:01Z",
-        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50442768513",
+        "updated_at": "2026-12-19T11:10:57Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50480145120",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T04:21:08Z",
-        "message": "Build Linux boot diagnostics and regression platform",
-        "sha": "dcc2589e5946b6d8b57526554394ccb54d5060eb",
-        "url": "https://github.com/KernelGhost-gif/boottrace/commit/dcc2589e5946b6d8b57526554394ccb54d5060eb"
+        "date": "2026-12-19T11:10:14Z",
+        "message": "Fix Python matrix interpolation in CI",
+        "sha": "021ff589e3e038af8cd85d29a11f0d137a3a00c3",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/021ff589e3e038af8cd85d29a11f0d137a3a00c3"
       },
       "name": "Boottrace",
       "release": null,
@@ -164,16 +164,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-19T04:16:44Z",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50442303980",
+        "updated_at": "2026-12-19T10:57:22Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50478879433",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T04:16:15Z",
-        "message": "Build Linux resource diagnostics and investigation engine",
-        "sha": "a0a766c166f53472a02a8abbee06f01b6c713256",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/a0a766c166f53472a02a8abbee06f01b6c713256"
+        "date": "2026-12-19T10:56:42Z",
+        "message": "Add cgroup v1, scheduler wait and temporal correlation analysis",
+        "sha": "e4950c845f9bff8647437ef55f52ca9ee178372d",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/e4950c845f9bff8647437ef55f52ca9ee178372d"
       },
       "name": "Resource Autopsy",
       "release": null,
@@ -186,16 +186,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-19T04:31:18Z",
-        "url": "https://github.com/KernelGhost-gif/device-test-farm/actions/runs/50443657068",
+        "updated_at": "2026-12-19T11:06:57Z",
+        "url": "https://github.com/KernelGhost-gif/device-test-farm/actions/runs/50479769287",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T04:30:37Z",
-        "message": "Build distributed device test farm",
-        "sha": "3a1381059797ebcfa5501b59fbc04306dc832df7",
-        "url": "https://github.com/KernelGhost-gif/device-test-farm/commit/3a1381059797ebcfa5501b59fbc04306dc832df7"
+        "date": "2026-12-19T11:06:15Z",
+        "message": "Make Android state-changing shell tools opt-in",
+        "sha": "a5e3e0ebedcca6356707ddb7ade0dbb431f6434a",
+        "url": "https://github.com/KernelGhost-gif/device-test-farm/commit/a5e3e0ebedcca6356707ddb7ade0dbb431f6434a"
       },
       "name": "Device Test Farm",
       "release": null,
