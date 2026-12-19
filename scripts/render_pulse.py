@@ -107,11 +107,11 @@ def render_svg(snapshot: dict[str, Any], theme: str = "dark") -> str:
         "<desc id=\"desc\">Latest public default-branch CI signal, commit date, release evidence, and data freshness for curated KernelGhost projects.</desc>",
         f'<rect x="0" y="0" width="1240" height="{height}" rx="22" fill="{palette["background"]}"/>',
         f'<rect x="0" y="0" width="7" height="{height}" rx="3" fill="{palette["accent"]}"/>',
-        f'<text x="48" y="48" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="{palette["accent"]}">KERNELGHOST / PROFILE ENGINEERING</text>',
-        f'<text x="48" y="94" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="{palette["text"]}">Engineering Proof Ledger</text>',
-        f'<text x="50" y="124" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="{palette["muted"]}">Default-branch CI · commit movement · published releases · source freshness</text>',
-        f'<text x="1190" y="87" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="{palette["muted"]}">{evidence}/{count} WITH CI EVIDENCE</text>',
-        f'<text x="1190" y="108" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.2" fill="{palette["subtle"]}">PUBLIC REPOSITORIES ONLY</text>',
+        f'<text x="48" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="{palette["accent"]}">KERNELGHOST / PROFILE ENGINEERING</text>',
+        f'<text x="48" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="33" font-weight="700" fill="{palette["text"]}">Engineering Proof Ledger</text>',
+        f'<text x="50" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="14" fill="{palette["muted"]}">Default-branch CI · commit movement · published releases · source freshness</text>',
+        f'<text x="1190" y="87" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="{palette["muted"]}">{evidence}/{count} WITH CI EVIDENCE</text>',
+        f'<text x="1190" y="108" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" letter-spacing="1.2" fill="{palette["subtle"]}">PUBLIC REPOSITORIES ONLY</text>',
     ]
 
     metric_items = [
@@ -125,16 +125,16 @@ def render_svg(snapshot: dict[str, Any], theme: str = "dark") -> str:
         out.extend([
             f'<rect x="{x}" y="151" width="262" height="82" rx="12" fill="{palette["panel"]}" stroke="{palette["border"]}"/>',
             f'<rect x="{x}" y="151" width="4" height="82" rx="2" fill="{color}"/>',
-            f'<text x="{x + 20}" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3" fill="{palette["muted"]}">{label}</text>',
-            f'<text x="{x + 20}" y="215" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="{palette["text"]}">{value}</text>',
+            f'<text x="{x + 20}" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" letter-spacing="1.3" fill="{palette["muted"]}">{label}</text>',
+            f'<text x="{x + 20}" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="27" font-weight="700" fill="{palette["text"]}">{value}</text>',
         ])
 
     header_y = 275
     out.extend([
-        f'<text x="54" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">PROJECT</text>',
-        f'<text x="440" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST CI</text>',
-        f'<text x="755" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">DEFAULT-BRANCH COMMIT</text>',
-        f'<text x="985" y="{header_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST RELEASE</text>',
+        f'<text x="54" y="{header_y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">PROJECT</text>',
+        f'<text x="440" y="{header_y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST CI</text>',
+        f'<text x="755" y="{header_y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">DEFAULT-BRANCH COMMIT</text>',
+        f'<text x="985" y="{header_y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="{palette["subtle"]}">LATEST RELEASE</text>',
     ])
 
     for index, project in enumerate(projects):
@@ -167,24 +167,24 @@ def render_svg(snapshot: dict[str, Any], theme: str = "dark") -> str:
         ci_name = safe_text(ci.get("workflow") or ci.get("source") or "No verified run", 28)
         out.extend([
             f'<rect x="40" y="{y}" width="1160" height="62" rx="10" fill="{palette["panel"]}" stroke="{palette["border"]}"/>',
-            f'<text x="58" y="{y + 25}" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="{palette["text"]}">{display_name}</text>',
-            f'<text x="58" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{repo_name}</text>',
+            f'<text x="58" y="{y + 25}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="15" font-weight="700" fill="{palette["text"]}">{display_name}</text>',
+            f'<text x="58" y="{y + 45}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" fill="{palette["subtle"]}">{repo_name}</text>',
             f'<rect x="440" y="{y + 14}" width="104" height="24" rx="12" fill="{state_color}" fill-opacity="0.14" stroke="{state_color}" stroke-opacity="0.65"/>',
-            f'<text x="492" y="{y + 30}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="{state_color}">{state_label}</text>',
-            f'<text x="556" y="{y + 25}" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="{palette["text"]}">{ci_date}</text>',
-            f'<text x="556" y="{y + 44}" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="{palette["subtle"]}">{ci_name}</text>',
-            f'<text x="755" y="{y + 27}" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{branch_date}</text>',
-            f'<text x="755" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{commit_sha}</text>',
-            f'<text x="985" y="{y + 27}" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{release_tag}</text>',
-            f'<text x="985" y="{y + 45}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">{release_date or "No published release observed"}</text>',
-            f'<text x="1180" y="{y + 37}" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="{source_color}">{safe_text(source_state, 10)}</text>',
+            f'<text x="492" y="{y + 30}" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="{state_color}">{state_label}</text>',
+            f'<text x="556" y="{y + 25}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="11" fill="{palette["text"]}">{ci_date}</text>',
+            f'<text x="556" y="{y + 44}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="9" fill="{palette["subtle"]}">{ci_name}</text>',
+            f'<text x="755" y="{y + 27}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{branch_date}</text>',
+            f'<text x="755" y="{y + 45}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" fill="{palette["subtle"]}">{commit_sha}</text>',
+            f'<text x="985" y="{y + 27}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="12" font-weight="600" fill="{palette["text"]}">{release_tag}</text>',
+            f'<text x="985" y="{y + 45}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" fill="{palette["subtle"]}">{release_date or "No published release observed"}</text>',
+            f'<text x="1180" y="{y + 37}" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="{source_color}">{safe_text(source_state, 10)}</text>',
         ])
 
     footer_y = height - 20
     out.extend([
         f'<path d="M40 {height - 43}H1200" stroke="{palette["border"]}"/>',
-        f'<text x="48" y="{footer_y}" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">Latest visible evidence only · no quality score · API failures preserve the last good snapshot</text>',
-        f'<text x="1190" y="{footer_y}" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="{palette["subtle"]}">GITHUB REST / SNAPSHOT V1</text>',
+        f'<text x="48" y="{footer_y}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" fill="{palette["subtle"]}">Latest visible evidence only · no quality score · API failures preserve the last good snapshot</text>',
+        f'<text x="1190" y="{footer_y}" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif" font-size="10" fill="{palette["subtle"]}">GITHUB REST / SNAPSHOT V1</text>',
         "</svg>",
     ])
     return "\n".join(out) + "\n"
