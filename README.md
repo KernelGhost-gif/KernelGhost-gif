@@ -124,8 +124,8 @@ custom languages, and evidence-driven AI tooling.
 Evidence beats vanity metrics. This panel refreshes automatically every 6 hours via GitHub Actions — tracking CI outcomes, latest commits, releases, and source freshness across tracked repositories using static, zero-JS SVGs.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=3df9e9239d41">
-  <img src="profile/engineering-pulse-dark.svg?v=3df9e9239d41" alt="Engineering proof ledger showing CI outcomes, latest commits, releases, and source freshness across public projects" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=86ea9e4e8300">
+  <img src="profile/engineering-pulse-dark.svg?v=86ea9e4e8300" alt="Engineering proof ledger showing CI outcomes, latest commits, releases, and source freshness across public projects" width="100%">
 </picture>
 
 <sub>`PASS` / `FAIL` / `RUNNING` reflect the latest visible default-branch workflow run. `NO SIGNAL` means GitHub exposed no verifiable CI status; `CACHED` retains the last valid observation if an API call fails; missing releases are shown explicitly as `NO RELEASE`.</sub>

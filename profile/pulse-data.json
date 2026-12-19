@@ -4,6 +4,116 @@
     {
       "ci": {
         "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-08T11:57:45Z",
+        "url": "https://github.com/KernelGhost-gif/orbit/actions/runs/48054196392",
+        "workflow": "ORBIT CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-08T11:53:49Z",
+        "message": "Verify Gap 4 gRPC control plane, agents and explicit failover gates (#36)",
+        "sha": "381a3d4bea2bfe9ee80db089fb9a8a98b3fed0bc",
+        "url": "https://github.com/KernelGhost-gif/orbit/commit/381a3d4bea2bfe9ee80db089fb9a8a98b3fed0bc"
+      },
+      "name": "Orbit",
+      "release": null,
+      "repo": "KernelGhost-gif/orbit",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/orbit",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-18T17:27:52Z",
+        "url": "https://github.com/KernelGhost-gif/replaylab/actions/runs/50349491686",
+        "workflow": "CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-18T17:27:11Z",
+        "message": "Correct nested JSON-pointer diff test fixture",
+        "sha": "55d68efd2970616f6881751e491b57541aaa479a",
+        "url": "https://github.com/KernelGhost-gif/replaylab/commit/55d68efd2970616f6881751e491b57541aaa479a"
+      },
+      "name": "ReplayLab",
+      "release": null,
+      "repo": "KernelGhost-gif/replaylab",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/replaylab",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "failure",
+        "updated_at": "2026-12-19T04:22:53Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440055993",
+        "workflow": "LunaOS formal verification"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-19T03:52:28Z",
+        "message": "Prepare sibling thread with NNP before verifying seccomp TSYNC",
+        "sha": "8655755c11e6efaa23bb093b24424bb8aa9a6e019c0f88a993f269d7f71276f8",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/8655755c11e6efaa23bb093b24424bb8aa9a6e019c0f88a993f269d7f71276f8"
+      },
+      "name": "LunaOS",
+      "release": null,
+      "repo": "KernelGhost-gif/lunaos",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/lunaos",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-18T17:09:48Z",
+        "url": "https://github.com/KernelGhost-gif/physical-world-engine/actions/runs/50346084168",
+        "workflow": "Rust CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-18T17:09:16Z",
+        "message": "style: format scaled inertia tensor determinant",
+        "sha": "3fc551aeab7211d59bd994d01a9f86ddce7b9b5d",
+        "url": "https://github.com/KernelGhost-gif/physical-world-engine/commit/3fc551aeab7211d59bd994d01a9f86ddce7b9b5d"
+      },
+      "name": "Physical World Engine",
+      "release": null,
+      "repo": "KernelGhost-gif/physical-world-engine",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/physical-world-engine",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-18T17:14:14Z",
+        "url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit/actions/runs/50346884483",
+        "workflow": "CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-18T17:13:28Z",
+        "message": "Require complete scans for baseline success",
+        "sha": "6c412ae5097e0a209903a5c4753ba3d85766ebd5",
+        "url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit/commit/6c412ae5097e0a209903a5c4753ba3d85766ebd5"
+      },
+      "name": "Agent Toolkit",
+      "release": null,
+      "repo": "KernelGhost-gif/agent-engineering-toolkit",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
         "state": "failure",
         "updated_at": "2026-12-18T16:36:22Z",
         "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50339866846",
@@ -26,6 +136,72 @@
       "repo": "KernelGhost-gif/Tell-Code",
       "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/Tell-Code",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-19T04:22:01Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50442768513",
+        "workflow": "CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-19T04:21:08Z",
+        "message": "Build Linux boot diagnostics and regression platform",
+        "sha": "dcc2589e5946b6d8b57526554394ccb54d5060eb",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/dcc2589e5946b6d8b57526554394ccb54d5060eb"
+      },
+      "name": "Boottrace",
+      "release": null,
+      "repo": "KernelGhost-gif/boottrace",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/boottrace",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-19T04:16:44Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50442303980",
+        "workflow": "CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-19T04:16:15Z",
+        "message": "Build Linux resource diagnostics and investigation engine",
+        "sha": "a0a766c166f53472a02a8abbee06f01b6c713256",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/a0a766c166f53472a02a8abbee06f01b6c713256"
+      },
+      "name": "Resource Autopsy",
+      "release": null,
+      "repo": "KernelGhost-gif/resource-autopsy",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/resource-autopsy",
+      "visibility": "public"
+    },
+    {
+      "ci": {
+        "source": "actions",
+        "state": "success",
+        "updated_at": "2026-12-19T04:31:18Z",
+        "url": "https://github.com/KernelGhost-gif/device-test-farm/actions/runs/50443657068",
+        "workflow": "CI"
+      },
+      "default_branch": "main",
+      "last_commit": {
+        "date": "2026-12-19T04:30:37Z",
+        "message": "Build distributed device test farm",
+        "sha": "3a1381059797ebcfa5501b59fbc04306dc832df7",
+        "url": "https://github.com/KernelGhost-gif/device-test-farm/commit/3a1381059797ebcfa5501b59fbc04306dc832df7"
+      },
+      "name": "Device Test Farm",
+      "release": null,
+      "repo": "KernelGhost-gif/device-test-farm",
+      "source_state": "live",
+      "url": "https://github.com/KernelGhost-gif/device-test-farm",
       "visibility": "public"
     },
     {
@@ -74,90 +250,24 @@
     },
     {
       "ci": {
-        "source": "actions",
-        "state": "failure",
-        "updated_at": "2026-11-19T14:12:41Z",
-        "url": "https://github.com/KernelGhost-gif/udroid-download/actions/runs/44538764714",
-        "workflow": "Build and Release"
+        "source": "commit-status",
+        "state": "no_signal",
+        "updated_at": null,
+        "url": null,
+        "workflow": "Commit status"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-11-20T09:45:12Z",
-        "message": "Delete .github/workflows/build-and-release.yml",
-        "sha": "5826ad60effbd1e28b957c67860649c767a37beb",
-        "url": "https://github.com/KernelGhost-gif/udroid-download/commit/5826ad60effbd1e28b957c67860649c767a37beb"
+        "date": "2026-12-18T17:35:13Z",
+        "message": "Patch crash-safe journal recovery and expand chaos coverage",
+        "sha": "a698ab71c74fc1c7951848b80d5621593a34f94f",
+        "url": "https://github.com/KernelGhost-gif/peer-grid/commit/a698ab71c74fc1c7951848b80d5621593a34f94f"
       },
-      "name": "uDroid Download",
+      "name": "Peer Grid",
       "release": null,
-      "repo": "KernelGhost-gif/udroid-download",
+      "repo": "KernelGhost-gif/peer-grid",
       "source_state": "live",
-      "url": "https://github.com/KernelGhost-gif/udroid-download",
-      "visibility": "public"
-    },
-    {
-      "ci": {
-        "source": "commit-status",
-        "state": "no_signal",
-        "updated_at": null,
-        "url": null,
-        "workflow": "Commit status"
-      },
-      "default_branch": "master",
-      "last_commit": {
-        "date": "2026-11-14T07:27:07Z",
-        "message": "Merge branch 'Neonwave175:master' into master",
-        "sha": "2b006052ad7e0cb92e4402ec4a7e62b2f8da5dcc",
-        "url": "https://github.com/KernelGhost-gif/CarFramework/commit/2b006052ad7e0cb92e4402ec4a7e62b2f8da5dcc"
-      },
-      "name": "CarFramework",
-      "release": null,
-      "repo": "KernelGhost-gif/CarFramework",
-      "source_state": "live",
-      "url": "https://github.com/KernelGhost-gif/CarFramework",
-      "visibility": "public"
-    },
-    {
-      "ci": {
-        "source": "commit-status",
-        "state": "no_signal",
-        "updated_at": null,
-        "url": null,
-        "workflow": "Commit status"
-      },
-      "default_branch": "master",
-      "last_commit": {
-        "date": "2026-12-14T16:15:40Z",
-        "message": "Merge tag 'for_linus' of git://git.kernel.org/pub/scm/linux/kernel/git/mst/vhost",
-        "sha": "741be8d29b7ed4f9410ff8e70589e93b816f150a",
-        "url": "https://github.com/KernelGhost-gif/linux/commit/741be8d29b7ed4f9410ff8e70589e93b816f150a"
-      },
-      "name": "Linux Kernel",
-      "release": null,
-      "repo": "KernelGhost-gif/linux",
-      "source_state": "live",
-      "url": "https://github.com/KernelGhost-gif/linux",
-      "visibility": "public"
-    },
-    {
-      "ci": {
-        "source": "commit-status",
-        "state": "no_signal",
-        "updated_at": null,
-        "url": null,
-        "workflow": "Commit status"
-      },
-      "default_branch": "wiki-main",
-      "last_commit": {
-        "date": "2026-12-03T13:42:33Z",
-        "message": "Update ubuntu-25.04.md with GNOME command",
-        "sha": "5bfe54e1af0d8450242e627bf5bb19b5988324ba",
-        "url": "https://github.com/KernelGhost-gif/udroid-wiki/commit/5bfe54e1af0d8450242e627bf5bb19b5988324ba"
-      },
-      "name": "uDroid Wiki",
-      "release": null,
-      "repo": "KernelGhost-gif/udroid-wiki",
-      "source_state": "live",
-      "url": "https://github.com/KernelGhost-gif/udroid-wiki",
+      "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }
   ],

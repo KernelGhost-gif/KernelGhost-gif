@@ -101,6 +101,104 @@
         "etag": "W/\"b6da144126af6deb9d4cab17edb2ea55767e182042fb47b30ec2bc30ba75757c\""
       }
     },
+    "KernelGhost-gif/agent-engineering-toolkit": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-18T17:13:28Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-18T17:13:28Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Require complete scans for baseline success"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit/commit/6c412ae5097e0a209903a5c4753ba3d85766ebd5",
+          "sha": "6c412ae5097e0a209903a5c4753ba3d85766ebd5"
+        },
+        "etag": "W/\"cf9aab218411872327cf58db1bff2b318a29dd10fefd450b880db2b7d204e974\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"ff226dc113999db18d5825985f9cda07451eb4ed9dd28b95e42e358a9f1d5503\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit/actions/runs/50346884483",
+              "name": "CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-18T17:13:33Z",
+              "status": "completed",
+              "updated_at": "2026-12-18T17:14:14Z"
+            }
+          ]
+        },
+        "etag": "W/\"373ab1e28ace7dd3438c2df7408d2e856e54af726772ea727621c276d652e3d9\""
+      }
+    },
+    "KernelGhost-gif/boottrace": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-19T04:21:08Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-19T04:21:08Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Build Linux boot diagnostics and regression platform"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/dcc2589e5946b6d8b57526554394ccb54d5060eb",
+          "sha": "dcc2589e5946b6d8b57526554394ccb54d5060eb"
+        },
+        "etag": "W/\"dc720ade2d584ffac905c9e70b18bf4bde3c7212df45e68da11c7958308fcf17\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"4389254934307ec079a1da3d49cb88f423f936be63455b7fa97cb9d013e6080e\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50442768513",
+              "name": "CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-19T04:21:17Z",
+              "status": "completed",
+              "updated_at": "2026-12-19T04:22:01Z"
+            }
+          ]
+        },
+        "etag": "W/\"3077054321ae69dc38aa9eefc8e5dc8a4e1492b6ff53a367005004e98696e33a\""
+      }
+    },
     "KernelGhost-gif/brainos-desktop": {
       "commit": {
         "data": {
@@ -150,6 +248,55 @@
         "etag": "W/\"bb84e6f8535de32c4c3d0080c487a59caafee2215697b3812411bfe5a61968c1\""
       }
     },
+    "KernelGhost-gif/device-test-farm": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-19T04:30:37Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-19T04:30:37Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Build distributed device test farm"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/device-test-farm/commit/3a1381059797ebcfa5501b59fbc04306dc832df7",
+          "sha": "3a1381059797ebcfa5501b59fbc04306dc832df7"
+        },
+        "etag": "W/\"15215181842214208a86ca4e6c132fb3bed39f9ba9e845c09502066bb1029dd7\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"603ba5a3aecc480f118a2a14e25d79a9ddc9693bfa7810428dc8a9ef52842058\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/device-test-farm/actions/runs/50443657068",
+              "name": "CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-19T04:30:45Z",
+              "status": "completed",
+              "updated_at": "2026-12-19T04:31:18Z"
+            }
+          ]
+        },
+        "etag": "W/\"d868efba27bda60fe9db93cf88c5218b769034727f7742ac2dac2ee125347e90\""
+      }
+    },
     "KernelGhost-gif/linux": {
       "commit": {
         "data": {
@@ -195,6 +342,298 @@
           "total_count": 0
         },
         "etag": "W/\"51625babfbb379e45695d724dc93971f06c15c12e130de63a02fd7b12944230a\""
+      }
+    },
+    "KernelGhost-gif/lunaos": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-19T03:52:28Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-19T03:52:28Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Prepare sibling thread with NNP before verifying seccomp TSYNC"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/8655755c11e6efaa23bb093b24424bb8aa9a6e019c0f88a993f269d7f71276f8",
+          "sha": "8655755c11e6efaa23bb093b24424bb8aa9a6e019c0f88a993f269d7f71276f8"
+        },
+        "etag": "W/\"9f81ed9aaadc18a8e1c791893c0b38787496a34965c0ac65b8be070bee34b8e9\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"81d781411ece4bcbffb2a6cfb96cd292c62d79ac852099f61076130c9a909c75\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "failure",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50440055993",
+              "name": "LunaOS formal verification",
+              "path": ".github/workflows/formal-verification.yml",
+              "run_started_at": "2026-12-19T03:52:30Z",
+              "status": "completed",
+              "updated_at": "2026-12-19T04:22:53Z"
+            }
+          ]
+        },
+        "etag": "W/\"43035eec4c08471dbdf9cc17fdfa90e0e731668bfe581f8f2cde8db3c098e2e0\""
+      }
+    },
+    "KernelGhost-gif/orbit": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-08T11:53:49Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-08T11:53:49Z",
+              "email": "noreply@github.com",
+              "name": "GitHub"
+            },
+            "message": "Verify Gap 4 gRPC control plane, agents and explicit failover gates (#36)\n\n* Add current tonic and prost workspace dependencies\n\n* Add tonic gRPC runtime and protobuf code generation dependencies\n\n* Generate tonic service clients and servers from the ORBIT protobuf contract\n\n* Fix workspace tonic dependency line breaks\n\n* Fix protobuf build script line breaks\n\n* Complete control-plane heartbeats deployment CRUD and Raft wire fields\n\n* Add domain and Raft dependencies plus hermetic protoc\n\n* Enable Tokio process management and TCP stream wrappers\n\n* Use hermetic vendored protoc for generated tonic client/server code\n\n* Enable broadcast stream adapters for live gRPC subscriptions\n\n* Include snapshot leader identity in InstallSnapshot stream\n\n* Implement tonic consensus control-plane deployment agent and telemetry RPC servers\n\n* Expose Raft quorum and membership metadata for RPC readiness checks\n\n* Persist observed-state protobufs through serializable domain records\n\n* Expose generated protobuf types and gRPC service implementations\n\n* Run REST and generated tonic gRPC servers side by side\n\n* Declare direct CRC dependency for validating replicated log entries\n\n* Tag agent log entries with workload identity and timestamp\n\n* Stream real workload-specific log records with CRC and timestamps\n\n* Use current integer parity API in odd Raft membership validation\n\n* Collapse WAL monotonic-index checks for current strict Clippy\n\n* Capture log time cursor before moving request into stream task\n\n* Collapse remaining WAL recovery sequence check for Clippy\n\n* Collapse Netlink ACK sequence check for strict Clippy\n\n* Account for completed InstallSnapshot transfer in leader replication indexes\n\n* Load configured Raft peers as lazy tonic channels and configure voter membership\n\n* Add remote Raft elections replication snapshot transfer and quorum ReadIndex\n\n* Commit API mutations only after Raft majority and durable snapshot\n\n* Await majority-committed mutations and quorum-confirmed reads in RPC handlers\n\n* Apply and snapshot follower state after remote replication and snapshot streams\n\n* Collapse runtime termination and network cleanup conditions for strict Clippy\n\n* Link the CLI to generated tonic service clients\n\n* Add real gRPC cluster node deploy service and log CLI commands\n\n* Match tonic client snapshot stream and mutable Raft ReadIndex APIs\n\n* Correct iterator closure terminator in snapshot transfer stream\n\n* Desynchronize Raft elections and close follower replay/watch event races\n\n* Dispatch failed workload restarts with real committed fencing epochs and launch payloads\n\n* Move snapshot leader identity into tonic streaming closure\n\n* Add three-process Raft deployment and SIGKILL failover acceptance test\n\n* Verify follower convergence through an explicitly local diagnostic read\n\n* Keep OCI pulling and runtime execution outside Tokio; create Tokio only for gRPC CLI commands\n\n* Fix the remaining strict Clippy issues in Raft driver and workload log stream\n\n* Clear remaining strict Clippy warnings in gRPC peer and log handlers\n\n* Add explicit agent lease-renewal RPC to the generated service contract\n\n* Add per-node agent lease state and serialized command execution\n\n* Implement agent lease expiry, stale-term workload reaping and lease renewal\n\n* Enforce agent heartbeat leases and stop stale workloads before fencing updates\n\n* Renew remote agent leases after Raft-committed node registration and heartbeats\n\n* Return the full committed fencing token from node registration\n\n* Expose a standalone local agent gRPC server and full registration fencing tokens\n\n* Export the standalone Agent server entry point\n\n* Add libc for Linux node resource sampling in the agent daemon\n\n* Add standalone agent process with gRPC server and node heartbeat client\n\n* Separate Agent gRPC service from the control-plane server process\n\n* Point orbit logs at the node Agent endpoint instead of the control-plane API\n\n* Unify HTTP and gRPC server error types in the API executable\n\n* Keep every gRPC CLI subcommand on the explicit runtime bridge\n\n* Remove unused control-plane crate dependency from gRPC API\n\n* Persist the committed Raft fencing epoch with every node heartbeat\n\n* Retry node registration until a Raft leader is ready and recover heartbeats\n\n* Add cancellation for incomplete Raft ReadIndex quorum contexts\n\n* Bound peer RPCs, apply leader no-op commits and avoid redundant follower state broadcasts\n\n* Complete single-voter ReadIndex immediately without allocating pending context\n\n* Cancel failed ReadIndex contexts and retry peers after snapshot catch-up\n\n* Test agent lease expiry and process termination before fencing advance\n\n* Remove unused PathBuf import after splitting Agent server\n\n* Add explicit linearizable versus local diagnostic deployment reads\n\n* Serve follower diagnostics as local reads while keeping linearizable reads quorum-backed\n\n* Remove unused tonic Code import from the process-level failover test\n\n* Import PathBuf only in the agent lease test module\n\n* Fix three-node failover test imports, use local follower read and satisfy strict Clippy\n\n* Document verified gRPC peer transport, node agents and Gap 4 verification\n\n* Document generated gRPC control plane, peer transport, standalone agents and remaining Gap 5/6 limits\n\n* Record verified gRPC control-plane/agent gates and precise remaining orchestration/auth/security blockers\n\n* Document generated gRPC contracts, fixed Raft peer bootstrap and agent lease fencing\n\n* Add explicit three-process gRPC failover and Agent lease-fencing CI gate"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/orbit/commit/381a3d4bea2bfe9ee80db089fb9a8a98b3fed0bc",
+          "sha": "381a3d4bea2bfe9ee80db089fb9a8a98b3fed0bc"
+        },
+        "etag": "W/\"c84b888a633557910c9bafd8f6a1c9212bc85cbc73050ae08003ee4edab19ccd\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"add8352179277af80dd5f82a85df78fa4f0d1fdad7a5bd78aa8c8631d7b90707\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/orbit/actions/runs/48054196392",
+              "name": "ORBIT CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-08T11:53:53Z",
+              "status": "completed",
+              "updated_at": "2026-12-08T11:57:45Z"
+            }
+          ]
+        },
+        "etag": "W/\"fc7edeb6149f6b20748f3f01b6b8ebca0cf8040bad4d5be9252a358b0d56995d\""
+      }
+    },
+    "KernelGhost-gif/peer-grid": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-18T17:35:13Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-18T17:35:13Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Patch crash-safe journal recovery and expand chaos coverage"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/peer-grid/commit/a698ab71c74fc1c7951848b80d5621593a34f94f",
+          "sha": "a698ab71c74fc1c7951848b80d5621593a34f94f"
+        },
+        "etag": "W/\"a44f2c1802c83f60856c03c9fbf263174033c4cc674c98f11355ccc04f9b8b4d\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"48a6953a3a5e9e77e28f520a974cf5576bcb67f3d49e446dde0b7cad8991f75e\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": []
+        },
+        "etag": "W/\"7a4383da98554f03cd6b220558c0986877a2cad2af973d4772302c2118ce9afa\""
+      },
+      "status": {
+        "data": {
+          "state": "pending",
+          "statuses": [],
+          "total_count": 0
+        },
+        "etag": "W/\"6c2de6b513066321fe20d68e3407b459a4ea9d69f84f0547ba270c5c828854ab\""
+      }
+    },
+    "KernelGhost-gif/physical-world-engine": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-18T17:09:16Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-18T17:09:16Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "style: format scaled inertia tensor determinant"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/physical-world-engine/commit/3fc551aeab7211d59bd994d01a9f86ddce7b9b5d",
+          "sha": "3fc551aeab7211d59bd994d01a9f86ddce7b9b5d"
+        },
+        "etag": "W/\"61ca932e0f5cd0e5a272c941488f35bddf8487fcf1dde3fc8f29f2f43938f5ec\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"742fb910078047ef49403f90e5ac85f913d03dd81357363cce60c17c4a6e1b99\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/physical-world-engine/actions/runs/50346084168",
+              "name": "Rust CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-18T17:09:21Z",
+              "status": "completed",
+              "updated_at": "2026-12-18T17:09:48Z"
+            }
+          ]
+        },
+        "etag": "W/\"7953a4cbace3a5b4be060e2a1874202ff932989b1bf3b5e310cb4122ed23a23d\""
+      }
+    },
+    "KernelGhost-gif/replaylab": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-18T17:27:11Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-18T17:27:11Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Correct nested JSON-pointer diff test fixture"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/replaylab/commit/55d68efd2970616f6881751e491b57541aaa479a",
+          "sha": "55d68efd2970616f6881751e491b57541aaa479a"
+        },
+        "etag": "W/\"bcd099184b8f021caf69bd9a92e7af7b43a072552245e13d5d4fc54663774977\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"3b018c8af994897377e9e387dd86073dc8174397b29a9367a2a0ed8df3d23887\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/replaylab/actions/runs/50349491686",
+              "name": "CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-18T17:27:16Z",
+              "status": "completed",
+              "updated_at": "2026-12-18T17:27:52Z"
+            }
+          ]
+        },
+        "etag": "W/\"b5f13acc83f1e5a490070510201dbf861d9c8a65a85f0d2a05e94f1ad64caed2\""
+      }
+    },
+    "KernelGhost-gif/resource-autopsy": {
+      "commit": {
+        "data": {
+          "commit": {
+            "author": {
+              "date": "2026-12-19T04:16:15Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "committer": {
+              "date": "2026-12-19T04:16:15Z",
+              "email": "suhith4ever@gmail.com",
+              "name": "KernelGhost-gif"
+            },
+            "message": "Build Linux resource diagnostics and investigation engine"
+          },
+          "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/a0a766c166f53472a02a8abbee06f01b6c713256",
+          "sha": "a0a766c166f53472a02a8abbee06f01b6c713256"
+        },
+        "etag": "W/\"201407bdcf7ccf139c8ac07e257a32a1fdb961a085ff136a9e38e4c269fe9583\""
+      },
+      "release": {
+        "data": null,
+        "etag": null
+      },
+      "repository": {
+        "data": {
+          "default_branch": "main",
+          "private": false
+        },
+        "etag": "W/\"2632c75fa44afe481f1f582779249dcc43bda76d2c2911a3407f49951ee2135f\""
+      },
+      "runs": {
+        "data": {
+          "workflow_runs": [
+            {
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50442303980",
+              "name": "CI",
+              "path": ".github/workflows/ci.yml",
+              "run_started_at": "2026-12-19T04:16:24Z",
+              "status": "completed",
+              "updated_at": "2026-12-19T04:16:44Z"
+            }
+          ]
+        },
+        "etag": "W/\"965b82012b410623ea9e220d91e55e8f9a78f138f8351c6154bf740b32b9e3eb\""
       }
     },
     "KernelGhost-gif/szh": {
