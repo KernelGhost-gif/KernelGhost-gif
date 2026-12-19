@@ -41,12 +41,12 @@
   <line x1="870" y1="0" x2="870" y2="338" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
 
   <!-- Left editorial block -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif">
+  <g font-family="'Inter Display', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
     <rect x="76" y="64" width="292" height="28" rx="14" fill="#0E2230" stroke="#34D399" stroke-opacity="0.38" stroke-width="1"/>
     <circle cx="94" cy="78" r="4" fill="#34D399"/>
     <text x="108" y="82.5" fill="#99F6E4" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">KERNELGHOST  //  SYSTEMS LAB</text>
 
-    <text x="74" y="168" fill="#F8FAFC" font-size="68" font-weight="700" letter-spacing="-2.6">BUILDING BELOW</text>
+    <text x="74" y="168" fill="#F8FAFC" font-size="66" font-weight="650" letter-spacing="-2.1">BUILDING BELOW</text>
     <text x="74" y="240" fill="#F8FAFC" font-size="68" font-weight="700" letter-spacing="-2.6">THE <tspan fill="url(#accent)">SURFACE.</tspan></text>
 
     <rect x="76" y="262" width="68" height="3.5" rx="2" fill="url(#accent)"/>
@@ -61,7 +61,7 @@
   </g>
 
   <!-- Right layered stack schematic -->
-  <g transform="translate(918 52)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif">
+  <g transform="translate(918 52)" font-family="'Inter Display', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
     <!-- Vertical spine -->
     <line x1="226" y1="22" x2="226" y2="238" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 5"/>
 
