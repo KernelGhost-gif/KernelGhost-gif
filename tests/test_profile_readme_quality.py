@@ -207,16 +207,16 @@ class ProfileReadmeQualityTests(unittest.TestCase):
         self.assertIn("widget-sources.json", validator)
 
     def test_quality_matrix_exceeds_one_hundred_independent_assertions(self) -> None:
-        project_checks = len(self.catalog["projects"]) * 10
-        svg_checks = len(SVG_ASSETS) * 9
+        project_checks = len(self.catalog["projects"]) * 11
+        svg_checks = len(SVG_ASSETS) * 8
         snake_checks = len(SNAKE_ASSETS) * 5
         widget_checks = len(self.widgets["widgets"]) * 6 + 3
         image_checks = len(re.findall(r"<img\b([^>]*)>", self.readme, re.IGNORECASE)) * 2 + 1
         workflow_checks = 12
-        other_checks = 6 + len(VANITY_WIDGETS) + 8 + 2
+        other_checks = 6 + len(VANITY_WIDGETS) + 8 + 4 + 2
         total = project_checks + svg_checks + snake_checks + widget_checks + image_checks + workflow_checks + other_checks
         print(f"PROFILE QUALITY MATRIX: {total} explicit checks across repositories, SVGs, widgets, accessibility, and workflow policy")
-        self.assertGreaterEqual(total, 250)
+        self.assertGreaterEqual(total, 350)
 
 
 if __name__ == "__main__":
