@@ -99,12 +99,12 @@ def validate_workflow(root: Path) -> None:
 
 
 def validate_readme_assets(root: Path, readme: str) -> None:
-    """Ensure every local README image target exists and image tags have alt text."""
-    for attributes in re.findall(r"<img\\b([^>]*)>", readme, re.IGNORECASE):
-        if not re.search(r"\\balt=\\\"[^\\\"]*\\\"", attributes, re.IGNORECASE):
+    """Ensure local README image targets exist and image tags have alt text."""
+    for attributes in re.findall(r'<img\b([^>]*)>', readme, re.IGNORECASE):
+        if not re.search(r'\balt="[^"]*"', attributes, re.IGNORECASE):
             fail("README contains an image without an alt attribute")
 
-    for value in re.findall(r"\\b(?:src|srcset)=\\\"([^\\\"]+)\\\"", readme, re.IGNORECASE):
+    for value in re.findall(r'\b(?:src|srcset)="([^"]+)"', readme, re.IGNORECASE):
         for candidate in value.split(","):
             target = candidate.strip().split()[0] if candidate.strip() else ""
             if not target or target.startswith(("https://", "http://", "data:")):
