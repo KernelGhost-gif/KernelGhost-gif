@@ -84,7 +84,9 @@ class ProfileReadmeQualityTests(unittest.TestCase):
                 self.assertEqual(parsed.scheme, "https")
                 self.assertEqual(parsed.netloc, "github.com")
                 self.assertIn(url, self.readme)
-                self.assertIn(f"[{name}](", self.readme)
+                html_link = f'<a href="{url}">{name}</a>' in self.readme
+                markdown_link = f"[{name}](" in self.readme
+                self.assertTrue(html_link or markdown_link)
 
     def test_every_static_svg_has_eight_accessibility_and_safety_properties(self) -> None:
         for relative in SVG_ASSETS:
