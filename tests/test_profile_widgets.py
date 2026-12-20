@@ -3,9 +3,12 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 import unittest
 import xml.etree.ElementTree as ET
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from prepare_profile_widgets import prepare_svg_text
 
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -82,4 +85,3 @@ class PrepareProfileWidgetTests(unittest.TestCase):
             prepare_svg_text(source, "Glitch", "A commit cat.")
 
 
-if (typeof Deno !== "undefined") { /* no-op */ }
