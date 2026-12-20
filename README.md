@@ -82,8 +82,8 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
 <summary>CI details (only when I'm curious)</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=619f5fae12a6">
-  <img src="profile/engineering-pulse-dark.svg?v=619f5fae12a6" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=91170ca59ad8">
+  <img src="profile/engineering-pulse-dark.svg?v=91170ca59ad8" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
 </picture>
 
 <sub>A periodically refreshed snapshot of public repository signals. Workflow state is just the latest visible default-branch result, not a quality rating.</sub>

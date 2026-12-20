@@ -48,17 +48,17 @@
     {
       "ci": {
         "source": "actions",
-        "state": "running",
-        "updated_at": "2026-12-20T12:09:16Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623145889",
+        "state": "success",
+        "updated_at": "2026-12-20T12:18:43Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654208",
         "workflow": "LunaOS formal verification"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T12:08:53Z",
-        "message": "fix(shell): lock Control Center column widths so right media card stays aligned",
-        "sha": "95335d8f2b06bb6b5dd4e80b816969b04ca9f14784b8702cc028361858a15611",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/95335d8f2b06bb6b5dd4e80b816969b04ca9f14784b8702cc028361858a15611"
+        "date": "2026-12-20T12:13:51Z",
+        "message": "polish(shell): clean uniform frosted glass dock with 48px icons",
+        "sha": "b023f5366e44b9f2a4778c85a3ec39eb410eacd0f1212c61153f458e5a7ca7e2",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/b023f5366e44b9f2a4778c85a3ec39eb410eacd0f1212c61153f458e5a7ca7e2"
       },
       "name": "LunaOS",
       "release": null,
@@ -142,16 +142,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T04:14:56Z",
-        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50579681209",
+        "updated_at": "2026-12-20T13:36:31Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632059038",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T04:14:14Z",
-        "message": "Add evidence-ranked boot diagnosis",
-        "sha": "85b5b2b4547588a867008445a3bb15863cfac9c1",
-        "url": "https://github.com/KernelGhost-gif/boottrace/commit/85b5b2b4547588a867008445a3bb15863cfac9c1"
+        "date": "2026-12-20T13:35:44Z",
+        "message": "Handle duration boundaries in compound systemd timestamps",
+        "sha": "cbc433f6a252e7dc7b791a98352102c68830b88f",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/cbc433f6a252e7dc7b791a98352102c68830b88f"
       },
       "name": "Boottrace",
       "release": null,
@@ -164,16 +164,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T06:51:20Z",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50593243388",
+        "updated_at": "2026-12-20T13:34:16Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50631861123",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T06:50:45Z",
-        "message": "Fix trace probe diagnostics and regression tests",
-        "sha": "6e43a20f2b16f6a304e95f638ef1f8621ed00e82",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/6e43a20f2b16f6a304e95f638ef1f8621ed00e82"
+        "date": "2026-12-20T13:33:46Z",
+        "message": "Improve process-level storage attribution",
+        "sha": "1abbedde9ec574939e14019a9ac9feb39b2ac718",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/1abbedde9ec574939e14019a9ac9feb39b2ac718"
       },
       "name": "Resource Autopsy",
       "release": null,
