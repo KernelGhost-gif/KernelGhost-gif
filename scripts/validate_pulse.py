@@ -154,7 +154,9 @@ def validate_profile_metadata(root: Path, readme: str) -> None:
             fail(f"promotional wording is not allowed in the project catalogue: {repo}")
         if item.get("url") != expected_url or expected_url not in readme:
             fail(f"project link is missing or non-canonical: {repo}")
-        if f"[{name}](" not in readme:
+        markdown_link = f"[{name}](" in readme
+        html_link = f'<a href="{expected_url}">{name}</a>' in readme
+        if not (markdown_link or html_link):
             fail(f"project label is missing from README: {name}")
 
     widget_path = root / "profile" / "widget-sources.json"
