@@ -2,56 +2,54 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:134e4a&height=180&section=header&text=KernelGhost&fontSize=44&fontColor=e2e8f0&fontFamily=Inter&fontAlignY=40&desc=bits%20of%20Linux,%20Rust%20and%20other%20experiments&descSize=15&descAlignY=62"
-    alt="KernelGhost — bits of Linux, Rust and other experiments"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:134e4a&height=156&section=header&text=KernelGhost&fontSize=40&fontColor=e2e8f0&fontFamily=Inter&fontAlignY=42&desc=Linux%20%20%E2%80%A2%20%20systems%20%20%E2%80%A2%20%20side%20projects&descSize=14&descAlignY=64"
+    alt="KernelGhost — Linux, systems, side projects"
     width="100%"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=17&duration=3600&pause=1200&color=94A3B8&center=true&vCenter=true&width=680&height=32&lines=Messing+with+Linux+and+systems+software;Building+small+tools%2C+usually+more+than+one;Learning+by+breaking+things+and+fixing+them"
-    alt="Messing with Linux and systems software; building small tools; learning by breaking and fixing things"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=3400&pause=1000&color=94A3B8&center=true&vCenter=true&width=700&height=30&lines=Tracing+what+happens+before+Linux+boots;Trying+to+make+slow+systems+less+mysterious;Writing+tools%2C+then+rewriting+them;A+mix+of+Rust%2C+C%2C+Go+and+terminal+tabs"
+    alt="Tracing Linux boot; investigating slow systems; writing and rewriting tools"
   />
 </p>
 
 <p align="center">
-  <a href="https://github.com/KernelGhost-gif?tab=repositories">repositories</a>
+  <a href="https://github.com/KernelGhost-gif?tab=repositories">repos</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/KernelGhost-gif?tab=activity">commits</a>
   &nbsp;·&nbsp;
   <a href="https://kernelghost-gif.github.io/">website</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/KernelGhost-gif?tab=activity">activity</a>
+  <a href="https://github.com/KernelGhost-gif/udroid-wiki">uDroid notes</a>
 </p>
 
 ---
 
-Hi, I'm KernelGhost. This is where I keep experiments around Linux, Rust, language tools, and infrastructure. Most of these repositories are works in progress; some are small side quests that got out of hand.
+Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, little utilities, and infrastructure ideas. Some projects are useful, some are me trying to understand how a thing works by building a smaller version of it.
 
-## On the bench
+## On the desk lately
 
-A few things I've been spending time on:
+<p align="center">
+  <img src="assets/workbench.svg?v=1" alt="Six open projects: boottrace, resource-autopsy, device-test-farm, dependency-trust-engine, runtime-permission-observer, and uDroid/SZH" width="100%">
+</p>
 
-- [Boottrace](https://github.com/KernelGhost-gif/boottrace) — following the boot process from firmware handoff to userspace.
-- [Resource Autopsy](https://github.com/KernelGhost-gif/resource-autopsy) — investigating why a Linux machine is slow.
-- [Device Test Farm](https://github.com/KernelGhost-gif/device-test-farm) — running tests across multiple computers and physical devices.
-- [Dependency Trust Engine](https://github.com/KernelGhost-gif/dependency-trust-engine) — exploring dependency risk beyond a list of known CVEs.
-- [Runtime Permission Observer](https://github.com/KernelGhost-gif/runtime-permission-observer) — looking at what processes actually do while running.
+## Other tabs
 
-## The rest of the workbench
-
-- [SZH](https://github.com/KernelGhost-gif/szh), [BrainOS](https://github.com/KernelGhost-gif/BrainOS), and [BrainOS Desktop](https://github.com/KernelGhost-gif/brainos-desktop) — Linux and desktop experiments.
-- [uDroid Download](https://github.com/KernelGhost-gif/udroid-download) and [Ubuntu on Android](https://github.com/KernelGhost-gif/ubuntu-on-android) — desktop Linux on Android.
-- [Tell Code](https://github.com/KernelGhost-gif/Tell-Code) — a sentence-shaped language and its Go runtime.
-- [Orbit](https://github.com/KernelGhost-gif/orbit), [ReplayLab](https://github.com/KernelGhost-gif/replaylab), and [Peer Grid](https://github.com/KernelGhost-gif/peer-grid) — distributed systems and debugging experiments.
-- [LunaOS](https://github.com/KernelGhost-gif/lunaos), [Atlas AI](https://github.com/KernelGhost-gif/atlas-ai), [Physical World Engine](https://github.com/KernelGhost-gif/physical-world-engine), and [CarFramework](https://github.com/KernelGhost-gif/CarFramework) — OS, AI, simulation, and hardware side quests.
+- **Linux & desktop:** [SZH](https://github.com/KernelGhost-gif/szh), [BrainOS](https://github.com/KernelGhost-gif/BrainOS), [BrainOS Desktop](https://github.com/KernelGhost-gif/brainos-desktop), [LunaOS](https://github.com/KernelGhost-gif/lunaos), [Linux fork](https://github.com/KernelGhost-gif/linux).
+- **Android Linux:** [uDroid Download](https://github.com/KernelGhost-gif/udroid-download), [Ubuntu on Android](https://github.com/KernelGhost-gif/ubuntu-on-android), [uDroid Wiki](https://github.com/KernelGhost-gif/udroid-wiki).
+- **Languages & tooling:** [Tell Code](https://github.com/KernelGhost-gif/Tell-Code), [AutoCorrect2](https://github.com/KernelGhost-gif/AutoCorrect2), [Agent Engineering Toolkit](https://github.com/KernelGhost-gif/agent-engineering-toolkit).
+- **Distributed & debugging:** [Orbit](https://github.com/KernelGhost-gif/orbit), [ReplayLab](https://github.com/KernelGhost-gif/replaylab), [Peer Grid](https://github.com/KernelGhost-gif/peer-grid).
+- **AI, simulation & hardware:** [Atlas AI](https://github.com/KernelGhost-gif/atlas-ai), [Physical World Engine](https://github.com/KernelGhost-gif/physical-world-engine), [CarFramework](https://github.com/KernelGhost-gif/CarFramework).
 
 ## A rough map
 
 <p align="center">
-  <img src="assets/project-map.svg?v=2" alt="A map of project areas: Linux and operating systems, distributed systems and debugging, language tools and security, AI and hardware" width="100%">
+  <img src="assets/project-map.svg?v=3" alt="Project areas grouped into Linux and operating systems, distributed systems and debugging, language tools and security, and AI and hardware" width="100%">
 </p>
 
-## Tools that show up in my projects
+## Tools that keep appearing
 
 <p align="center">
   <img
@@ -60,13 +58,13 @@ A few things I've been spending time on:
   />
 </p>
 
-## A little activity
+## Recent activity
 
 <p align="center">
   <a href="https://github.com/KernelGhost-gif?tab=activity">
     <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KernelGhost-gif&bg_color=0d1117&color=8b949e&line=238636&point=58a6ff&area=true&area_color=1b4332&hide_border=true&radius=8&height=240&days=31&custom_title=Last%2031%20days"
-      alt="GitHub activity over the last 31 days"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KernelGhost-gif&bg_color=0d1117&color=8b949e&line=238636&point=58a6ff&area=true&area_color=1b4332&hide_border=true&radius=8&height=220&days=31&custom_title=Last%2031%20days"
+      alt="GitHub commit activity over the last 31 days"
       width="100%"
     />
   </a>
@@ -76,24 +74,24 @@ A few things I've been spending time on:
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/contribution-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/contribution-snake.svg">
-    <img src="profile/contribution-snake.svg" alt="Contribution snake animation" width="100%">
+    <img src="profile/contribution-snake.svg" alt="Animated contribution calendar" width="100%">
   </picture>
 </p>
 
 <details>
-<summary>More repository details and CI snapshots</summary>
+<summary>CI details (only when I'm curious)</summary>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=619f5fae12a6">
-  <img src="profile/engineering-pulse-dark.svg?v=619f5fae12a6" alt="Recent CI status, commits, releases, and data freshness across selected repositories" width="100%">
+  <img src="profile/engineering-pulse-dark.svg?v=619f5fae12a6" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
 </picture>
 
-<sub>This is a periodically refreshed snapshot of public repository signals. PASS / FAIL / RUNNING refer to the latest visible default-branch workflow result, not a quality score.</sub>
+<sub>A periodically refreshed snapshot of public repository signals. Workflow state is just the latest visible default-branch result, not a quality rating.</sub>
 
 </details>
 
 ---
 
 <p align="center">
-  <sub>Still figuring things out. More experiments will probably appear here.</sub>
+  <sub>That's the current collection of tabs. More will probably appear.</sub>
 </p>
