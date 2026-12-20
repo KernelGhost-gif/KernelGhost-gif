@@ -19,7 +19,7 @@
       "name": "Orbit",
       "release": null,
       "repo": "KernelGhost-gif/orbit",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/orbit",
       "visibility": "public"
     },
@@ -41,29 +41,29 @@
       "name": "ReplayLab",
       "release": null,
       "repo": "KernelGhost-gif/replaylab",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/replaylab",
       "visibility": "public"
     },
     {
       "ci": {
         "source": "actions",
-        "state": "success",
-        "updated_at": "2026-12-20T12:18:11Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654096",
-        "workflow": "LunaOS fuzz smoke"
+        "state": "running",
+        "updated_at": "2026-12-20T14:04:29Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50634975069",
+        "workflow": "LunaOS hostile kernel regression"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T12:13:51Z",
-        "message": "polish(shell): clean uniform frosted glass dock with 48px icons",
-        "sha": "b023f5366e44b9f2a4778c85a3ec39eb410eacd0f1212c61153f458e5a7ca7e2",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/b023f5366e44b9f2a4778c85a3ec39eb410eacd0f1212c61153f458e5a7ca7e2"
+        "date": "2026-12-20T14:04:26Z",
+        "message": "style(shell): reduce glass tint opacity for clearer backdrop",
+        "sha": "ace82039a5dd6a4b1b2a09c759a3acc1527c43edcd9a56f8dc3f163764f420d9",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/ace82039a5dd6a4b1b2a09c759a3acc1527c43edcd9a56f8dc3f163764f420d9"
       },
       "name": "LunaOS",
       "release": null,
       "repo": "KernelGhost-gif/lunaos",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/lunaos",
       "visibility": "public"
     },
@@ -85,7 +85,7 @@
       "name": "Physical World Engine",
       "release": null,
       "repo": "KernelGhost-gif/physical-world-engine",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/physical-world-engine",
       "visibility": "public"
     },
@@ -107,7 +107,7 @@
       "name": "Agent Toolkit",
       "release": null,
       "repo": "KernelGhost-gif/agent-engineering-toolkit",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit",
       "visibility": "public"
     },
@@ -134,7 +134,7 @@
         "url": "https://github.com/KernelGhost-gif/Tell-Code/releases/tag/v0.3.8"
       },
       "repo": "KernelGhost-gif/Tell-Code",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/Tell-Code",
       "visibility": "public"
     },
@@ -142,21 +142,21 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T13:40:40Z",
-        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632473887",
+        "updated_at": "2026-12-20T13:54:07Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50633864197",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T13:39:56Z",
-        "message": "Compare critical-chain topology and timing across boots",
-        "sha": "3d58cf6b2d0f28845c83f05c4788cff266e25d71",
-        "url": "https://github.com/KernelGhost-gif/boottrace/commit/3d58cf6b2d0f28845c83f05c4788cff266e25d71"
+        "date": "2026-12-20T13:53:30Z",
+        "message": "Harden journal correlation boot and identity checks",
+        "sha": "71e8132a44d034042ff4b23849902b8247a0913e",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/71e8132a44d034042ff4b23849902b8247a0913e"
       },
       "name": "Boottrace",
       "release": null,
       "repo": "KernelGhost-gif/boottrace",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/boottrace",
       "visibility": "public"
     },
@@ -164,21 +164,21 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T13:44:31Z",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50632906565",
+        "updated_at": "2026-12-20T13:58:03Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50634240792",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T13:44:06Z",
-        "message": "Fix thermal trip-point metadata parsing",
-        "sha": "b18f7c3c26671a34d0caff33628b435d1ad740ee",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/b18f7c3c26671a34d0caff33628b435d1ad740ee"
+        "date": "2026-12-20T13:57:23Z",
+        "message": "Correct 0.6.0 regression test count",
+        "sha": "c9745145c53b8398845c48fe592846dce3506953",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/c9745145c53b8398845c48fe592846dce3506953"
       },
       "name": "Resource Autopsy",
       "release": null,
       "repo": "KernelGhost-gif/resource-autopsy",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/resource-autopsy",
       "visibility": "public"
     },
@@ -200,7 +200,7 @@
       "name": "Device Test Farm",
       "release": null,
       "repo": "KernelGhost-gif/device-test-farm",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/device-test-farm",
       "visibility": "public"
     },
@@ -222,7 +222,7 @@
       "name": "SZH",
       "release": null,
       "repo": "KernelGhost-gif/szh",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/szh",
       "visibility": "public"
     },
@@ -244,7 +244,7 @@
       "name": "BrainOS Desktop",
       "release": null,
       "repo": "KernelGhost-gif/brainos-desktop",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/brainos-desktop",
       "visibility": "public"
     },
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }

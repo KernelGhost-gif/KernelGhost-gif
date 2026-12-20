@@ -155,21 +155,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T13:39:56Z",
+              "date": "2026-12-20T13:53:30Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T13:39:56Z",
+              "date": "2026-12-20T13:53:30Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "Compare critical-chain topology and timing across boots"
+            "message": "Harden journal correlation boot and identity checks"
           },
-          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/3d58cf6b2d0f28845c83f05c4788cff266e25d71",
-          "sha": "3d58cf6b2d0f28845c83f05c4788cff266e25d71"
+          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/71e8132a44d034042ff4b23849902b8247a0913e",
+          "sha": "71e8132a44d034042ff4b23849902b8247a0913e"
         },
-        "etag": "W/\"a51940efc5015481915e219e9c99eed0f6e8f288c04213e9383ecea54df0e907\""
+        "etag": "W/\"70d812c548b8646e5edc488eb5159c7d7fbb6d14b86e391d869484148a8a7a52\""
       },
       "release": {
         "data": null,
@@ -180,23 +180,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"154c3fc271a1dbf11fba9c53ddcc6e1876a6eccadc12830f7cba4eeff7f36be8\""
+        "etag": "W/\"ef92b98a190984a5e6f935a66a60f55c11f526f133840745f41e322d1f88a1ae\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632473887",
+              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50633864197",
               "name": "CI",
               "path": ".github/workflows/ci.yml",
-              "run_started_at": "2026-12-20T13:40:01Z",
+              "run_started_at": "2026-12-20T13:53:35Z",
               "status": "completed",
-              "updated_at": "2026-12-20T13:40:40Z"
+              "updated_at": "2026-12-20T13:54:07Z"
             }
           ]
         },
-        "etag": "W/\"059903ff6afd71d4de1bf7c1d964b7866f1381d2532cc2a14b607f455dc6ea68\""
+        "etag": "W/\"8bcf13341db5c04666380ea9cb81603b7a0a96d4cf66b2b3b2a845781188f1bf\""
       }
     },
     "KernelGhost-gif/brainos-desktop": {
@@ -349,21 +349,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T12:13:51Z",
+              "date": "2026-12-20T14:04:26Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T12:13:51Z",
+              "date": "2026-12-20T14:04:26Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "polish(shell): clean uniform frosted glass dock with 48px icons"
+            "message": "style(shell): reduce glass tint opacity for clearer backdrop"
           },
-          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/b023f5366e44b9f2a4778c85a3ec39eb410eacd0f1212c61153f458e5a7ca7e2",
-          "sha": "b023f5366e44b9f2a4778c85a3ec39eb410eacd0f1212c61153f458e5a7ca7e2"
+          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/ace82039a5dd6a4b1b2a09c759a3acc1527c43edcd9a56f8dc3f163764f420d9",
+          "sha": "ace82039a5dd6a4b1b2a09c759a3acc1527c43edcd9a56f8dc3f163764f420d9"
         },
-        "etag": "W/\"1d7f2b8a9e4c2158a369e0dc7d332307eb3955a5ae1c3f5680edefc9a6276b11\""
+        "etag": "W/\"bd719cd463855489e175baec26f639ba6c1147a1321266fadc13ba9910b83323\""
       },
       "release": {
         "data": null,
@@ -374,23 +374,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"e930cfd9f1604333fa2c30af1df937a517ca92c21ed716c2383110229d5a2707\""
+        "etag": "W/\"9dd07b984a13f95fa72c036e108b742b5187895e56cd2d48285a73545586e6bc\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
-              "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654096",
-              "name": "LunaOS fuzz smoke",
-              "path": ".github/workflows/fuzz-smoke.yml",
-              "run_started_at": "2026-12-20T12:13:55Z",
-              "status": "completed",
-              "updated_at": "2026-12-20T12:18:11Z"
+              "conclusion": null,
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50634975069",
+              "name": "LunaOS hostile kernel regression",
+              "path": ".github/workflows/hostile-kernel-tests.yml",
+              "run_started_at": "2026-12-20T14:04:29Z",
+              "status": "pending",
+              "updated_at": "2026-12-20T14:04:29Z"
             }
           ]
         },
-        "etag": "W/\"3bfcea2309f26430010a46f404e837426ed7cfb74cac3601e9fa5e0187506fb8\""
+        "etag": "W/\"896e4a27fb86e0a1d1abe114a84b17baa82b98c5f6f6ce2bb630179b7dad2c14\""
       }
     },
     "KernelGhost-gif/orbit": {
@@ -592,21 +592,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T13:44:06Z",
+              "date": "2026-12-20T13:57:23Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T13:44:06Z",
+              "date": "2026-12-20T13:57:23Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "Fix thermal trip-point metadata parsing"
+            "message": "Correct 0.6.0 regression test count"
           },
-          "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/b18f7c3c26671a34d0caff33628b435d1ad740ee",
-          "sha": "b18f7c3c26671a34d0caff33628b435d1ad740ee"
+          "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/c9745145c53b8398845c48fe592846dce3506953",
+          "sha": "c9745145c53b8398845c48fe592846dce3506953"
         },
-        "etag": "W/\"ef4333e077c3b647aab92eaa9c88dfd50c2b20158e1c2e8e2a653bc1e039f3ee\""
+        "etag": "W/\"c56f0dc3ab51fd221b42f0b0ef3027c9f0a8a435247d6bcd958f5e5816e183dd\""
       },
       "release": {
         "data": null,
@@ -617,23 +617,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"d8f5414f1d04d49fd3ad6d76325334b242c517ccd6133c0b0fb8d5fa80d61e9b\""
+        "etag": "W/\"b5165729c6624a87c43aff70d2cba266fb61a0125f0aea13cdb5a992eb931ffc\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50632906565",
+              "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50634240792",
               "name": "CI",
               "path": ".github/workflows/ci.yml",
-              "run_started_at": "2026-12-20T13:44:11Z",
+              "run_started_at": "2026-12-20T13:57:28Z",
               "status": "completed",
-              "updated_at": "2026-12-20T13:44:31Z"
+              "updated_at": "2026-12-20T13:58:03Z"
             }
           ]
         },
-        "etag": "W/\"fedfe6e120b12f503a587fdbcc2acbe616d40fd975df841f6bfce0cf99767513\""
+        "etag": "W/\"fff8cc9408285058bc6feabf24c36f1d392a55c697f18b68b44adc3fd44dd90d\""
       }
     },
     "KernelGhost-gif/szh": {
