@@ -381,16 +381,16 @@
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654208",
-              "name": "LunaOS formal verification",
-              "path": ".github/workflows/formal-verification.yml",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654096",
+              "name": "LunaOS fuzz smoke",
+              "path": ".github/workflows/fuzz-smoke.yml",
               "run_started_at": "2026-12-20T12:13:55Z",
               "status": "completed",
-              "updated_at": "2026-12-20T12:18:43Z"
+              "updated_at": "2026-12-20T12:18:11Z"
             }
           ]
         },
-        "etag": "W/\"c0c418586f40cf815943c3d4fba861664ff1b92276f66792bab827279b806266\""
+        "etag": "W/\"3bfcea2309f26430010a46f404e837426ed7cfb74cac3601e9fa5e0187506fb8\""
       }
     },
     "KernelGhost-gif/orbit": {

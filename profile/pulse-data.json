@@ -49,9 +49,9 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T12:18:43Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654208",
-        "workflow": "LunaOS formal verification"
+        "updated_at": "2026-12-20T12:18:11Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623654096",
+        "workflow": "LunaOS fuzz smoke"
       },
       "default_branch": "main",
       "last_commit": {
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "live",
+      "source_state": "cached",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }
