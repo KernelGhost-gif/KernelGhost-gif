@@ -32,7 +32,18 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
 ## On the desk lately
 
 <p align="center">
-  <img src="assets/workbench.svg?v=1" alt="Six open projects: boottrace, resource-autopsy, device-test-farm, dependency-trust-engine, runtime-permission-observer, and uDroid/SZH" width="100%">
+  <img src="assets/workbench.svg?v=2" alt="Six open projects: boottrace, resource-autopsy, device-test-farm, dependency-trust-engine, runtime-permission-observer, and uDroid/SZH" width="100%">
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/KernelGhost-gif/boottrace">boottrace</a> ·
+    <a href="https://github.com/KernelGhost-gif/resource-autopsy">resource-autopsy</a> ·
+    <a href="https://github.com/KernelGhost-gif/device-test-farm">device-test-farm</a> ·
+    <a href="https://github.com/KernelGhost-gif/dependency-trust-engine">dependency-trust-engine</a> ·
+    <a href="https://github.com/KernelGhost-gif/runtime-permission-observer">runtime-permission-observer</a> ·
+    <a href="https://github.com/KernelGhost-gif/udroid-download">uDroid</a>
+  </sub>
 </p>
 
 ## Other tabs
@@ -46,7 +57,7 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
 ## A rough map
 
 <p align="center">
-  <img src="assets/project-map.svg?v=3" alt="Project areas grouped into Linux and operating systems, distributed systems and debugging, language tools and security, and AI and hardware" width="100%">
+  <img src="assets/project-map.svg?v=2" alt="Project areas grouped into Linux systems, distributed systems and debugging, languages and security, and Android, AI, and hardware" width="100%">
 </p>
 
 ## Tools that keep appearing
@@ -56,6 +67,10 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
     src="https://skillicons.dev/icons?i=linux,arch,ubuntu,rust,c,cpp,go,python,bash,js,git,github,githubactions,docker,cmake,qt,raspberrypi,arduino&perline=9"
     alt="Linux, Arch, Ubuntu, Rust, C, C++, Go, Python, Bash, JavaScript, Git, GitHub, GitHub Actions, Docker, CMake, Qt, Raspberry Pi and Arduino"
   />
+</p>
+
+<p align="center">
+  <sub>Rust · C · C++ · Go · Python · Bash · Linux · Git · Qt · Docker · Raspberry Pi</sub>
 </p>
 
 ## Recent activity
@@ -69,6 +84,9 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
     />
   </a>
 </p>
+<p align="center">
+  <sub>If the shared activity graph is unavailable, the <a href="https://github.com/KernelGhost-gif?tab=activity">GitHub activity page</a> is the fallback.</sub>
+</p>
 
 <p align="center">
   <picture>
@@ -79,7 +97,11 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
 </p>
 
 <details>
-<summary>CI details (only when I'm curious)</summary>
+<summary>Widget sources, fallbacks, and CI details</summary>
+
+**External widgets:** [Capsule Render](https://github.com/kyechan99/capsule-render) · [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) · [Skill Icons](https://github.com/tandpfun/skill-icons) · [Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) · [Platane/snk](https://github.com/Platane/snk).
+
+The contribution snake is generated into this repository by a commit-pinned action. The activity graph uses a shared public service and may be rate-limited; the GitHub activity link above remains available.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=ea558fc223f8">
