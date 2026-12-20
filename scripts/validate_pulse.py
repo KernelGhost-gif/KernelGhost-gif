@@ -104,16 +104,23 @@ def validate_readme_assets(root: Path, readme: str) -> None:
         if not re.search(r'\balt="[^"]*"', attributes, re.IGNORECASE):
             fail("README contains an image without an alt attribute")
 
-    for value in re.findall(r'\b(?:src|srcset)="([^"]+)"', readme, re.IGNORECASE):
+    def check_target(target: str) -> None:
+        target = target.strip()
+        if not target or target.startswith(("https://", "http://", "data:")):
+            return
+        relative = target.split("?", 1)[0].split("#", 1)[0]
+        if relative.startswith("/") or ".." in Path(relative).parts:
+            fail(f"README contains an unsafe local asset path: {relative}")
+        if not (root / relative).is_file():
+            fail(f"README references a missing local asset: {relative}")
+
+    for value in re.findall(r'\bsrc="([^"]+)"', readme, re.IGNORECASE):
+        check_target(value)
+
+    for value in re.findall(r'\bsrcset="([^"]+)"', readme, re.IGNORECASE):
         for candidate in value.split(","):
             target = candidate.strip().split()[0] if candidate.strip() else ""
-            if not target or target.startswith(("https://", "http://", "data:")):
-                continue
-            relative = target.split("?", 1)[0].split("#", 1)[0]
-            if relative.startswith("/") or ".." in Path(relative).parts:
-                fail(f"README contains an unsafe local asset path: {relative}")
-            if not (root / relative).is_file():
-                fail(f"README references a missing local asset: {relative}")
+            check_target(target)
 
 
 def validate_repository(root: Path) -> None:
