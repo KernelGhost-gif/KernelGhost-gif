@@ -123,6 +123,71 @@ def validate_readme_assets(root: Path, readme: str) -> None:
             check_target(target)
 
 
+def validate_profile_metadata(root: Path, readme: str) -> None:
+    """Validate the user-facing project catalogue and third-party widget manifest."""
+    catalog_path = root / "profile" / "project-catalog.json"
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    projects = catalog.get("projects", [])
+    if catalog.get("schema_version") != 1 or catalog.get("owner") != "KernelGhost-gif":
+        fail("invalid profile project catalogue header")
+    if len(projects) < 20:
+        fail("profile project catalogue is unexpectedly small")
+    slugs = [str(item.get("repo", "")) for item in projects]
+    if len({slug.casefold() for slug in slugs}) != len(slugs):
+        fail("profile project catalogue contains duplicate repositories")
+    areas = {
+        "systems", "testing", "security", "android", "languages", "tooling",
+        "distributed", "debugging", "ai", "simulation", "hardware",
+    }
+    for item in projects:
+        repo = str(item.get("repo", ""))
+        name = str(item.get("name", ""))
+        summary = str(item.get("summary", ""))
+        expected_url = f"https://github.com/KernelGhost-gif/{repo}"
+        if not re.fullmatch(r"[A-Za-z0-9._-]+", repo):
+            fail(f"invalid project repository slug: {repo}")
+        if item.get("area") not in areas:
+            fail(f"unknown project area for {repo}")
+        if not 20 <= len(summary) <= 120:
+            fail(f"project summary length is invalid for {repo}")
+        if re.search(r"\b(best|leading|world-class|award-winning|number one)\b", summary, re.IGNORECASE):
+            fail(f"promotional wording is not allowed in the project catalogue: {repo}")
+        if item.get("url") != expected_url or expected_url not in readme:
+            fail(f"project link is missing or non-canonical: {repo}")
+        if f"[{name}](" not in readme:
+            fail(f"project label is missing from README: {name}")
+
+    widget_path = root / "profile" / "widget-sources.json"
+    manifest = json.loads(widget_path.read_text(encoding="utf-8"))
+    widgets = manifest.get("widgets", [])
+    if manifest.get("schema_version") != 1 or len(widgets) < 5:
+        fail("invalid or incomplete widget source manifest")
+    widget_ids = [str(item.get("id", "")) for item in widgets]
+    if len(set(widget_ids)) != len(widget_ids):
+        fail("widget source manifest contains duplicate IDs")
+    for widget in widgets:
+        for field in ("id", "provider", "purpose", "fallback"):
+            if not str(widget.get(field, "")).strip():
+                fail(f"widget manifest entry is missing {field}")
+        url = str(widget.get("url", ""))
+        if not url.startswith("https://") or url not in readme:
+            fail(f"widget source is not linked from the README: {widget.get('id')}")
+
+    snake_files = (
+        root / "profile" / "contribution-snake.svg",
+        root / "profile" / "contribution-snake-dark.svg",
+    )
+    for path in snake_files:
+        try:
+            svg_root = ET.parse(path).getroot()
+        except (ET.ParseError, OSError) as error:
+            fail(f"{path}: invalid contribution snake SVG: {error}")
+        if svg_root.tag != SVG_NS + "svg":
+            fail(f"{path}: contribution snake is not SVG")
+        if not any(node.tag.rsplit("}", 1)[-1] == "desc" for node in svg_root.iter()):
+            fail(f"{path}: contribution snake is missing its description")
+
+
 def validate_repository(root: Path) -> None:
     config = json.loads((root / "profile" / "projects.json").read_text(encoding="utf-8"))
     projects = config.get("projects", [])
@@ -156,6 +221,7 @@ def validate_repository(root: Path) -> None:
 
     readme = (root / "README.md").read_text(encoding="utf-8")
     validate_readme_assets(root, readme)
+    validate_profile_metadata(root, readme)
     if "<picture>" not in readme or "prefers-color-scheme: light" not in readme:
         fail("README does not provide a dark/light picture source")
     for local_asset in ("assets/workbench.svg", "assets/project-map.svg", "profile/contribution-snake.svg", "profile/contribution-snake-dark.svg"):
