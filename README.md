@@ -93,5 +93,5 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
 ---
 
 <p align="center">
-  <sub>That's the current collection of tabs. More will probably appear.</sub>
+  <img src="assets/footer.svg?v=1" alt="" width="100%">
 </p>
