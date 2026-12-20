@@ -9,14 +9,6 @@ on:
       - main
     paths:
       - ".github/workflows/profile-pulse.yml"
-      - "README.md"
-      - "assets/**"
-      - "profile/projects.json"
-      - "profile/project-catalog.json"
-      - "profile/widget-sources.json"
-      - "scripts/**"
-      - "tests/**"
-      - ".gitignore"
 
 permissions:
   contents: write
