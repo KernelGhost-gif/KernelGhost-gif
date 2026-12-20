@@ -98,6 +98,24 @@ def validate_workflow(root: Path) -> None:
         fail("workflow YAML parse failed: " + (error.stderr or error.stdout or "").strip())
 
 
+def validate_readme_assets(root: Path, readme: str) -> None:
+    """Ensure every local README image target exists and image tags have alt text."""
+    for attributes in re.findall(r"<img\\b([^>]*)>", readme, re.IGNORECASE):
+        if not re.search(r"\\balt=\\\"[^\\\"]*\\\"", attributes, re.IGNORECASE):
+            fail("README contains an image without an alt attribute")
+
+    for value in re.findall(r"\\b(?:src|srcset)=\\\"([^\\\"]+)\\\"", readme, re.IGNORECASE):
+        for candidate in value.split(","):
+            target = candidate.strip().split()[0] if candidate.strip() else ""
+            if not target or target.startswith(("https://", "http://", "data:")):
+                continue
+            relative = target.split("?", 1)[0].split("#", 1)[0]
+            if relative.startswith("/") or ".." in Path(relative).parts:
+                fail(f"README contains an unsafe local asset path: {relative}")
+            if not (root / relative).is_file():
+                fail(f"README references a missing local asset: {relative}")
+
+
 def validate_repository(root: Path) -> None:
     config = json.loads((root / "profile" / "projects.json").read_text(encoding="utf-8"))
     projects = config.get("projects", [])
@@ -130,6 +148,7 @@ def validate_repository(root: Path) -> None:
         fail("dark and light variants must not be identical")
 
     readme = (root / "README.md").read_text(encoding="utf-8")
+    validate_readme_assets(root, readme)
     if "<picture>" not in readme or "prefers-color-scheme: light" not in readme:
         fail("README does not provide a dark/light picture source")
     for local_asset in ("assets/workbench.svg", "assets/project-map.svg", "profile/contribution-snake.svg", "profile/contribution-snake-dark.svg"):
@@ -144,7 +163,7 @@ def validate_repository(root: Path) -> None:
         if f"profile/{filename}?v={digest}" not in readme:
             fail(f"README cache fingerprint does not match {filename}")
 
-    for asset in ("assets/profile-banner.svg", "assets/project-gallery.svg", "assets/project-map.svg", "assets/workbench.svg"):
+    for asset in ("assets/profile-banner.svg", "assets/project-gallery.svg", "assets/project-map.svg", "assets/workbench.svg", "assets/footer.svg"):
         validate_svg(root / asset)
 
     validate_workflow(root)
