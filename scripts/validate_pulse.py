@@ -175,19 +175,52 @@ def validate_profile_metadata(root: Path, readme: str) -> None:
         if not url.startswith("https://") or url not in readme:
             fail(f"widget source is not linked from the README: {widget.get('id')}")
 
-    snake_files = (
-        root / "profile" / "contribution-snake.svg",
-        root / "profile" / "contribution-snake-dark.svg",
-    )
-    for path in snake_files:
-        try:
-            svg_root = ET.parse(path).getroot()
-        except (ET.ParseError, OSError) as error:
-            fail(f"{path}: invalid contribution snake SVG: {error}")
-        if svg_root.tag != SVG_NS + "svg":
-            fail(f"{path}: contribution snake is not SVG")
-        if not any(node.tag.rsplit("}", 1)[-1] == "desc" for node in svg_root.iter()):
-            fail(f"{path}: contribution snake is missing its description")
+    validate_animated_widget(root / "profile" / "commit-caterpillar.svg", "style")
+    validate_animated_widget(root / "profile" / "commit-pet.svg", "animateTransform")
+
+
+def validate_animated_widget(path: Path, required_feature: str) -> None:
+    """Validate generated CSS/SMIL widget SVGs without disabling their animation."""
+    try:
+        root = ET.parse(path).getroot()
+    except (ET.ParseError, OSError) as error:
+        fail(f"{path}: invalid animated widget SVG: {error}")
+    if root.tag != SVG_NS + "svg":
+        fail(f"{path}: root element is not SVG")
+    if not root.get("viewBox") or root.get("role") != "img" or not root.get("aria-labelledby"):
+        fail(f"{path}: missing viewBox or accessible image semantics")
+    nodes = list(root.iter())
+    names = [node.tag.rsplit("}", 1)[-1] for node in nodes]
+    if not any(name == "title" and (node.text or "").strip() for name, node in zip(names, nodes)):
+        fail(f"{path}: accessible title is missing")
+    if not any(name == "desc" and (node.text or "").strip() for name, node in zip(names, nodes)):
+        fail(f"{path}: accessible description is missing")
+    forbidden = {"script", "foreignObject", "iframe", "object", "embed", "image", "use", "set"}
+    for node in nodes:
+        name = node.tag.rsplit("}", 1)[-1]
+        if name in forbidden:
+            fail(f"{path}: unsafe SVG element {name!r}")
+        for attribute, value in node.attrib.items():
+            local = attribute.rsplit("}", 1)[-1].lower()
+            if local.startswith("on") or local in {"href", "xlink"}:
+                fail(f"{path}: unsafe SVG attribute {attribute!r}")
+            if re.search(r"javascript:|@import|url\(\s*https?://", value, re.IGNORECASE):
+                fail(f"{path}: unsafe SVG attribute value")
+        if name == "style":
+            style_text = node.text or ""
+            if "prefers-reduced-motion" not in style_text:
+                fail(f"{path}: reduced-motion fallback is missing")
+            if re.search(r"javascript:|@import|url\(\s*https?://", style_text, re.IGNORECASE):
+                fail(f"{path}: unsafe widget CSS")
+    if required_feature == "style":
+        styles = [node.text or "" for node in nodes if node.tag.rsplit("}", 1)[-1] == "style"]
+        if not styles or "@keyframes" not in "\n".join(styles):
+            fail(f"{path}: commit eater CSS animation is missing")
+        combined_text = " ".join(node.text or "" for node in nodes)
+        if "commits eaten" not in combined_text:
+            fail(f"{path}: commit eater counter is missing")
+    elif required_feature not in names:
+        fail(f"{path}: expected animation element {required_feature!r} is missing")
 
 
 def validate_repository(root: Path) -> None:
@@ -226,7 +259,7 @@ def validate_repository(root: Path) -> None:
     validate_profile_metadata(root, readme)
     if "<picture>" not in readme or "prefers-color-scheme: light" not in readme:
         fail("README does not provide a dark/light picture source")
-    for local_asset in ("assets/workbench.svg", "assets/project-map.svg", "profile/contribution-snake.svg", "profile/contribution-snake-dark.svg"):
+    for local_asset in ("assets/arcade-header.svg", "profile/commit-caterpillar.svg", "profile/commit-pet.svg"):
         if local_asset not in readme:
             fail(f"README is missing expected local asset reference: {local_asset}")
     if "github/stars/" in readme or "github-readme-stats.vercel.app" in readme or "streak-stats.demolab.com" in readme:
@@ -238,8 +271,7 @@ def validate_repository(root: Path) -> None:
         if f"profile/{filename}?v={digest}" not in readme:
             fail(f"README cache fingerprint does not match {filename}")
 
-    for asset in ("assets/profile-banner.svg", "assets/project-gallery.svg", "assets/project-map.svg", "assets/workbench.svg", "assets/footer.svg"):
-        validate_svg(root / asset)
+    validate_svg(root / "assets" / "arcade-header.svg")
 
     validate_workflow(root)
     print(
