@@ -155,21 +155,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-19T11:10:14Z",
+              "date": "2026-12-20T04:14:14Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-19T11:10:14Z",
+              "date": "2026-12-20T04:14:14Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "Fix Python matrix interpolation in CI"
+            "message": "Add evidence-ranked boot diagnosis"
           },
-          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/021ff589e3e038af8cd85d29a11f0d137a3a00c3",
-          "sha": "021ff589e3e038af8cd85d29a11f0d137a3a00c3"
+          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/85b5b2b4547588a867008445a3bb15863cfac9c1",
+          "sha": "85b5b2b4547588a867008445a3bb15863cfac9c1"
         },
-        "etag": "W/\"ad3bbbc83b3100903e3920831cc7af5601d0b9df536c48cb40f2da3010dd7e2a\""
+        "etag": "W/\"77ef9cf6d4ff6cae0f85c51bd4b8e07a7eef475c3afe3447f7c989fbaf688ab2\""
       },
       "release": {
         "data": null,
@@ -180,23 +180,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"39a07eac9204c35b2dead4041fe4f10a4eb3ac3e16814b3260bb79639208d4b9\""
+        "etag": "W/\"e4a54d68142a39efd50e8dd30d30b1df0b8a4122d4fc04fff42a4a6179790a05\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50480145120",
+              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50579681209",
               "name": "CI",
               "path": ".github/workflows/ci.yml",
-              "run_started_at": "2026-12-19T11:10:18Z",
+              "run_started_at": "2026-12-20T04:14:18Z",
               "status": "completed",
-              "updated_at": "2026-12-19T11:10:57Z"
+              "updated_at": "2026-12-20T04:14:56Z"
             }
           ]
         },
-        "etag": "W/\"fea77b173494d0f6471f9b8f19cc2f58e8aea45f1931e956f57f2ce191e46024\""
+        "etag": "W/\"1e72916ae203e928814bf2ab1b69d3bfb94f58ffa6dbc2ec92d3620aa8928b7c\""
       }
     },
     "KernelGhost-gif/brainos-desktop": {
@@ -349,21 +349,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-19T14:42:48Z",
-              "email": "suhith4ever@gmail.com",
-              "name": "KernelGhost-gif"
+              "date": "2026-12-20T03:51:00Z",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "name": "github-actions[bot]"
             },
             "committer": {
-              "date": "2026-12-19T14:42:48Z",
-              "email": "suhith4ever@gmail.com",
-              "name": "KernelGhost-gif"
+              "date": "2026-12-20T03:51:00Z",
+              "email": "41898282+github-actions[bot]@users.noreply.github.com",
+              "name": "github-actions[bot]"
             },
-            "message": "Remove mock cgroup temp dir with remove_dir_all in unit test"
+            "message": "build(deps): pin workspace dependency graph and format Rust"
           },
-          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/993ae65e19bb6970341af2537ca6b70f99df40650222f54a8c6000aa691c01c6",
-          "sha": "993ae65e19bb6970341af2537ca6b70f99df40650222f54a8c6000aa691c01c6"
+          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/9abd822e489e5a35749153b07e43bc6d661c4273a493613d81cd5f4727d5bcaf",
+          "sha": "9abd822e489e5a35749153b07e43bc6d661c4273a493613d81cd5f4727d5bcaf"
         },
-        "etag": "W/\"a38ab8c7db0170c5b41d62064bc25fb53246eab4c4f0db4a5babd776f28826f0\""
+        "etag": "W/\"3f16c0841a3ec6074826c9ee0ef9d9400f8dcdd991730b99e11a7ba46432e87a\""
       },
       "release": {
         "data": null,
@@ -374,23 +374,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"f32dd45827899a095a412da1adb63cbcdbc0270d603d68b7e2491a4098393490\""
+        "etag": "W/\"53a1f8523cd284e22fd31750a04dcd8167d4e358ad66d3ef01b3318e7ca9a58e\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50500408056",
-              "name": "LunaOS security baseline",
-              "path": ".github/workflows/security-baseline.yml",
-              "run_started_at": "2026-12-19T14:42:52Z",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50577686012",
+              "name": "LunaOS hostile kernel regression",
+              "path": ".github/workflows/hostile-kernel-tests.yml",
+              "run_started_at": "2026-12-20T03:50:48Z",
               "status": "completed",
-              "updated_at": "2026-12-19T14:42:58Z"
+              "updated_at": "2026-12-20T03:51:00Z"
             }
           ]
         },
-        "etag": "W/\"7d8ab8b56042ad6a5ba478daffeb77a18ce2eef34ac2c3f1e84e0ffb238719c0\""
+        "etag": "W/\"694ab290b4feb30cab1578cf01a8587dc0f1da930384185dac9f4f57adb738c0\""
       }
     },
     "KernelGhost-gif/orbit": {

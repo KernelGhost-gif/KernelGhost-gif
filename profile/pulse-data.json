@@ -49,16 +49,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-19T14:42:58Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50500408056",
-        "workflow": "LunaOS security baseline"
+        "updated_at": "2026-12-20T03:51:00Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50577686012",
+        "workflow": "LunaOS hostile kernel regression"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T14:42:48Z",
-        "message": "Remove mock cgroup temp dir with remove_dir_all in unit test",
-        "sha": "993ae65e19bb6970341af2537ca6b70f99df40650222f54a8c6000aa691c01c6",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/993ae65e19bb6970341af2537ca6b70f99df40650222f54a8c6000aa691c01c6"
+        "date": "2026-12-20T03:51:00Z",
+        "message": "build(deps): pin workspace dependency graph and format Rust",
+        "sha": "9abd822e489e5a35749153b07e43bc6d661c4273a493613d81cd5f4727d5bcaf",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/9abd822e489e5a35749153b07e43bc6d661c4273a493613d81cd5f4727d5bcaf"
       },
       "name": "LunaOS",
       "release": null,
@@ -142,16 +142,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-19T11:10:57Z",
-        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50480145120",
+        "updated_at": "2026-12-20T04:14:56Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50579681209",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T11:10:14Z",
-        "message": "Fix Python matrix interpolation in CI",
-        "sha": "021ff589e3e038af8cd85d29a11f0d137a3a00c3",
-        "url": "https://github.com/KernelGhost-gif/boottrace/commit/021ff589e3e038af8cd85d29a11f0d137a3a00c3"
+        "date": "2026-12-20T04:14:14Z",
+        "message": "Add evidence-ranked boot diagnosis",
+        "sha": "85b5b2b4547588a867008445a3bb15863cfac9c1",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/85b5b2b4547588a867008445a3bb15863cfac9c1"
       },
       "name": "Boottrace",
       "release": null,
@@ -222,7 +222,7 @@
       "name": "SZH",
       "release": null,
       "repo": "KernelGhost-gif/szh",
-      "source_state": "live",
+      "source_state": "cached",
       "url": "https://github.com/KernelGhost-gif/szh",
       "visibility": "public"
     },
@@ -244,7 +244,7 @@
       "name": "BrainOS Desktop",
       "release": null,
       "repo": "KernelGhost-gif/brainos-desktop",
-      "source_state": "live",
+      "source_state": "cached",
       "url": "https://github.com/KernelGhost-gif/brainos-desktop",
       "visibility": "public"
     },
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "live",
+      "source_state": "cached",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }

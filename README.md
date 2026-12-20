@@ -84,8 +84,8 @@ A few things I've been spending time on:
 <summary>More repository details and CI snapshots</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=226bdec1fcd2">
-  <img src="profile/engineering-pulse-dark.svg?v=226bdec1fcd2" alt="Recent CI status, commits, releases, and data freshness across selected repositories" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=1d4ace114bb8">
+  <img src="profile/engineering-pulse-dark.svg?v=1d4ace114bb8" alt="Recent CI status, commits, releases, and data freshness across selected repositories" width="100%">
 </picture>
 
 <sub>This is a periodically refreshed snapshot of public repository signals. PASS / FAIL / RUNNING refer to the latest visible default-branch workflow result, not a quality score.</sub>
