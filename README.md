@@ -106,8 +106,8 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
 The contribution snake is generated into this repository by a commit-pinned action. The activity graph uses a shared public service and may be rate-limited; the GitHub activity link above remains available.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=ea558fc223f8">
-  <img src="profile/engineering-pulse-dark.svg?v=ea558fc223f8" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=f754fc3f2a10">
+  <img src="profile/engineering-pulse-dark.svg?v=f754fc3f2a10" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
 </picture>
 
 <sub>A periodically refreshed snapshot of public repository signals. Workflow state is just the latest visible default-branch result, not a quality rating.</sub>

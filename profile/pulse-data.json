@@ -164,16 +164,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T13:34:16Z",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50631861123",
+        "updated_at": "2026-12-20T13:44:31Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50632906565",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T13:33:46Z",
-        "message": "Improve process-level storage attribution",
-        "sha": "1abbedde9ec574939e14019a9ac9feb39b2ac718",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/1abbedde9ec574939e14019a9ac9feb39b2ac718"
+        "date": "2026-12-20T13:44:06Z",
+        "message": "Fix thermal trip-point metadata parsing",
+        "sha": "b18f7c3c26671a34d0caff33628b435d1ad740ee",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/b18f7c3c26671a34d0caff33628b435d1ad740ee"
       },
       "name": "Resource Autopsy",
       "release": null,
