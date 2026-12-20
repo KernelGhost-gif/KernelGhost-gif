@@ -155,21 +155,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T13:35:44Z",
+              "date": "2026-12-20T13:39:56Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T13:35:44Z",
+              "date": "2026-12-20T13:39:56Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "Handle duration boundaries in compound systemd timestamps"
+            "message": "Compare critical-chain topology and timing across boots"
           },
-          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/cbc433f6a252e7dc7b791a98352102c68830b88f",
-          "sha": "cbc433f6a252e7dc7b791a98352102c68830b88f"
+          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/3d58cf6b2d0f28845c83f05c4788cff266e25d71",
+          "sha": "3d58cf6b2d0f28845c83f05c4788cff266e25d71"
         },
-        "etag": "W/\"4e18b0dc3890c017a53790c8478db12311e601858c93f5d2ceeb71430e871e43\""
+        "etag": "W/\"a51940efc5015481915e219e9c99eed0f6e8f288c04213e9383ecea54df0e907\""
       },
       "release": {
         "data": null,
@@ -180,23 +180,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"256a5c1b05c1a107a81e0cfebeea56568332736ac1fa22e7db789126c3309a1d\""
+        "etag": "W/\"154c3fc271a1dbf11fba9c53ddcc6e1876a6eccadc12830f7cba4eeff7f36be8\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632059038",
+              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632473887",
               "name": "CI",
               "path": ".github/workflows/ci.yml",
-              "run_started_at": "2026-12-20T13:35:49Z",
+              "run_started_at": "2026-12-20T13:40:01Z",
               "status": "completed",
-              "updated_at": "2026-12-20T13:36:31Z"
+              "updated_at": "2026-12-20T13:40:40Z"
             }
           ]
         },
-        "etag": "W/\"a3c601897e80b8181b2414dac861640e2a11b8f498361d6d14b82d62667685bd\""
+        "etag": "W/\"059903ff6afd71d4de1bf7c1d964b7866f1381d2532cc2a14b607f455dc6ea68\""
       }
     },
     "KernelGhost-gif/brainos-desktop": {

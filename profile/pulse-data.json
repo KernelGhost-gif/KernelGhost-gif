@@ -142,16 +142,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T13:36:31Z",
-        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632059038",
+        "updated_at": "2026-12-20T13:40:40Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50632473887",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T13:35:44Z",
-        "message": "Handle duration boundaries in compound systemd timestamps",
-        "sha": "cbc433f6a252e7dc7b791a98352102c68830b88f",
-        "url": "https://github.com/KernelGhost-gif/boottrace/commit/cbc433f6a252e7dc7b791a98352102c68830b88f"
+        "date": "2026-12-20T13:39:56Z",
+        "message": "Compare critical-chain topology and timing across boots",
+        "sha": "3d58cf6b2d0f28845c83f05c4788cff266e25d71",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/3d58cf6b2d0f28845c83f05c4788cff266e25d71"
       },
       "name": "Boottrace",
       "release": null,
