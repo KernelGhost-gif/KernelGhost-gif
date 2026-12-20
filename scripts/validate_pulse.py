@@ -132,6 +132,11 @@ def validate_repository(root: Path) -> None:
     readme = (root / "README.md").read_text(encoding="utf-8")
     if "<picture>" not in readme or "prefers-color-scheme: light" not in readme:
         fail("README does not provide a dark/light picture source")
+    for local_asset in ("assets/workbench.svg", "assets/project-map.svg", "profile/contribution-snake.svg", "profile/contribution-snake-dark.svg"):
+        if local_asset not in readme:
+            fail(f"README is missing expected local asset reference: {local_asset}")
+    if "github/stars/" in readme or "github-readme-stats.vercel.app" in readme or "streak-stats.demolab.com" in readme:
+        fail("README contains removed vanity statistics widgets")
     if "streak-black.svg" in readme or "github-readme-streak-stats" in readme:
         fail("README still references the retired streak card")
     digest = hashlib.sha256((dark.read_text(encoding="utf-8") + light.read_text(encoding="utf-8")).encode("utf-8")).hexdigest()[:12]
@@ -139,7 +144,7 @@ def validate_repository(root: Path) -> None:
         if f"profile/{filename}?v={digest}" not in readme:
             fail(f"README cache fingerprint does not match {filename}")
 
-    for asset in ("assets/profile-banner.svg", "assets/project-gallery.svg", "assets/project-map.svg"):
+    for asset in ("assets/profile-banner.svg", "assets/project-gallery.svg", "assets/project-map.svg", "assets/workbench.svg"):
         validate_svg(root / asset)
 
     validate_workflow(root)
