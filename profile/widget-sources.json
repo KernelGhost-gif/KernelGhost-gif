@@ -2,39 +2,39 @@
   "schema_version": 1,
   "widgets": [
     {
-      "id": "header",
-      "provider": "Capsule Render",
-      "url": "https://github.com/kyechan99/capsule-render",
-      "purpose": "Decorative profile header and footer.",
-      "fallback": "Profile name and links remain readable without the image."
-    },
-    {
       "id": "typing",
       "provider": "Readme Typing SVG",
       "url": "https://github.com/DenverCoder1/readme-typing-svg",
-      "purpose": "Rotating short lines about current interests.",
-      "fallback": "Alt text contains a static description."
+      "purpose": "A rotating one-line description of current experiments.",
+      "fallback": "Alt text contains a static summary."
     },
     {
       "id": "tools",
       "provider": "Skill Icons",
       "url": "https://github.com/tandpfun/skill-icons",
-      "purpose": "Compact display of tools used in the projects.",
-      "fallback": "Tool names are also written as normal README text."
+      "purpose": "A compact strip of technology icons.",
+      "fallback": "Tool names are also written in plain text."
     },
     {
       "id": "activity",
       "provider": "GitHub Readme Activity Graph",
       "url": "https://github.com/Ashutosh00710/github-readme-activity-graph",
-      "purpose": "A 31-day public activity graph.",
-      "fallback": "The commits link opens GitHub activity when the shared graph service is rate-limited."
+      "purpose": "A 31-day activity graph.",
+      "fallback": "The commits link opens the native GitHub activity page."
     },
     {
-      "id": "snake",
-      "provider": "Platane/snk",
-      "url": "https://github.com/Platane/snk",
-      "purpose": "Contribution-calendar animation generated into this repository by a pinned GitHub Action.",
-      "fallback": "The generated SVGs are committed locally and do not depend on a live third-party image endpoint."
+      "id": "commit-eater",
+      "provider": "snake-and-commits",
+      "url": "https://github.com/dahan8473/snake-and-commits",
+      "purpose": "A game-like snake eats contribution cells and counts the commits it consumes.",
+      "fallback": "Generated locally into this repository with a pinned action; no runtime image host is required."
+    },
+    {
+      "id": "pixel-pet",
+      "provider": "Commit Pet",
+      "url": "https://github.com/yukurash/commit-pet",
+      "purpose": "A pixel cat changes mood using the public contribution calendar.",
+      "fallback": "Generated locally from a pinned source revision without its optional diary or PR automation."
     }
   ]
 }
