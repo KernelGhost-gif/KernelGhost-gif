@@ -1,4 +1,4 @@
-name: Compile Engineering Proof Ledger
+name: Profile widgets and repository pulse
 
 on:
   schedule:
@@ -9,19 +9,27 @@ on:
       - main
     paths:
       - ".github/workflows/profile-pulse.yml"
+      - "README.md"
+      - "assets/**"
+      - "profile/projects.json"
+      - "profile/project-catalog.json"
+      - "profile/widget-sources.json"
+      - "scripts/**"
+      - "tests/**"
+      - ".gitignore"
 
 permissions:
   contents: write
 
 concurrency:
-  group: engineering-proof-ledger-main
+  group: profile-widgets-main
   cancel-in-progress: false
 
 jobs:
   compile:
     if: github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
@@ -31,13 +39,34 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Generate contribution snake SVGs
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+      - name: Generate the commit-eating caterpillar
+        uses: dahan8473/snake-and-commits@4ec3eec8531727c9679cd9f8e1c7d60ba1dc7b23
         with:
-          github_user_name: KernelGhost-gif
-          outputs: |
-            profile/contribution-snake.svg
-            profile/contribution-snake-dark.svg?palette=github-dark
+          github_user: KernelGhost-gif
+          output: profile/commit-caterpillar.svg
+          theme: amber
+          frame: "true"
+          counter: "true"
+
+      - name: Check out pinned pixel-pet renderer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: yukurash/commit-pet
+          ref: fa9237298c252caad75b2f1fa9bb194675cc83ab
+          path: .build/commit-pet
+          persist-credentials: false
+
+      - name: Generate Glitch the pixel cat
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node --version
+          node .build/commit-pet/src/generate.js --user KernelGhost-gif --species cat --name Glitch --theme en --out profile/commit-pet.svg
+
+      - name: Prepare accessible animated widgets
+        run: |
+          python3 scripts/prepare_profile_widgets.py
+          rm -rf .build
 
       - name: Collect public repository evidence
         run: python3 scripts/collect_pulse.py
@@ -61,12 +90,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/cache.json profile/pulse-data.json profile/engineering-pulse-dark.svg profile/engineering-pulse-light.svg profile/contribution-snake.svg profile/contribution-snake-dark.svg README.md
+          git add profile/cache.json profile/pulse-data.json profile/engineering-pulse-dark.svg profile/engineering-pulse-light.svg profile/commit-caterpillar.svg profile/commit-pet.svg README.md
           if git diff --cached --quiet; then
             echo "Evidence is unchanged; skipping commit."
             exit 0
           fi
-          git commit -m "chore: refresh engineering proof ledger"
+          git commit -m "chore: refresh profile widgets and repository pulse"
           git push origin HEAD:main
 
       - name: Package complete profile repository
