@@ -73,11 +73,11 @@
       <line x1="22" y1="46" x2="294" y2="46" stroke="#A78BFA" stroke-opacity="0.18"/>
       <text x="22" y="78" fill="#F1F5F9" font-size="13.5" font-weight="700">Tell-Code</text>
       <text x="294" y="78" text-anchor="end" fill="#DDD6FE" font-size="10.5">GO / COMPILER</text>
-      <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">permission-observer</text>
+      <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">runtime-permission-observer</text>
       <text x="294" y="110" text-anchor="end" fill="#94A3B8" font-size="10.5">RUNTIME</text>
-      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">trust-engine</text>
+      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">dependency-trust-engine</text>
       <text x="294" y="142" text-anchor="end" fill="#94A3B8" font-size="10.5">SUPPLY CHAIN</text>
-      <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">agent-toolkit</text>
+      <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">agent-engineering-toolkit</text>
       <text x="294" y="174" text-anchor="end" fill="#94A3B8" font-size="10.5">VERIFICATION</text>
       <text x="22" y="206" fill="#CBD5E1" font-size="13">device-test-farm</text>
       <text x="294" y="206" text-anchor="end" fill="#64748B" font-size="10.5">HARDWARE CI</text>
@@ -86,17 +86,17 @@
     <!-- Pillar 4: AI, Studio & Edge -->
     <g transform="translate(1096 96)">
       <rect width="316" height="232" rx="14" fill="#0D192B" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1.2"/>
-      <text x="22" y="32" fill="#FBBF24" font-size="11" letter-spacing="1.8">04 · AI, STUDIO &amp; EDGE</text>
+      <text x="22" y="32" fill="#FBBF24" font-size="11" letter-spacing="1.8">04 · AI &amp; HARDWARE</text>
       <line x1="22" y1="46" x2="294" y2="46" stroke="#F59E0B" stroke-opacity="0.18"/>
       <text x="22" y="78" fill="#F1F5F9" font-size="13.5" font-weight="700">physical-world-engine</text>
       <text x="294" y="78" text-anchor="end" fill="#FCD34D" font-size="10.5">RUST / 3D</text>
       <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">atlas-ai</text>
       <text x="294" y="110" text-anchor="end" fill="#94A3B8" font-size="10.5">PYTHON / RL</text>
-      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">kernelghost-studio</text>
+      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">AutoCorrect2</text>
       <text x="294" y="142" text-anchor="end" fill="#94A3B8" font-size="10.5">JS / UI</text>
       <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">CarFramework</text>
       <text x="294" y="174" text-anchor="end" fill="#94A3B8" font-size="10.5">RPI / UNO</text>
-      <text x="22" y="206" fill="#CBD5E1" font-size="13">kernelghost.github.io</text>
+      <text x="22" y="206" fill="#CBD5E1" font-size="13">kernelghost-gif.github.io</text>
       <text x="294" y="206" text-anchor="end" fill="#64748B" font-size="10.5">PORTAL</text>
     </g>
   </g>
