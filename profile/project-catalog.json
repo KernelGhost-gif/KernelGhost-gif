@@ -4,35 +4,35 @@
   "projects": [
     {
       "repo": "boottrace",
-      "name": "boottrace",
+      "name": "Boottrace",
       "area": "systems",
       "summary": "Boot-path tracing and Linux startup diagnostics.",
       "url": "https://github.com/KernelGhost-gif/boottrace"
     },
     {
       "repo": "resource-autopsy",
-      "name": "resource-autopsy",
+      "name": "Resource Autopsy",
       "area": "systems",
       "summary": "Linux resource and performance investigation.",
       "url": "https://github.com/KernelGhost-gif/resource-autopsy"
     },
     {
       "repo": "device-test-farm",
-      "name": "device-test-farm",
+      "name": "Device Test Farm",
       "area": "testing",
       "summary": "Testing across computers and physical devices.",
       "url": "https://github.com/KernelGhost-gif/device-test-farm"
     },
     {
       "repo": "dependency-trust-engine",
-      "name": "dependency-trust-engine",
+      "name": "Dependency Trust Engine",
       "area": "security",
       "summary": "Dependency and software supply-chain analysis.",
       "url": "https://github.com/KernelGhost-gif/dependency-trust-engine"
     },
     {
       "repo": "runtime-permission-observer",
-      "name": "runtime-permission-observer",
+      "name": "Runtime Permission Observer",
       "area": "security",
       "summary": "Runtime process behaviour and permission observation.",
       "url": "https://github.com/KernelGhost-gif/runtime-permission-observer"
