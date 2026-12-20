@@ -12,6 +12,7 @@
   <img
     src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=3400&pause=1000&color=94A3B8&center=true&vCenter=true&width=700&height=30&lines=Tracing+what+happens+before+Linux+boots;Trying+to+make+slow+systems+less+mysterious;Writing+tools%2C+then+rewriting+them;A+mix+of+Rust%2C+C%2C+Go+and+terminal+tabs"
     alt="Tracing Linux boot; investigating slow systems; writing and rewriting tools"
+    width="100%"
   />
 </p>
 
@@ -66,6 +67,7 @@ Hi, I'm KernelGhost. I keep experiments here: Linux, Rust, language tools, littl
   <img
     src="https://skillicons.dev/icons?i=linux,arch,ubuntu,rust,c,cpp,go,python,bash,js,git,github,githubactions,docker,cmake,qt,raspberrypi,arduino&perline=9"
     alt="Linux, Arch, Ubuntu, Rust, C, C++, Go, Python, Bash, JavaScript, Git, GitHub, GitHub Actions, Docker, CMake, Qt, Raspberry Pi and Arduino"
+    width="90%"
   />
 </p>
 
