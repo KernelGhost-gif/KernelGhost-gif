@@ -48,17 +48,17 @@
     {
       "ci": {
         "source": "actions",
-        "state": "success",
-        "updated_at": "2026-12-20T03:51:00Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50577686012",
-        "workflow": "LunaOS hostile kernel regression"
+        "state": "running",
+        "updated_at": "2026-12-20T12:09:16Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50623145889",
+        "workflow": "LunaOS formal verification"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T03:51:00Z",
-        "message": "build(deps): pin workspace dependency graph and format Rust",
-        "sha": "9abd822e489e5a35749153b07e43bc6d661c4273a493613d81cd5f4727d5bcaf",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/9abd822e489e5a35749153b07e43bc6d661c4273a493613d81cd5f4727d5bcaf"
+        "date": "2026-12-20T12:08:53Z",
+        "message": "fix(shell): lock Control Center column widths so right media card stays aligned",
+        "sha": "95335d8f2b06bb6b5dd4e80b816969b04ca9f14784b8702cc028361858a15611",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/95335d8f2b06bb6b5dd4e80b816969b04ca9f14784b8702cc028361858a15611"
       },
       "name": "LunaOS",
       "release": null,
@@ -164,16 +164,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-19T10:57:22Z",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50478879433",
+        "updated_at": "2026-12-20T06:51:20Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50593243388",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-19T10:56:42Z",
-        "message": "Add cgroup v1, scheduler wait and temporal correlation analysis",
-        "sha": "e4950c845f9bff8647437ef55f52ca9ee178372d",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/e4950c845f9bff8647437ef55f52ca9ee178372d"
+        "date": "2026-12-20T06:50:45Z",
+        "message": "Fix trace probe diagnostics and regression tests",
+        "sha": "6e43a20f2b16f6a304e95f638ef1f8621ed00e82",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/6e43a20f2b16f6a304e95f638ef1f8621ed00e82"
       },
       "name": "Resource Autopsy",
       "release": null,
@@ -222,7 +222,7 @@
       "name": "SZH",
       "release": null,
       "repo": "KernelGhost-gif/szh",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/szh",
       "visibility": "public"
     },
@@ -244,7 +244,7 @@
       "name": "BrainOS Desktop",
       "release": null,
       "repo": "KernelGhost-gif/brainos-desktop",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/brainos-desktop",
       "visibility": "public"
     },
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }
