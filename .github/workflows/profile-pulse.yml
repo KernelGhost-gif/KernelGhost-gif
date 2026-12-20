@@ -9,7 +9,11 @@ on:
       - main
     paths:
       - ".github/workflows/profile-pulse.yml"
+      - "README.md"
+      - "assets/**"
       - "profile/projects.json"
+      - "profile/project-catalog.json"
+      - "profile/widget-sources.json"
       - "scripts/**"
       - "tests/**"
       - ".gitignore"
@@ -23,7 +27,7 @@ concurrency:
 
 jobs:
   compile:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
