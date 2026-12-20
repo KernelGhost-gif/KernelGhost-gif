@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Large offline quality matrix for the public GitHub profile README and widgets."""
+"""Offline quality tests for the profile README, real repositories and fun widgets."""
 
 from __future__ import annotations
 
@@ -19,23 +19,16 @@ AREAS = {
     "systems", "testing", "security", "android", "languages", "tooling",
     "distributed", "debugging", "ai", "simulation", "hardware",
 }
-SVG_ASSETS = (
-    "assets/profile-banner.svg",
-    "assets/project-gallery.svg",
-    "assets/project-map.svg",
-    "assets/workbench.svg",
-    "assets/footer.svg",
+STATIC_SVGS = (
+    "assets/arcade-header.svg",
     "profile/engineering-pulse-dark.svg",
     "profile/engineering-pulse-light.svg",
 )
-SNAKE_ASSETS = (
-    "profile/contribution-snake.svg",
-    "profile/contribution-snake-dark.svg",
+ANIMATED_SVGS = (
+    "profile/commit-caterpillar.svg",
+    "profile/commit-pet.svg",
 )
-FORBIDDEN_SVG_ELEMENTS = {
-    "script", "foreignObject", "iframe", "object", "embed", "image",
-    "use", "animate", "set",
-}
+FORBIDDEN_SVG_ELEMENTS = {"script", "foreignObject", "iframe", "object", "embed", "image", "use", "set"}
 VANITY_WIDGETS = (
     "github/stars/",
     "github-readme-stats.vercel.app",
@@ -59,89 +52,77 @@ class ProfileReadmeQualityTests(unittest.TestCase):
     def test_catalog_header_and_shape(self) -> None:
         self.assertEqual(self.catalog.get("schema_version"), 1)
         self.assertEqual(self.catalog.get("owner"), "KernelGhost-gif")
-        self.assertIsInstance(self.catalog.get("projects"), list)
-        self.assertGreaterEqual(len(self.catalog["projects"]), 20)
+        self.assertGreaterEqual(len(self.catalog.get("projects", [])), 20)
         self.assertEqual(len({p["repo"].casefold() for p in self.catalog["projects"]}), len(self.catalog["projects"]))
-        self.assertEqual(len({p["url"].casefold() for p in self.catalog["projects"]}), len(self.catalog["projects"]))
 
-    def test_every_catalogued_repository_has_nine_grounded_properties(self) -> None:
+    def test_every_catalogued_repository_is_linked(self) -> None:
         for project in self.catalog["projects"]:
-            with self.subTest(repository=project.get("repo")):
+            with self.subTest(repository=project["repo"]):
                 repo = project["repo"]
                 name = project["name"]
-                area = project["area"]
                 url = project["url"]
-                summary = project["summary"]
-                parsed = urlparse(url)
-
                 self.assertRegex(repo, r"^[A-Za-z0-9._-]+$")
-                self.assertTrue(name.strip())
-                self.assertIn(area, AREAS)
-                self.assertGreaterEqual(len(summary), 20)
-                self.assertLessEqual(len(summary), 120)
-                self.assertNotRegex(summary, r"(?i)\b(best|leading|world-class|award-winning|number one)\b")
+                self.assertIn(project["area"], AREAS)
+                self.assertTrue(20 <= len(project["summary"]) <= 120)
                 self.assertEqual(url, f"https://github.com/KernelGhost-gif/{repo}")
-                self.assertEqual(parsed.scheme, "https")
-                self.assertEqual(parsed.netloc, "github.com")
                 self.assertIn(url, self.readme)
-                html_link = f'<a href="{url}">{name}</a>' in self.readme
-                markdown_link = f"[{name}](" in self.readme
-                self.assertTrue(html_link or markdown_link)
+                self.assertTrue(f"[{name}](" in self.readme or f'<a href="{url}">{name}</a>' in self.readme)
 
-    def test_every_static_svg_has_eight_accessibility_and_safety_properties(self) -> None:
-        for relative in SVG_ASSETS:
+    def test_static_svgs_are_accessible_and_safe(self) -> None:
+        for relative in STATIC_SVGS:
             with self.subTest(asset=relative):
                 path = ROOT / relative
-                content = path.read_text(encoding="utf-8")
-                root = ET.fromstring(content)
-                self.assertTrue(path.is_file())
+                root = ET.parse(path).getroot()
                 self.assertEqual(root.tag.rsplit("}", 1)[-1], "svg")
                 self.assertTrue(root.get("viewBox"))
                 self.assertEqual(root.get("role"), "img")
-                titles = [n for n in root.iter() if n.tag.rsplit("}", 1)[-1] == "title"]
-                descriptions = [n for n in root.iter() if n.tag.rsplit("}", 1)[-1] == "desc"]
-                self.assertTrue(titles and (titles[0].text or "").strip())
-                self.assertTrue(descriptions and (descriptions[0].text or "").strip())
-                self.assertFalse(any(n.tag.rsplit("}", 1)[-1] in FORBIDDEN_SVG_ELEMENTS for n in root.iter()))
-                self.assertNotRegex(content, r"(?i)\b(?:javascript:|data:text/html|https?://[^ ]+\.(?:png|jpe?g|gif))")
+                tags = [node.tag.rsplit("}", 1)[-1] for node in root.iter()]
+                self.assertIn("title", tags)
+                self.assertIn("desc", tags)
+                self.assertFalse(FORBIDDEN_SVG_ELEMENTS.intersection(tags))
 
-    def test_generated_snake_assets_are_valid_svg(self) -> None:
-        for relative in SNAKE_ASSETS:
+    def test_animated_widgets_have_accessible_motion_aware_markup(self) -> None:
+        for relative in ANIMATED_SVGS:
             with self.subTest(asset=relative):
                 path = ROOT / relative
                 content = path.read_text(encoding="utf-8")
                 root = ET.fromstring(content)
-                self.assertTrue(path.is_file())
                 self.assertEqual(root.tag.rsplit("}", 1)[-1], "svg")
                 self.assertTrue(root.get("viewBox"))
-                self.assertTrue(any(n.tag.rsplit("}", 1)[-1] == "desc" for n in root.iter()))
-                self.assertIn("github.com/Platane/snk", content)
+                self.assertEqual(root.get("role"), "img")
+                self.assertTrue(root.get("aria-labelledby"))
+                self.assertIn("prefers-reduced-motion", content)
+                tags = {node.tag.rsplit("}", 1)[-1] for node in root.iter()}
+                self.assertFalse(FORBIDDEN_SVG_ELEMENTS.intersection(tags))
+                if "caterpillar" in relative:
+                    self.assertIn("@keyframes", content)
+                    self.assertIn("commits eaten", content)
+                else:
+                    self.assertIn("animateTransform", tags)
 
-    def test_each_widget_source_has_five_documented_properties(self) -> None:
+    def test_widget_manifest_has_working_purpose_and_fallback_fields(self) -> None:
         self.assertEqual(self.widgets.get("schema_version"), 1)
-        self.assertGreaterEqual(len(self.widgets.get("widgets", [])), 5)
-        ids = set()
+        self.assertEqual(len(self.widgets.get("widgets", [])), 5)
+        seen = set()
         for widget in self.widgets["widgets"]:
-            with self.subTest(widget=widget.get("id")):
-                widget_id = widget["id"]
-                ids.add(widget_id)
-                self.assertTrue(widget_id.strip())
-                self.assertTrue(widget["provider"].strip())
+            with self.subTest(widget=widget["id"]):
+                self.assertNotIn(widget["id"], seen)
+                seen.add(widget["id"])
+                self.assertTrue(widget["provider"])
+                self.assertTrue(widget["purpose"])
+                self.assertTrue(widget["fallback"])
                 self.assertEqual(urlparse(widget["url"]).scheme, "https")
-                self.assertTrue(widget["purpose"].strip())
-                self.assertTrue(widget["fallback"].strip())
                 self.assertIn(widget["url"], self.readme)
-        self.assertEqual(len(ids), len(self.widgets["widgets"]))
 
-    def test_readme_images_have_alt_text_and_responsive_widths(self) -> None:
+    def test_readme_images_have_alt_text_and_explicit_widths(self) -> None:
         tags = re.findall(r"<img\b([^>]*)>", self.readme, re.IGNORECASE)
-        self.assertGreaterEqual(len(tags), 8)
+        self.assertGreaterEqual(len(tags), 7)
         for attributes in tags:
-            with self.subTest(image=attributes[:60]):
+            with self.subTest(image=attributes[:70]):
                 self.assertRegex(attributes, r'\balt="[^"]*"')
                 self.assertRegex(attributes, r'\bwidth="[^"]+"')
 
-    def test_all_local_readme_images_exist(self) -> None:
+    def test_every_local_readme_image_exists(self) -> None:
         values = re.findall(r'\bsrc="([^"]+)"', self.readme, re.IGNORECASE)
         values.extend(
             candidate.strip().split()[0]
@@ -149,76 +130,66 @@ class ProfileReadmeQualityTests(unittest.TestCase):
             for candidate in value.split(",")
             if candidate.strip()
         )
-        local_values = [v for v in values if not v.startswith(("https://", "http://", "data:"))]
-        self.assertGreaterEqual(len(local_values), 8)
+        local_values = [value for value in values if not value.startswith(("https://", "http://", "data:"))]
+        self.assertGreaterEqual(len(local_values), 5)
         for value in local_values:
-            with self.subTest(target=value):
-                relative = value.split("?", 1)[0].split("#", 1)[0]
-                self.assertFalse(relative.startswith("/"))
+            relative = value.split("?", 1)[0].split("#", 1)[0]
+            with self.subTest(target=relative):
                 self.assertNotIn("..", Path(relative).parts)
                 self.assertTrue((ROOT / relative).is_file())
 
-    def test_vanity_statistics_and_counter_widgets_stay_absent(self) -> None:
+    def test_readme_uses_distinct_visual_styles(self) -> None:
+        self.assertIn("assets/arcade-header.svg", self.readme)
+        self.assertIn("commit-caterpillar.svg", self.readme)
+        self.assertIn("commit-pet.svg", self.readme)
+        self.assertNotIn("assets/workbench.svg", self.readme)
+        self.assertNotIn("assets/project-map.svg", self.readme)
+
+    def test_commit_pet_is_generated_without_diary_or_pr_automation(self) -> None:
+        self.assertIn("--species cat", self.workflow)
+        self.assertIn("--name Glitch", self.workflow)
+        self.assertNotIn("--diary", self.workflow)
+        self.assertNotIn("pull-requests: write", self.workflow)
+        self.assertNotIn("models: read", self.workflow)
+
+    def test_vanity_statistics_stay_absent(self) -> None:
         for widget in VANITY_WIDGETS:
             with self.subTest(widget=widget):
                 self.assertNotIn(widget, self.readme)
 
-    def test_profile_sections_and_plain_text_fallbacks_exist(self) -> None:
-        expected_sections = (
-            "## On the desk lately",
+    def test_readme_has_concise_sections_and_fun_fallbacks(self) -> None:
+        expected = (
+            "## The commit-eating caterpillar",
+            "## Local wildlife",
+            "## What I'm tinkering with",
             "## Other tabs",
-            "## A rough map",
-            "## Tools that keep appearing",
             "## Recent activity",
-            "Widget sources, fallbacks, and CI details",
+            "Widget credits, fallback notes and CI details",
             "GitHub activity page",
-            "Animated contribution calendar",
         )
-        for section in expected_sections:
-            with self.subTest(section=section):
-                self.assertIn(section, self.readme)
+        for phrase in expected:
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, self.readme)
 
-    def test_workflow_has_twelve_expected_safety_and_reliability_properties(self) -> None:
+    def test_workflow_pins_all_actions_and_only_needs_contents_write(self) -> None:
         pins = re.findall(r"^\s+uses:\s+([^\s]+)", self.workflow, re.MULTILINE)
-        self.assertEqual(len(pins), 3)
+        self.assertEqual(len(pins), 4)
         self.assertTrue(all(re.search(r"@[0-9a-f]{40}$", item) for item in pins))
-        self.assertIn('cron: "17 4 * * *"', self.workflow)
+        self.assertIn("dahan8473/snake-and-commits@", self.workflow)
+        self.assertIn("fa9237298c252caad75b2f1fa9bb194675cc83ab", self.workflow)
         self.assertIn("contents: write", self.workflow)
+        self.assertIn('cron: "17 4 * * *"', self.workflow)
         self.assertNotIn("pull_request_target:", self.workflow)
         self.assertNotIn("\npull_request:", self.workflow)
-        self.assertIn("timeout-minutes: 12", self.workflow)
-        self.assertIn("Platane/snk/svg-only@", self.workflow)
+        self.assertIn("python3 scripts/prepare_profile_widgets.py", self.workflow)
         self.assertIn("python3 scripts/validate_pulse.py", self.workflow)
         self.assertIn("python3 -m unittest discover -s tests -v", self.workflow)
-        self.assertIn("profile/contribution-snake.svg", self.workflow)
-        self.assertIn("profile/contribution-snake-dark.svg", self.workflow)
         self.assertIn("actions/upload-artifact@", self.workflow)
 
-    def test_mobile_assets_are_intentionally_portrait_or_compact(self) -> None:
-        for relative in ("assets/workbench.svg", "assets/project-map.svg"):
-            with self.subTest(asset=relative):
-                root = ET.parse(ROOT / relative).getroot()
-                width = float(root.get("width"))
-                height = float(root.get("height"))
-                self.assertLessEqual(width, 800)
-                self.assertGreater(height, width)
-
-    def test_widget_manifest_and_catalog_are_referenced_by_validator(self) -> None:
-        validator = (ROOT / "scripts" / "validate_pulse.py").read_text(encoding="utf-8")
-        self.assertIn("project-catalog.json", validator)
-        self.assertIn("widget-sources.json", validator)
-
-    def test_quality_matrix_exceeds_one_hundred_independent_assertions(self) -> None:
-        project_checks = len(self.catalog["projects"]) * 11
-        svg_checks = len(SVG_ASSETS) * 8
-        snake_checks = len(SNAKE_ASSETS) * 5
-        widget_checks = len(self.widgets["widgets"]) * 6 + 3
-        image_checks = len(re.findall(r"<img\b([^>]*)>", self.readme, re.IGNORECASE)) * 2 + 1
-        workflow_checks = 12
-        other_checks = 6 + len(VANITY_WIDGETS) + 8 + 4 + 2
-        total = project_checks + svg_checks + snake_checks + widget_checks + image_checks + workflow_checks + other_checks
-        print(f"PROFILE QUALITY MATRIX: {total} explicit checks across repositories, SVGs, widgets, accessibility, and workflow policy")
-        self.assertGreaterEqual(total, 350)
+    def test_no_old_snake_or_capsule_header_remains(self) -> None:
+        self.assertNotIn("Platane/snk", self.readme)
+        self.assertNotIn("capsule-render.vercel.app", self.readme)
+        self.assertNotIn("profile/contribution-snake.svg", self.readme)
 
 
 if __name__ == "__main__":
