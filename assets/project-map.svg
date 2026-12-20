@@ -1,103 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">KernelGhost Project Architecture Map</title>
-  <desc id="map-desc">A four-domain engineering map connecting Operating Systems, Distributed and Debugging tools, Languages and Security, and AI Simulation and Hardware.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">A rough map of the projects</title>
+  <desc id="map-desc">A mobile-friendly overview of project areas: Linux systems, distributed systems and debugging, languages and security, and Android, AI, and hardware.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070B12"/>
-      <stop offset="1" stop-color="#0C1728"/>
+      <stop offset="0" stop-color="#070b12"/>
+      <stop offset="1" stop-color="#0c1728"/>
     </linearGradient>
     <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#34D399"/>
-      <stop offset="0.33" stop-color="#22D3EE"/>
-      <stop offset="0.66" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#F59E0B"/>
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset=".33" stop-color="#22d3ee"/>
+      <stop offset=".66" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f59e0b"/>
     </linearGradient>
   </defs>
-
-  <rect width="1440" height="360" rx="20" fill="url(#bg)"/>
-  <rect x="0.75" y="0.75" width="1438.5" height="358.5" rx="19.5" fill="none" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1.5"/>
-
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif">
-    <!-- Top spine -->
-    <text x="720" y="42" text-anchor="middle" fill="#64748B" font-size="11.5" letter-spacing="3">KERNELGHOST  //  SYSTEMS MAP</text>
-    <line x1="186" y1="68" x2="1254" y2="68" stroke="url(#rail)" stroke-opacity="0.55" stroke-width="2"/>
-
-    <!-- Vertical connectors -->
-    <line x1="186" y1="68" x2="186" y2="96" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.6"/>
-    <line x1="542" y1="68" x2="542" y2="96" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.6"/>
-    <line x1="898" y1="68" x2="898" y2="96" stroke="#A78BFA" stroke-opacity="0.7" stroke-width="1.6"/>
-    <line x1="1254" y1="68" x2="1254" y2="96" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.6"/>
-    <circle cx="186" cy="68" r="4.5" fill="#34D399"/>
-    <circle cx="542" cy="68" r="4.5" fill="#22D3EE"/>
-    <circle cx="898" cy="68" r="4.5" fill="#A78BFA"/>
-    <circle cx="1254" cy="68" r="4.5" fill="#F59E0B"/>
-
-    <!-- Pillar 1: OS & Kernel -->
-    <g transform="translate(28 96)">
-      <rect width="316" height="232" rx="14" fill="#0D192B" stroke="#34D399" stroke-opacity="0.32" stroke-width="1.2"/>
-      <text x="22" y="32" fill="#34D399" font-size="11" letter-spacing="1.8">01 · OS &amp; LINUX</text>
-      <line x1="22" y1="46" x2="294" y2="46" stroke="#34D399" stroke-opacity="0.18"/>
-      <text x="22" y="78" fill="#F1F5F9" font-size="13.5" font-weight="700">lunaos</text>
-      <text x="294" y="78" text-anchor="end" fill="#6EE7B7" font-size="10.5">RUST</text>
-      <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">szh</text>
-      <text x="294" y="110" text-anchor="end" fill="#94A3B8" font-size="10.5">C / TOYBOX</text>
-      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">brainos-desktop</text>
-      <text x="294" y="142" text-anchor="end" fill="#94A3B8" font-size="10.5">QT / QML</text>
-      <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">udroid-download</text>
-      <text x="294" y="174" text-anchor="end" fill="#94A3B8" font-size="10.5">ARM64</text>
-      <text x="22" y="206" fill="#CBD5E1" font-size="13">linux</text>
-      <text x="294" y="206" text-anchor="end" fill="#64748B" font-size="10.5">KERNEL FORK</text>
+  <rect width="720" height="1000" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="718" height="998" rx="17" fill="none" stroke="#52647b" stroke-opacity=".4"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="52" fill="#dce7f2" font-size="25" font-weight="700" letter-spacing="1.2">A ROUGH MAP</text>
+    <text x="40" y="82" fill="#8da1b8" font-size="17">A few overlapping corners of the same toolbox.</text>
+    <path d="M40 104H680" stroke="url(#rail)" stroke-width="2"/>
+    <g transform="translate(40 130)">
+      <rect width="640" height="184" rx="12" fill="#0d192b" stroke="#34d399" stroke-opacity=".55"/>
+      <text x="24" y="38" fill="#6ee7b7" font-size="17" font-weight="700" letter-spacing="1.4">01 / LINUX &amp; OPERATING SYSTEMS</text>
+      <path d="M24 54H616" stroke="#34d399" stroke-opacity=".2"/>
+      <text x="24" y="91" fill="#f1f5f9" font-size="20">LunaOS · SZH · BrainOS Desktop</text>
+      <text x="24" y="124" fill="#cbd5e1" font-size="18">Linux fork · Boottrace · uDroid</text>
+      <text x="24" y="157" fill="#8da1b8" font-size="14">kernels · boot · userspace · desktop</text>
     </g>
-
-    <!-- Pillar 2: Distributed & Debug -->
-    <g transform="translate(384 96)">
-      <rect width="316" height="232" rx="14" fill="#0D192B" stroke="#22D3EE" stroke-opacity="0.32" stroke-width="1.2"/>
-      <text x="22" y="32" fill="#22D3EE" font-size="11" letter-spacing="1.8">02 · DISTRIBUTED &amp; DEBUG</text>
-      <line x1="22" y1="46" x2="294" y2="46" stroke="#22D3EE" stroke-opacity="0.18"/>
-      <text x="22" y="78" fill="#F1F5F9" font-size="13.5" font-weight="700">orbit</text>
-      <text x="294" y="78" text-anchor="end" fill="#67E8F9" font-size="10.5">RUST</text>
-      <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">replaylab</text>
-      <text x="294" y="110" text-anchor="end" fill="#67E8F9" font-size="10.5">RUST</text>
-      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">peer-grid</text>
-      <text x="294" y="142" text-anchor="end" fill="#94A3B8" font-size="10.5">P2P MESH</text>
-      <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">boottrace</text>
-      <text x="294" y="174" text-anchor="end" fill="#94A3B8" font-size="10.5">BOOT</text>
-      <text x="22" y="206" fill="#CBD5E1" font-size="13">resource-autopsy</text>
-      <text x="294" y="206" text-anchor="end" fill="#64748B" font-size="10.5">PROFILER</text>
+    <g transform="translate(40 338)">
+      <rect width="640" height="184" rx="12" fill="#0d192b" stroke="#22d3ee" stroke-opacity=".55"/>
+      <text x="24" y="38" fill="#67e8f9" font-size="17" font-weight="700" letter-spacing="1.4">02 / DISTRIBUTED &amp; DEBUGGING</text>
+      <path d="M24 54H616" stroke="#22d3ee" stroke-opacity=".2"/>
+      <text x="24" y="91" fill="#f1f5f9" font-size="20">Orbit · ReplayLab · Peer Grid</text>
+      <text x="24" y="124" fill="#cbd5e1" font-size="18">Resource Autopsy · Device Test Farm</text>
+      <text x="24" y="157" fill="#8da1b8" font-size="14">consensus · tracing · replay · testing</text>
     </g>
-
-    <!-- Pillar 3: Languages & Security -->
-    <g transform="translate(740 96)">
-      <rect width="316" height="232" rx="14" fill="#0D192B" stroke="#A78BFA" stroke-opacity="0.32" stroke-width="1.2"/>
-      <text x="22" y="32" fill="#A78BFA" font-size="11" letter-spacing="1.8">03 · LANGUAGES &amp; SECURITY</text>
-      <line x1="22" y1="46" x2="294" y2="46" stroke="#A78BFA" stroke-opacity="0.18"/>
-      <text x="22" y="78" fill="#F1F5F9" font-size="13.5" font-weight="700">Tell-Code</text>
-      <text x="294" y="78" text-anchor="end" fill="#DDD6FE" font-size="10.5">GO / COMPILER</text>
-      <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">permission observer</text>
-      <text x="294" y="110" text-anchor="end" fill="#94A3B8" font-size="10.5">RUNTIME</text>
-      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">dependency trust</text>
-      <text x="294" y="142" text-anchor="end" fill="#94A3B8" font-size="10.5">SUPPLY CHAIN</text>
-      <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">agent toolkit</text>
-      <text x="294" y="174" text-anchor="end" fill="#94A3B8" font-size="10.5">VERIFICATION</text>
-      <text x="22" y="206" fill="#CBD5E1" font-size="13">device-test-farm</text>
-      <text x="294" y="206" text-anchor="end" fill="#64748B" font-size="10.5">HARDWARE CI</text>
+    <g transform="translate(40 546)">
+      <rect width="640" height="184" rx="12" fill="#0d192b" stroke="#a78bfa" stroke-opacity=".55"/>
+      <text x="24" y="38" fill="#c4b5fd" font-size="17" font-weight="700" letter-spacing="1.4">03 / LANGUAGES &amp; SECURITY</text>
+      <path d="M24 54H616" stroke="#a78bfa" stroke-opacity=".2"/>
+      <text x="24" y="91" fill="#f1f5f9" font-size="20">Tell Code · Agent Toolkit</text>
+      <text x="24" y="124" fill="#cbd5e1" font-size="18">Runtime Permission Observer</text>
+      <text x="24" y="157" fill="#8da1b8" font-size="14">parsing · runtimes · trust · permissions</text>
     </g>
-
-    <!-- Pillar 4: AI, Studio & Edge -->
-    <g transform="translate(1096 96)">
-      <rect width="316" height="232" rx="14" fill="#0D192B" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1.2"/>
-      <text x="22" y="32" fill="#FBBF24" font-size="11" letter-spacing="1.8">04 · AI &amp; HARDWARE</text>
-      <line x1="22" y1="46" x2="294" y2="46" stroke="#F59E0B" stroke-opacity="0.18"/>
-      <text x="22" y="78" fill="#F1F5F9" font-size="13.5" font-weight="700">physical-world-engine</text>
-      <text x="294" y="78" text-anchor="end" fill="#FCD34D" font-size="10.5">RUST / 3D</text>
-      <text x="22" y="110" fill="#F1F5F9" font-size="13.5" font-weight="700">atlas-ai</text>
-      <text x="294" y="110" text-anchor="end" fill="#94A3B8" font-size="10.5">PYTHON / RL</text>
-      <text x="22" y="142" fill="#F1F5F9" font-size="13.5" font-weight="700">AutoCorrect2</text>
-      <text x="294" y="142" text-anchor="end" fill="#94A3B8" font-size="10.5">JS / UI</text>
-      <text x="22" y="174" fill="#F1F5F9" font-size="13.5" font-weight="700">CarFramework</text>
-      <text x="294" y="174" text-anchor="end" fill="#94A3B8" font-size="10.5">RPI / UNO</text>
-      <text x="22" y="206" fill="#CBD5E1" font-size="13">website</text>
-      <text x="294" y="206" text-anchor="end" fill="#64748B" font-size="10.5">PORTAL</text>
+    <g transform="translate(40 754)">
+      <rect width="640" height="184" rx="12" fill="#0d192b" stroke="#f59e0b" stroke-opacity=".55"/>
+      <text x="24" y="38" fill="#fcd34d" font-size="17" font-weight="700" letter-spacing="1.4">04 / ANDROID, AI &amp; HARDWARE</text>
+      <path d="M24 54H616" stroke="#f59e0b" stroke-opacity=".2"/>
+      <text x="24" y="91" fill="#f1f5f9" font-size="20">uDroid · Atlas AI · Physical World Engine</text>
+      <text x="24" y="124" fill="#cbd5e1" font-size="18">CarFramework · Ubuntu on Android</text>
+      <text x="24" y="157" fill="#8da1b8" font-size="14">ARM64 · simulation · camera · robotics</text>
     </g>
+    <text x="40" y="970" fill="#637a92" font-size="14">Projects can belong to more than one area.</text>
   </g>
 </svg>
