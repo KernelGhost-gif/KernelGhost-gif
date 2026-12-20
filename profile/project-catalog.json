@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "owner": "KernelGhost-gif",
+  "projects": [
+    {
+      "repo": "boottrace",
+      "name": "boottrace",
+      "area": "systems",
+      "summary": "Boot-path tracing and Linux startup diagnostics.",
+      "url": "https://github.com/KernelGhost-gif/boottrace"
+    },
+    {
+      "repo": "resource-autopsy",
+      "name": "resource-autopsy",
+      "area": "systems",
+      "summary": "Linux resource and performance investigation.",
+      "url": "https://github.com/KernelGhost-gif/resource-autopsy"
+    },
+    {
+      "repo": "device-test-farm",
+      "name": "device-test-farm",
+      "area": "testing",
+      "summary": "Testing across computers and physical devices.",
+      "url": "https://github.com/KernelGhost-gif/device-test-farm"
+    },
+    {
+      "repo": "dependency-trust-engine",
+      "name": "dependency-trust-engine",
+      "area": "security",
+      "summary": "Dependency and software supply-chain analysis.",
+      "url": "https://github.com/KernelGhost-gif/dependency-trust-engine"
+    },
+    {
+      "repo": "runtime-permission-observer",
+      "name": "runtime-permission-observer",
+      "area": "security",
+      "summary": "Runtime process behaviour and permission observation.",
+      "url": "https://github.com/KernelGhost-gif/runtime-permission-observer"
+    },
+    {
+      "repo": "szh",
+      "name": "SZH",
+      "area": "systems",
+      "summary": "A minimal Linux userspace and desktop experiment.",
+      "url": "https://github.com/KernelGhost-gif/szh"
+    },
+    {
+      "repo": "BrainOS",
+      "name": "BrainOS",
+      "area": "systems",
+      "summary": "An operating-system and boot integration experiment.",
+      "url": "https://github.com/KernelGhost-gif/BrainOS"
+    },
+    {
+      "repo": "brainos-desktop",
+      "name": "BrainOS Desktop",
+      "area": "systems",
+      "summary": "A Qt and QML Wayland desktop shell.",
+      "url": "https://github.com/KernelGhost-gif/brainos-desktop"
+    },
+    {
+      "repo": "lunaos",
+      "name": "LunaOS",
+      "area": "systems",
+      "summary": "An operating-system security and architecture experiment.",
+      "url": "https://github.com/KernelGhost-gif/lunaos"
+    },
+    {
+      "repo": "linux",
+      "name": "Linux fork",
+      "area": "systems",
+      "summary": "A personal Linux kernel source tree.",
+      "url": "https://github.com/KernelGhost-gif/linux"
+    },
+    {
+      "repo": "udroid-download",
+      "name": "uDroid Download",
+      "area": "android",
+      "summary": "Ubuntu and Debian desktop environments for Termux:X11.",
+      "url": "https://github.com/KernelGhost-gif/udroid-download"
+    },
+    {
+      "repo": "ubuntu-on-android",
+      "name": "Ubuntu on Android",
+      "area": "android",
+      "summary": "Linux desktop experiments on Android.",
+      "url": "https://github.com/KernelGhost-gif/ubuntu-on-android"
+    },
+    {
+      "repo": "udroid-wiki",
+      "name": "uDroid Wiki",
+      "area": "android",
+      "summary": "Documentation for the uDroid ecosystem.",
+      "url": "https://github.com/KernelGhost-gif/udroid-wiki"
+    },
+    {
+      "repo": "Tell-Code",
+      "name": "Tell Code",
+      "area": "languages",
+      "summary": "A sentence-shaped language and its Go runtime.",
+      "url": "https://github.com/KernelGhost-gif/Tell-Code"
+    },
+    {
+      "repo": "AutoCorrect2",
+      "name": "AutoCorrect2",
+      "area": "tooling",
+      "summary": "A small repository in the language and tooling collection.",
+      "url": "https://github.com/KernelGhost-gif/AutoCorrect2"
+    },
+    {
+      "repo": "agent-engineering-toolkit",
+      "name": "Agent Engineering Toolkit",
+      "area": "tooling",
+      "summary": "Local-first coding-agent and verification tools.",
+      "url": "https://github.com/KernelGhost-gif/agent-engineering-toolkit"
+    },
+    {
+      "repo": "orbit",
+      "name": "Orbit",
+      "area": "distributed",
+      "summary": "Container orchestration and distributed systems experiments.",
+      "url": "https://github.com/KernelGhost-gif/orbit"
+    },
+    {
+      "repo": "replaylab",
+      "name": "ReplayLab",
+      "area": "debugging",
+      "summary": "Deterministic recording and time-travel debugging experiments.",
+      "url": "https://github.com/KernelGhost-gif/replaylab"
+    },
+    {
+      "repo": "peer-grid",
+      "name": "Peer Grid",
+      "area": "distributed",
+      "summary": "Peer-to-peer networking and replicated compute experiments.",
+      "url": "https://github.com/KernelGhost-gif/peer-grid"
+    },
+    {
+      "repo": "atlas-ai",
+      "name": "Atlas AI",
+      "area": "ai",
+      "summary": "An experimental AI project.",
+      "url": "https://github.com/KernelGhost-gif/atlas-ai"
+    },
+    {
+      "repo": "physical-world-engine",
+      "name": "Physical World Engine",
+      "area": "simulation",
+      "summary": "Video-to-environment reconstruction and simulation.",
+      "url": "https://github.com/KernelGhost-gif/physical-world-engine"
+    },
+    {
+      "repo": "CarFramework",
+      "name": "CarFramework",
+      "area": "hardware",
+      "summary": "Raspberry Pi, camera, and Arduino experiments.",
+      "url": "https://github.com/KernelGhost-gif/CarFramework"
+    }
+  ]
+}
