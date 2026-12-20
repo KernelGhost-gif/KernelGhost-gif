@@ -49,16 +49,16 @@
       "ci": {
         "source": "actions",
         "state": "running",
-        "updated_at": "2026-12-20T14:04:29Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50634975069",
-        "workflow": "LunaOS hostile kernel regression"
+        "updated_at": "2026-12-20T14:08:14Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50635351170",
+        "workflow": "LunaOS fuzz smoke"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T14:04:26Z",
-        "message": "style(shell): reduce glass tint opacity for clearer backdrop",
-        "sha": "ace82039a5dd6a4b1b2a09c759a3acc1527c43edcd9a56f8dc3f163764f420d9",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/ace82039a5dd6a4b1b2a09c759a3acc1527c43edcd9a56f8dc3f163764f420d9"
+        "date": "2026-12-20T14:08:04Z",
+        "message": "fix(ci): use unique nested-shell Wayland socket names",
+        "sha": "3a56bbbf445e90673279ef8ca49d9776abc2768a827da953372b6f48ba96437a",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/3a56bbbf445e90673279ef8ca49d9776abc2768a827da953372b6f48ba96437a"
       },
       "name": "LunaOS",
       "release": null,
