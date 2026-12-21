@@ -88,17 +88,17 @@
         "data": {
           "workflow_runs": [
             {
-              "conclusion": "failure",
-              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50339866846",
-              "name": ".github/workflows/xray.yml",
-              "path": ".github/workflows/xray.yml",
-              "run_started_at": "2026-12-18T16:36:22Z",
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50787459041",
+              "name": "Tell Studio (Rust / GPUI)",
+              "path": ".github/workflows/studio.yml",
+              "run_started_at": "2026-12-21T11:10:04Z",
               "status": "completed",
-              "updated_at": "2026-12-18T16:36:22Z"
+              "updated_at": "2026-12-21T11:13:14Z"
             }
           ]
         },
-        "etag": "W/\"b6da144126af6deb9d4cab17edb2ea55767e182042fb47b30ec2bc30ba75757c\""
+        "etag": "W/\"19545a2ec4e869df6bb67e5aebd646d765eb4cd27961d703b7fb1bbafec2333a\""
       }
     },
     "KernelGhost-gif/agent-engineering-toolkit": {
@@ -155,21 +155,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T13:53:30Z",
+              "date": "2026-12-20T14:21:46Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T13:53:30Z",
+              "date": "2026-12-20T14:21:46Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "Harden journal correlation boot and identity checks"
+            "message": "Correct partial metric coverage regression assertion"
           },
-          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/71e8132a44d034042ff4b23849902b8247a0913e",
-          "sha": "71e8132a44d034042ff4b23849902b8247a0913e"
+          "html_url": "https://github.com/KernelGhost-gif/boottrace/commit/415780f43e54d86f4dd1d9e51c93ce557fc25f1c",
+          "sha": "415780f43e54d86f4dd1d9e51c93ce557fc25f1c"
         },
-        "etag": "W/\"70d812c548b8646e5edc488eb5159c7d7fbb6d14b86e391d869484148a8a7a52\""
+        "etag": "W/\"8c419cb475b8432f46381f2492f80ffb47ef16c3853df7939cc52999e310c02d\""
       },
       "release": {
         "data": null,
@@ -180,23 +180,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"ef92b98a190984a5e6f935a66a60f55c11f526f133840745f41e322d1f88a1ae\""
+        "etag": "W/\"bf52131008b25ee3e76c7bfaaed998e9da675ab05c8f949f0483a8a515f39bb0\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50633864197",
+              "html_url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50636812523",
               "name": "CI",
               "path": ".github/workflows/ci.yml",
-              "run_started_at": "2026-12-20T13:53:35Z",
+              "run_started_at": "2026-12-20T14:21:51Z",
               "status": "completed",
-              "updated_at": "2026-12-20T13:54:07Z"
+              "updated_at": "2026-12-20T14:22:29Z"
             }
           ]
         },
-        "etag": "W/\"8bcf13341db5c04666380ea9cb81603b7a0a96d4cf66b2b3b2a845781188f1bf\""
+        "etag": "W/\"e95e6411f31e3e76fe89eca3b2cb22bec4e4fdda3c8758b27ad6f3d6a9e6e78a\""
       }
     },
     "KernelGhost-gif/brainos-desktop": {
@@ -349,21 +349,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T14:08:04Z",
+              "date": "2026-12-20T14:28:11Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T14:08:04Z",
+              "date": "2026-12-20T14:28:11Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "fix(ci): use unique nested-shell Wayland socket names"
+            "message": "docs(shell): reflect clean desktop widget layout"
           },
-          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/3a56bbbf445e90673279ef8ca49d9776abc2768a827da953372b6f48ba96437a",
-          "sha": "3a56bbbf445e90673279ef8ca49d9776abc2768a827da953372b6f48ba96437a"
+          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17",
+          "sha": "2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17"
         },
-        "etag": "W/\"2fa6792f2bacd7a37403b1c4357dd295fd2ac5c58e22bfc31e8c67523351d129\""
+        "etag": "W/\"7e3c85aac1778598abb02371810690e3da514cb84886d3654a3b933cb8fa5608\""
       },
       "release": {
         "data": null,
@@ -374,23 +374,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"f8ff2e2248807514a17a67ac87829db041479aad16578ad65b3c0f4aa2dbc7dc\""
+        "etag": "W/\"bef27642e4ebd20c100aa3e008200403b7f43f81bbcfb3ef1b797a3170d7e871\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
-              "conclusion": null,
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50635351170",
-              "name": "LunaOS fuzz smoke",
-              "path": ".github/workflows/fuzz-smoke.yml",
-              "run_started_at": "2026-12-20T14:08:07Z",
-              "status": "in_progress",
-              "updated_at": "2026-12-20T14:08:14Z"
+              "conclusion": "failure",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50764553587",
+              "name": "LunaOS nightly deep fuzz",
+              "path": ".github/workflows/nightly-fuzz.yml",
+              "run_started_at": "2026-12-21T08:55:14Z",
+              "status": "completed",
+              "updated_at": "2026-12-21T08:56:36Z"
             }
           ]
         },
-        "etag": "W/\"1c2852dbbfcfb477e1c26254352d09fcf92a2f45ffead58e3d4282b3d9554c64\""
+        "etag": "W/\"504c2ff645e15470b579fa6e40adab7d445e313e45068a55c737cd1d642afa61\""
       }
     },
     "KernelGhost-gif/orbit": {
@@ -592,21 +592,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T13:57:23Z",
+              "date": "2026-12-20T14:21:09Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T13:57:23Z",
+              "date": "2026-12-20T14:21:09Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "Correct 0.6.0 regression test count"
+            "message": "Add bounded per-process file descriptor attribution"
           },
-          "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/c9745145c53b8398845c48fe592846dce3506953",
-          "sha": "c9745145c53b8398845c48fe592846dce3506953"
+          "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/9dd4c25eff32fe83a19e07ab62804961644b563c",
+          "sha": "9dd4c25eff32fe83a19e07ab62804961644b563c"
         },
-        "etag": "W/\"c56f0dc3ab51fd221b42f0b0ef3027c9f0a8a435247d6bcd958f5e5816e183dd\""
+        "etag": "W/\"2e5ae082181f7ec75b5b386edd4194266885cbaf13336062efa6a2b219aa036f\""
       },
       "release": {
         "data": null,
@@ -617,23 +617,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"b5165729c6624a87c43aff70d2cba266fb61a0125f0aea13cdb5a992eb931ffc\""
+        "etag": "W/\"0cabc651e10942ce86f28578217e326d3983f6aa942dac2ad4c9c27e2cde1fe4\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50634240792",
+              "html_url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50636744593",
               "name": "CI",
               "path": ".github/workflows/ci.yml",
-              "run_started_at": "2026-12-20T13:57:28Z",
+              "run_started_at": "2026-12-20T14:21:13Z",
               "status": "completed",
-              "updated_at": "2026-12-20T13:58:03Z"
+              "updated_at": "2026-12-20T14:21:48Z"
             }
           ]
         },
-        "etag": "W/\"fff8cc9408285058bc6feabf24c36f1d392a55c697f18b68b44adc3fd44dd90d\""
+        "etag": "W/\"7f1e126cb96c341ad8d827f4d29a1d3d18438d6fd60f442c6d173ad78fb06534\""
       }
     },
     "KernelGhost-gif/szh": {

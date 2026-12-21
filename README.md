@@ -93,8 +93,8 @@ Hi, I'm KernelGhost. This is a collection of Linux experiments, Rust projects, s
 The commit eater and pixel pet are generated into this repository by pinned source revisions. They do not rely on third-party image hosting at render time. The activity graph uses a shared public service and may be rate-limited.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=809618c30e69">
-  <img src="profile/engineering-pulse-dark.svg?v=809618c30e69" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=be61c1fc9536">
+  <img src="profile/engineering-pulse-dark.svg?v=be61c1fc9536" alt="Latest visible CI status, recent commits, releases, and data freshness for selected repositories" width="100%">
 </picture>
 
 <sub>A periodically refreshed snapshot of public repository signals. Workflow states are the latest visible default-branch results, not a quality rating.</sub>

@@ -48,17 +48,17 @@
     {
       "ci": {
         "source": "actions",
-        "state": "running",
-        "updated_at": "2026-12-20T14:08:14Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50635351170",
-        "workflow": "LunaOS fuzz smoke"
+        "state": "failure",
+        "updated_at": "2026-12-21T08:56:36Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50764553587",
+        "workflow": "LunaOS nightly deep fuzz"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T14:08:04Z",
-        "message": "fix(ci): use unique nested-shell Wayland socket names",
-        "sha": "3a56bbbf445e90673279ef8ca49d9776abc2768a827da953372b6f48ba96437a",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/3a56bbbf445e90673279ef8ca49d9776abc2768a827da953372b6f48ba96437a"
+        "date": "2026-12-20T14:28:11Z",
+        "message": "docs(shell): reflect clean desktop widget layout",
+        "sha": "2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17"
       },
       "name": "LunaOS",
       "release": null,
@@ -114,10 +114,10 @@
     {
       "ci": {
         "source": "actions",
-        "state": "failure",
-        "updated_at": "2026-12-18T16:36:22Z",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50339866846",
-        "workflow": ".github/workflows/xray.yml"
+        "state": "success",
+        "updated_at": "2026-12-21T11:13:14Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50787459041",
+        "workflow": "Tell Studio (Rust / GPUI)"
       },
       "default_branch": "main",
       "last_commit": {
@@ -142,16 +142,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T13:54:07Z",
-        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50633864197",
+        "updated_at": "2026-12-20T14:22:29Z",
+        "url": "https://github.com/KernelGhost-gif/boottrace/actions/runs/50636812523",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T13:53:30Z",
-        "message": "Harden journal correlation boot and identity checks",
-        "sha": "71e8132a44d034042ff4b23849902b8247a0913e",
-        "url": "https://github.com/KernelGhost-gif/boottrace/commit/71e8132a44d034042ff4b23849902b8247a0913e"
+        "date": "2026-12-20T14:21:46Z",
+        "message": "Correct partial metric coverage regression assertion",
+        "sha": "415780f43e54d86f4dd1d9e51c93ce557fc25f1c",
+        "url": "https://github.com/KernelGhost-gif/boottrace/commit/415780f43e54d86f4dd1d9e51c93ce557fc25f1c"
       },
       "name": "Boottrace",
       "release": null,
@@ -164,16 +164,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-20T13:58:03Z",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50634240792",
+        "updated_at": "2026-12-20T14:21:48Z",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/actions/runs/50636744593",
         "workflow": "CI"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T13:57:23Z",
-        "message": "Correct 0.6.0 regression test count",
-        "sha": "c9745145c53b8398845c48fe592846dce3506953",
-        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/c9745145c53b8398845c48fe592846dce3506953"
+        "date": "2026-12-20T14:21:09Z",
+        "message": "Add bounded per-process file descriptor attribution",
+        "sha": "9dd4c25eff32fe83a19e07ab62804961644b563c",
+        "url": "https://github.com/KernelGhost-gif/resource-autopsy/commit/9dd4c25eff32fe83a19e07ab62804961644b563c"
       },
       "name": "Resource Autopsy",
       "release": null,
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "live",
+      "source_state": "cached",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }
