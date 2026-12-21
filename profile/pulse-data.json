@@ -114,17 +114,17 @@
     {
       "ci": {
         "source": "actions",
-        "state": "success",
-        "updated_at": "2026-12-21T12:26:56Z",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823550",
-        "workflow": "Tell Studio (Rust / GPUI)"
+        "state": "running",
+        "updated_at": "2026-12-21T12:33:14Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485223",
+        "workflow": "Record README section demos"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-21T12:29:41Z",
-        "message": "docs: render animated graphical README section demos",
-        "sha": "0434a6d88fe86cddf92ad64c05f91af6086b44d7",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/0434a6d88fe86cddf92ad64c05f91af6086b44d7"
+        "date": "2026-12-21T12:33:04Z",
+        "message": "Merge pull request #34 from KernelGhost-gif/merge/agent-chat",
+        "sha": "e32f02ca06230129d7e46947d7109b1509db8901",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/e32f02ca06230129d7e46947d7109b1509db8901"
       },
       "name": "Tell Code",
       "release": {

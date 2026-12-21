@@ -4,238 +4,236 @@
     .lab { font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace; font-size:9.5px; fill:#8a7752; }
     .cnt { font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace; font-size:9.5px; fill:#ffd257; }
     @media (prefers-reduced-motion) { * { animation:none !important; } }
-    @keyframes kc41_1 { 0.0% { fill:#1a1710; } 33.049% { fill:#1a1710; } 33.099% { fill:#fff2c2; } 33.803% { fill:#fff2c2; } 35.915% { fill:#ffd257; } 40.141% { fill:#c99a1e; } 47.887% { fill:#7a5c14; } 61.218% { fill:#7a5c14; } 61.268% { fill:#1a1710; } 62.626000000000005% { fill:#1a1710; } 62.676% { fill:#fff2c2; } 63.38% { fill:#fff2c2; } 65.493% { fill:#ffd257; } 69.718% { fill:#c99a1e; } 77.465% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c41_1 { animation:kc41_1 14.2s linear infinite; }
-@keyframes kc41_2 { 0.0% { fill:#1a1710; } 33.753% { fill:#1a1710; } 33.803% { fill:#fff2c2; } 34.507% { fill:#fff2c2; } 36.62% { fill:#ffd257; } 40.845% { fill:#c99a1e; } 48.592% { fill:#7a5c14; } 61.922000000000004% { fill:#7a5c14; } 61.972% { fill:#1a1710; } 63.330000000000005% { fill:#1a1710; } 63.38% { fill:#fff2c2; } 64.085% { fill:#fff2c2; } 66.197% { fill:#ffd257; } 70.423% { fill:#c99a1e; } 78.169% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c41_2 { animation:kc41_2 14.2s linear infinite; }
-@keyframes kc41_6 { 0.0% { fill:#3d2f0e; } 0% { fill:#3d2f0e; } 0.0% { fill:#fff2c2; } 0.704% { fill:#fff2c2; } 2.817% { fill:#ffd257; } 7.042% { fill:#c99a1e; } 7.696000000000001% { fill:#c99a1e; } 7.746% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c41_6 { animation:kc41_6 14.2s linear infinite; }
-@keyframes kc42_0 { 0.0% { fill:#3d2f0e; } 11.921999999999999% { fill:#3d2f0e; } 11.972% { fill:#fff2c2; } 12.676% { fill:#fff2c2; } 14.789% { fill:#ffd257; } 19.014% { fill:#c99a1e; } 26.761% { fill:#7a5c14; } 30.232% { fill:#7a5c14; } 30.282% { fill:#1a1710; } 31.64% { fill:#1a1710; } 31.69% { fill:#fff2c2; } 32.394% { fill:#fff2c2; } 34.507% { fill:#ffd257; } 38.732% { fill:#c99a1e; } 46.479% { fill:#7a5c14; } 59.809000000000005% { fill:#7a5c14; } 59.859% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c42_0 { animation:kc42_0 14.2s linear infinite; }
-@keyframes kc42_1 { 0.0% { fill:#1a1710; } 12.626% { fill:#1a1710; } 12.676% { fill:#fff2c2; } 13.38% { fill:#fff2c2; } 15.493% { fill:#ffd257; } 19.718% { fill:#c99a1e; } 27.465% { fill:#7a5c14; } 30.936% { fill:#7a5c14; } 30.986% { fill:#1a1710; } 32.344% { fill:#1a1710; } 32.394% { fill:#fff2c2; } 33.099% { fill:#fff2c2; } 35.211% { fill:#ffd257; } 39.437% { fill:#c99a1e; } 47.183% { fill:#7a5c14; } 60.513000000000005% { fill:#7a5c14; } 60.563% { fill:#1a1710; } 61.922000000000004% { fill:#1a1710; } 61.972% { fill:#fff2c2; } 62.676% { fill:#fff2c2; } 64.789% { fill:#ffd257; } 69.014% { fill:#c99a1e; } 76.761% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c42_1 { animation:kc42_1 14.2s linear infinite; }
-@keyframes kc42_2 { 0.0% { fill:#1a1710; } 14.738999999999999% { fill:#1a1710; } 14.789% { fill:#fff2c2; } 15.493% { fill:#fff2c2; } 17.606% { fill:#ffd257; } 21.831% { fill:#c99a1e; } 29.577% { fill:#7a5c14; } 33.049% { fill:#7a5c14; } 33.099% { fill:#1a1710; } 34.457% { fill:#1a1710; } 34.507% { fill:#fff2c2; } 35.211% { fill:#fff2c2; } 37.324% { fill:#ffd257; } 41.549% { fill:#c99a1e; } 49.296% { fill:#7a5c14; } 62.626000000000005% { fill:#7a5c14; } 62.676% { fill:#1a1710; } 64.035% { fill:#1a1710; } 64.085% { fill:#fff2c2; } 64.789% { fill:#fff2c2; } 66.901% { fill:#ffd257; } 71.127% { fill:#c99a1e; } 78.873% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c42_2 { animation:kc42_2 14.2s linear infinite; }
-@keyframes kc42_3 { 0.0% { fill:#1a1710; } 15.443% { fill:#1a1710; } 15.493% { fill:#fff2c2; } 16.197% { fill:#fff2c2; } 18.31% { fill:#ffd257; } 22.535% { fill:#c99a1e; } 30.282% { fill:#7a5c14; } 33.753% { fill:#7a5c14; } 33.803% { fill:#1a1710; } 35.161% { fill:#1a1710; } 35.211% { fill:#fff2c2; } 35.915% { fill:#fff2c2; } 38.028% { fill:#ffd257; } 42.254% { fill:#c99a1e; } 50.0% { fill:#7a5c14; } 63.330000000000005% { fill:#7a5c14; } 63.38% { fill:#1a1710; } 64.739% { fill:#1a1710; } 64.789% { fill:#fff2c2; } 65.493% { fill:#fff2c2; } 67.606% { fill:#ffd257; } 71.831% { fill:#c99a1e; } 79.577% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c42_3 { animation:kc42_3 14.2s linear infinite; }
-@keyframes kc42_4 { 0.0% { fill:#1a1710; } 16.147% { fill:#1a1710; } 16.197% { fill:#fff2c2; } 16.901% { fill:#fff2c2; } 19.014% { fill:#ffd257; } 23.239% { fill:#c99a1e; } 30.986% { fill:#7a5c14; } 34.457% { fill:#7a5c14; } 34.507% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c42_4 { animation:kc42_4 14.2s linear infinite; }
-@keyframes kc42_5 { 0.0% { fill:#3d2f0e; } 1.3579999999999999% { fill:#3d2f0e; } 1.408% { fill:#fff2c2; } 2.113% { fill:#fff2c2; } 4.225% { fill:#ffd257; } 8.451% { fill:#c99a1e; } 14.035% { fill:#c99a1e; } 14.085% { fill:#1a1710; } 16.851% { fill:#1a1710; } 16.901% { fill:#fff2c2; } 17.606% { fill:#fff2c2; } 19.718% { fill:#ffd257; } 23.944% { fill:#c99a1e; } 31.69% { fill:#7a5c14; } 35.161% { fill:#7a5c14; } 35.211% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c42_5 { animation:kc42_5 14.2s linear infinite; }
-@keyframes kc42_6 { 0.0% { fill:#3d2f0e; } 0.6539999999999999% { fill:#3d2f0e; } 0.704% { fill:#fff2c2; } 1.408% { fill:#fff2c2; } 3.521% { fill:#ffd257; } 7.746% { fill:#c99a1e; } 12.626% { fill:#c99a1e; } 12.676% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c42_6 { animation:kc42_6 14.2s linear infinite; }
-@keyframes kc43_0 { 0.0% { fill:#3d2f0e; } 11.218% { fill:#3d2f0e; } 11.268% { fill:#fff2c2; } 11.972% { fill:#fff2c2; } 14.085% { fill:#ffd257; } 18.31% { fill:#c99a1e; } 26.056% { fill:#7a5c14; } 29.527% { fill:#7a5c14; } 29.577% { fill:#1a1710; } 30.936% { fill:#1a1710; } 30.986% { fill:#fff2c2; } 31.69% { fill:#fff2c2; } 33.803% { fill:#ffd257; } 38.028% { fill:#c99a1e; } 45.775% { fill:#7a5c14; } 59.105000000000004% { fill:#7a5c14; } 59.155% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c43_0 { animation:kc43_0 14.2s linear infinite; }
-@keyframes kc43_1 { 0.0% { fill:#3d2f0e; } 13.33% { fill:#3d2f0e; } 13.38% { fill:#fff2c2; } 14.085% { fill:#fff2c2; } 16.197% { fill:#ffd257; } 20.423% { fill:#c99a1e; } 28.169% { fill:#7a5c14; } 31.64% { fill:#7a5c14; } 31.69% { fill:#1a1710; } 61.218% { fill:#1a1710; } 61.268% { fill:#fff2c2; } 61.972% { fill:#fff2c2; } 64.085% { fill:#ffd257; } 68.31% { fill:#c99a1e; } 76.056% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c43_1 { animation:kc43_1 14.2s linear infinite; }
-@keyframes kc43_2 { 0.0% { fill:#1a1710; } 14.035% { fill:#1a1710; } 14.085% { fill:#fff2c2; } 14.789% { fill:#fff2c2; } 16.901% { fill:#ffd257; } 21.127% { fill:#c99a1e; } 28.873% { fill:#7a5c14; } 32.344% { fill:#7a5c14; } 32.394% { fill:#1a1710; } 60.513000000000005% { fill:#1a1710; } 60.563% { fill:#fff2c2; } 61.268% { fill:#fff2c2; } 63.38% { fill:#ffd257; } 67.606% { fill:#c99a1e; } 75.352% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c43_2 { animation:kc43_2 14.2s linear infinite; }
-@keyframes kc43_3 { 0.0% { fill:#3d2f0e; } 6.288% { fill:#3d2f0e; } 6.338% { fill:#fff2c2; } 7.042% { fill:#fff2c2; } 9.155% { fill:#ffd257; } 13.38% { fill:#c99a1e; } 18.964% { fill:#c99a1e; } 19.014% { fill:#1a1710; } 35.865% { fill:#1a1710; } 35.915% { fill:#fff2c2; } 36.62% { fill:#fff2c2; } 38.732% { fill:#ffd257; } 42.958% { fill:#c99a1e; } 50.704% { fill:#7a5c14; } 64.035% { fill:#7a5c14; } 64.085% { fill:#1a1710; } 65.443% { fill:#1a1710; } 65.493% { fill:#fff2c2; } 66.197% { fill:#fff2c2; } 68.31% { fill:#ffd257; } 72.535% { fill:#c99a1e; } 80.282% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c43_3 { animation:kc43_3 14.2s linear infinite; }
-@keyframes kc43_4 { 0.0% { fill:#1a1710; } 5.5840000000000005% { fill:#1a1710; } 5.634% { fill:#fff2c2; } 6.338% { fill:#fff2c2; } 8.451% { fill:#ffd257; } 12.676% { fill:#c99a1e; } 18.259999999999998% { fill:#c99a1e; } 18.31% { fill:#1a1710; } 36.57% { fill:#1a1710; } 36.62% { fill:#fff2c2; } 37.324% { fill:#fff2c2; } 39.437% { fill:#ffd257; } 43.662% { fill:#c99a1e; } 51.408% { fill:#7a5c14; } 64.739% { fill:#7a5c14; } 64.789% { fill:#1a1710; } 66.147% { fill:#1a1710; } 66.197% { fill:#fff2c2; } 66.901% { fill:#fff2c2; } 69.014% { fill:#ffd257; } 73.239% { fill:#c99a1e; } 80.986% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c43_4 { animation:kc43_4 14.2s linear infinite; }
-@keyframes kc43_5 { 0.0% { fill:#3d2f0e; } 2.063% { fill:#3d2f0e; } 2.113% { fill:#fff2c2; } 2.817% { fill:#fff2c2; } 4.93% { fill:#ffd257; } 9.155% { fill:#c99a1e; } 14.738999999999999% { fill:#c99a1e; } 14.789% { fill:#1a1710; } 17.556% { fill:#1a1710; } 17.606% { fill:#fff2c2; } 18.31% { fill:#fff2c2; } 20.423% { fill:#ffd257; } 24.648% { fill:#c99a1e; } 32.394% { fill:#7a5c14; } 35.865% { fill:#7a5c14; } 35.915% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c43_5 { animation:kc43_5 14.2s linear infinite; }
-@keyframes kc43_6 { 0.0% { fill:#3d2f0e; } 2.7670000000000003% { fill:#3d2f0e; } 2.817% { fill:#fff2c2; } 3.521% { fill:#fff2c2; } 5.634% { fill:#ffd257; } 9.859% { fill:#c99a1e; } 15.443% { fill:#c99a1e; } 15.493% { fill:#1a1710; } 18.259999999999998% { fill:#1a1710; } 18.31% { fill:#fff2c2; } 19.014% { fill:#fff2c2; } 21.127% { fill:#ffd257; } 25.352% { fill:#c99a1e; } 33.099% { fill:#7a5c14; } 36.57% { fill:#7a5c14; } 36.62% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c43_6 { animation:kc43_6 14.2s linear infinite; }
-@keyframes kc44_0 { 0.0% { fill:#3d2f0e; } 10.513% { fill:#3d2f0e; } 10.563% { fill:#fff2c2; } 11.268% { fill:#fff2c2; } 13.38% { fill:#ffd257; } 17.606% { fill:#c99a1e; } 25.352% { fill:#7a5c14; } 28.823% { fill:#7a5c14; } 28.873% { fill:#1a1710; } 30.232% { fill:#1a1710; } 30.282% { fill:#fff2c2; } 30.986% { fill:#fff2c2; } 33.099% { fill:#ffd257; } 37.324% { fill:#c99a1e; } 45.07% { fill:#7a5c14; } 58.401% { fill:#7a5c14; } 58.451% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c44_0 { animation:kc44_0 14.2s linear infinite; }
-@keyframes kc44_1 { 0.0% { fill:#1a1710; } 29.527% { fill:#1a1710; } 29.577% { fill:#fff2c2; } 30.282% { fill:#fff2c2; } 32.394% { fill:#ffd257; } 36.62% { fill:#c99a1e; } 44.366% { fill:#7a5c14; } 57.696000000000005% { fill:#7a5c14; } 57.746% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c44_1 { animation:kc44_1 14.2s linear infinite; }
-@keyframes kc44_2 { 0.0% { fill:#1a1710; } 28.823% { fill:#1a1710; } 28.873% { fill:#fff2c2; } 29.577% { fill:#fff2c2; } 31.69% { fill:#ffd257; } 35.915% { fill:#c99a1e; } 43.662% { fill:#7a5c14; } 56.992000000000004% { fill:#7a5c14; } 57.042% { fill:#1a1710; } 59.809000000000005% { fill:#1a1710; } 59.859% { fill:#fff2c2; } 60.563% { fill:#fff2c2; } 62.676% { fill:#ffd257; } 66.901% { fill:#c99a1e; } 74.648% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c44_2 { animation:kc44_2 14.2s linear infinite; }
-@keyframes kc44_3 { 0.0% { fill:#3d2f0e; } 6.992% { fill:#3d2f0e; } 7.042% { fill:#fff2c2; } 7.746% { fill:#fff2c2; } 9.859% { fill:#ffd257; } 14.085% { fill:#c99a1e; } 19.668% { fill:#c99a1e; } 19.718% { fill:#1a1710; } 59.105000000000004% { fill:#1a1710; } 59.155% { fill:#fff2c2; } 59.859% { fill:#fff2c2; } 61.972% { fill:#ffd257; } 66.197% { fill:#c99a1e; } 73.944% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c44_3 { animation:kc44_3 14.2s linear infinite; }
-@keyframes kc44_4 { 0.0% { fill:#3d2f0e; } 4.88% { fill:#3d2f0e; } 4.93% { fill:#fff2c2; } 5.634% { fill:#fff2c2; } 7.746% { fill:#ffd257; } 11.972% { fill:#c99a1e; } 17.556% { fill:#c99a1e; } 17.606% { fill:#1a1710; } 37.274% { fill:#1a1710; } 37.324% { fill:#fff2c2; } 38.028% { fill:#fff2c2; } 40.141% { fill:#ffd257; } 44.366% { fill:#c99a1e; } 52.113% { fill:#7a5c14; } 65.443% { fill:#7a5c14; } 65.493% { fill:#1a1710; } 66.851% { fill:#1a1710; } 66.901% { fill:#fff2c2; } 67.606% { fill:#fff2c2; } 69.718% { fill:#ffd257; } 73.944% { fill:#c99a1e; } 81.69% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c44_4 { animation:kc44_4 14.2s linear infinite; }
-@keyframes kc44_5 { 0.0% { fill:#1a1710; } 4.175% { fill:#1a1710; } 4.225% { fill:#fff2c2; } 4.93% { fill:#fff2c2; } 7.042% { fill:#ffd257; } 11.268% { fill:#c99a1e; } 16.851% { fill:#c99a1e; } 16.901% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c44_5 { animation:kc44_5 14.2s linear infinite; }
-@keyframes kc44_6 { 0.0% { fill:#1a1710; } 3.471% { fill:#1a1710; } 3.521% { fill:#fff2c2; } 4.225% { fill:#fff2c2; } 6.338% { fill:#ffd257; } 10.563% { fill:#c99a1e; } 16.147% { fill:#c99a1e; } 16.197% { fill:#1a1710; } 18.964% { fill:#1a1710; } 19.014% { fill:#fff2c2; } 19.718% { fill:#fff2c2; } 21.831% { fill:#ffd257; } 26.056% { fill:#c99a1e; } 33.803% { fill:#7a5c14; } 37.274% { fill:#7a5c14; } 37.324% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c44_6 { animation:kc44_6 14.2s linear infinite; }
-@keyframes kc45_0 { 0.0% { fill:#3d2f0e; } 9.809% { fill:#3d2f0e; } 9.859% { fill:#fff2c2; } 10.563% { fill:#fff2c2; } 12.676% { fill:#ffd257; } 16.901% { fill:#c99a1e; } 24.648% { fill:#7a5c14; } 28.119% { fill:#7a5c14; } 28.169% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c45_0 { animation:kc45_0 14.2s linear infinite; }
-@keyframes kc45_1 { 0.0% { fill:#3d2f0e; } 9.104999999999999% { fill:#3d2f0e; } 9.155% { fill:#fff2c2; } 9.859% { fill:#fff2c2; } 11.972% { fill:#ffd257; } 16.197% { fill:#c99a1e; } 23.944% { fill:#7a5c14; } 27.415% { fill:#7a5c14; } 27.465% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c45_1 { animation:kc45_1 14.2s linear infinite; }
-@keyframes kc45_2 { 0.0% { fill:#3d2f0e; } 8.401% { fill:#3d2f0e; } 8.451% { fill:#fff2c2; } 9.155% { fill:#fff2c2; } 11.268% { fill:#ffd257; } 15.493% { fill:#c99a1e; } 23.239% { fill:#7a5c14; } 26.711% { fill:#7a5c14; } 26.761% { fill:#1a1710; } 28.119% { fill:#1a1710; } 28.169% { fill:#fff2c2; } 28.873% { fill:#fff2c2; } 30.986% { fill:#ffd257; } 35.211% { fill:#c99a1e; } 42.958% { fill:#7a5c14; } 56.288000000000004% { fill:#7a5c14; } 56.338% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c45_2 { animation:kc45_2 14.2s linear infinite; }
-@keyframes kc45_3 { 0.0% { fill:#1a1710; } 7.696000000000001% { fill:#1a1710; } 7.746% { fill:#fff2c2; } 8.451% { fill:#fff2c2; } 10.563% { fill:#ffd257; } 14.789% { fill:#c99a1e; } 22.535% { fill:#7a5c14; } 26.006% { fill:#7a5c14; } 26.056% { fill:#1a1710; } 58.401% { fill:#1a1710; } 58.451% { fill:#fff2c2; } 59.155% { fill:#fff2c2; } 61.268% { fill:#ffd257; } 65.493% { fill:#c99a1e; } 73.239% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c45_3 { animation:kc45_3 14.2s linear infinite; }
-@keyframes kc45_4 { 0.0% { fill:#1a1710; } 37.978% { fill:#1a1710; } 38.028% { fill:#fff2c2; } 38.732% { fill:#fff2c2; } 40.845% { fill:#ffd257; } 45.07% { fill:#c99a1e; } 52.817% { fill:#7a5c14; } 66.147% { fill:#7a5c14; } 66.197% { fill:#1a1710; } 67.556% { fill:#1a1710; } 67.606% { fill:#fff2c2; } 68.31% { fill:#fff2c2; } 70.423% { fill:#ffd257; } 74.648% { fill:#c99a1e; } 82.394% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c45_4 { animation:kc45_4 14.2s linear infinite; }
-@keyframes kc45_5 { 0.0% { fill:#1a1710; } 38.682% { fill:#1a1710; } 38.732% { fill:#fff2c2; } 39.437% { fill:#fff2c2; } 41.549% { fill:#ffd257; } 45.775% { fill:#c99a1e; } 53.521% { fill:#7a5c14; } 66.851% { fill:#7a5c14; } 66.901% { fill:#1a1710; } 68.26% { fill:#1a1710; } 68.31% { fill:#fff2c2; } 69.014% { fill:#fff2c2; } 71.127% { fill:#ffd257; } 75.352% { fill:#c99a1e; } 83.099% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c45_5 { animation:kc45_5 14.2s linear infinite; }
-@keyframes kc45_6 { 0.0% { fill:#1a1710; } 19.668% { fill:#1a1710; } 19.718% { fill:#fff2c2; } 20.423% { fill:#fff2c2; } 22.535% { fill:#ffd257; } 26.761% { fill:#c99a1e; } 34.507% { fill:#7a5c14; } 37.978% { fill:#7a5c14; } 38.028% { fill:#1a1710; } 39.387% { fill:#1a1710; } 39.437% { fill:#fff2c2; } 40.141% { fill:#fff2c2; } 42.254% { fill:#ffd257; } 46.479% { fill:#c99a1e; } 54.225% { fill:#7a5c14; } 67.556% { fill:#7a5c14; } 67.606% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c45_6 { animation:kc45_6 14.2s linear infinite; }
-@keyframes kc46_0 { 0.0% { fill:#1a1710; } 26.006% { fill:#1a1710; } 26.056% { fill:#fff2c2; } 26.761% { fill:#fff2c2; } 28.873% { fill:#ffd257; } 33.099% { fill:#c99a1e; } 40.845% { fill:#7a5c14; } 51.358000000000004% { fill:#7a5c14; } 51.408% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c46_0 { animation:kc46_0 14.2s linear infinite; }
-@keyframes kc46_1 { 0.0% { fill:#1a1710; } 26.711% { fill:#1a1710; } 26.761% { fill:#fff2c2; } 27.465% { fill:#fff2c2; } 29.577% { fill:#ffd257; } 33.803% { fill:#c99a1e; } 41.549% { fill:#7a5c14; } 53.471000000000004% { fill:#7a5c14; } 53.521% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c46_1 { animation:kc46_1 14.2s linear infinite; }
-@keyframes kc46_2 { 0.0% { fill:#1a1710; } 27.415% { fill:#1a1710; } 27.465% { fill:#fff2c2; } 28.169% { fill:#fff2c2; } 30.282% { fill:#ffd257; } 34.507% { fill:#c99a1e; } 42.254% { fill:#7a5c14; } 55.584% { fill:#7a5c14; } 55.634% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c46_2 { animation:kc46_2 14.2s linear infinite; }
-@keyframes kc46_3 { 0.0% { fill:#1a1710; } 57.696000000000005% { fill:#1a1710; } 57.746% { fill:#fff2c2; } 58.451% { fill:#fff2c2; } 60.563% { fill:#ffd257; } 64.789% { fill:#c99a1e; } 72.535% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c46_3 { animation:kc46_3 14.2s linear infinite; }
-@keyframes kc46_4 { 0.0% { fill:#3d2f0e; } 21.781% { fill:#3d2f0e; } 21.831% { fill:#fff2c2; } 22.535% { fill:#fff2c2; } 24.648% { fill:#ffd257; } 28.873% { fill:#c99a1e; } 36.62% { fill:#7a5c14; } 40.091% { fill:#7a5c14; } 40.141% { fill:#1a1710; } 56.992000000000004% { fill:#1a1710; } 57.042% { fill:#fff2c2; } 57.746% { fill:#fff2c2; } 59.859% { fill:#ffd257; } 64.085% { fill:#c99a1e; } 71.831% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c46_4 { animation:kc46_4 14.2s linear infinite; }
-@keyframes kc46_5 { 0.0% { fill:#3d2f0e; } 21.076999999999998% { fill:#3d2f0e; } 21.127% { fill:#fff2c2; } 21.831% { fill:#fff2c2; } 23.944% { fill:#ffd257; } 28.169% { fill:#c99a1e; } 35.915% { fill:#7a5c14; } 39.387% { fill:#7a5c14; } 39.437% { fill:#1a1710; } 68.964% { fill:#1a1710; } 69.014% { fill:#fff2c2; } 69.718% { fill:#fff2c2; } 71.831% { fill:#ffd257; } 76.056% { fill:#c99a1e; } 83.803% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c46_5 { animation:kc46_5 14.2s linear infinite; }
-@keyframes kc46_6 { 0.0% { fill:#3d2f0e; } 20.372999999999998% { fill:#3d2f0e; } 20.423% { fill:#fff2c2; } 21.127% { fill:#fff2c2; } 23.239% { fill:#ffd257; } 27.465% { fill:#c99a1e; } 35.211% { fill:#7a5c14; } 38.682% { fill:#7a5c14; } 38.732% { fill:#1a1710; } 40.091% { fill:#1a1710; } 40.141% { fill:#fff2c2; } 40.845% { fill:#fff2c2; } 42.958% { fill:#ffd257; } 47.183% { fill:#c99a1e; } 54.93% { fill:#7a5c14; } 68.26% { fill:#7a5c14; } 68.31% { fill:#1a1710; } 69.668% { fill:#1a1710; } 69.718% { fill:#fff2c2; } 70.423% { fill:#fff2c2; } 72.535% { fill:#ffd257; } 76.761% { fill:#c99a1e; } 84.507% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c46_6 { animation:kc46_6 14.2s linear infinite; }
-@keyframes kc47_0 { 0.0% { fill:#3d2f0e; } 25.302% { fill:#3d2f0e; } 25.352% { fill:#fff2c2; } 26.056% { fill:#fff2c2; } 28.169% { fill:#ffd257; } 32.394% { fill:#c99a1e; } 40.141% { fill:#7a5c14; } 50.654% { fill:#7a5c14; } 50.704% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c47_0 { animation:kc47_0 14.2s linear infinite; }
-@keyframes kc47_1 { 0.0% { fill:#3d2f0e; } 24.598% { fill:#3d2f0e; } 24.648% { fill:#fff2c2; } 25.352% { fill:#fff2c2; } 27.465% { fill:#ffd257; } 31.69% { fill:#c99a1e; } 39.437% { fill:#7a5c14; } 48.542% { fill:#7a5c14; } 48.592% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c47_1 { animation:kc47_1 14.2s linear infinite; }
-@keyframes kc47_2 { 0.0% { fill:#3d2f0e; } 23.894% { fill:#3d2f0e; } 23.944% { fill:#fff2c2; } 24.648% { fill:#fff2c2; } 26.761% { fill:#ffd257; } 30.986% { fill:#c99a1e; } 38.732% { fill:#7a5c14; } 47.837% { fill:#7a5c14; } 47.887% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c47_2 { animation:kc47_2 14.2s linear infinite; }
-@keyframes kc47_3 { 0.0% { fill:#3d2f0e; } 23.189% { fill:#3d2f0e; } 23.239% { fill:#fff2c2; } 23.944% { fill:#fff2c2; } 26.056% { fill:#ffd257; } 30.282% { fill:#c99a1e; } 38.028% { fill:#7a5c14; } 45.725% { fill:#7a5c14; } 45.775% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c47_3 { animation:kc47_3 14.2s linear infinite; }
-@keyframes kc47_4 { 0.0% { fill:#3d2f0e; } 22.485% { fill:#3d2f0e; } 22.535% { fill:#fff2c2; } 23.239% { fill:#fff2c2; } 25.352% { fill:#ffd257; } 29.577% { fill:#c99a1e; } 37.324% { fill:#7a5c14; } 40.795% { fill:#7a5c14; } 40.845% { fill:#1a1710; } 56.288000000000004% { fill:#1a1710; } 56.338% { fill:#fff2c2; } 57.042% { fill:#fff2c2; } 59.155% { fill:#ffd257; } 63.38% { fill:#c99a1e; } 71.127% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c47_4 { animation:kc47_4 14.2s linear infinite; }
-@keyframes kc47_5 { 0.0% { fill:#3d2f0e; } 41.499% { fill:#3d2f0e; } 41.549% { fill:#fff2c2; } 42.254% { fill:#fff2c2; } 44.366% { fill:#ffd257; } 48.592% { fill:#c99a1e; } 56.338% { fill:#7a5c14; } 69.668% { fill:#7a5c14; } 69.718% { fill:#1a1710; } 71.077% { fill:#1a1710; } 71.127% { fill:#fff2c2; } 71.831% { fill:#fff2c2; } 73.944% { fill:#ffd257; } 78.169% { fill:#c99a1e; } 85.915% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c47_5 { animation:kc47_5 14.2s linear infinite; }
-@keyframes kc47_6 { 0.0% { fill:#1a1710; } 40.795% { fill:#1a1710; } 40.845% { fill:#fff2c2; } 41.549% { fill:#fff2c2; } 43.662% { fill:#ffd257; } 47.887% { fill:#c99a1e; } 55.634% { fill:#7a5c14; } 68.964% { fill:#7a5c14; } 69.014% { fill:#1a1710; } 70.373% { fill:#1a1710; } 70.423% { fill:#fff2c2; } 71.127% { fill:#fff2c2; } 73.239% { fill:#ffd257; } 77.465% { fill:#c99a1e; } 85.211% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c47_6 { animation:kc47_6 14.2s linear infinite; }
-@keyframes kc48_0 { 0.0% { fill:#1a1710; } 51.358000000000004% { fill:#1a1710; } 51.408% { fill:#fff2c2; } 52.113% { fill:#fff2c2; } 54.225% { fill:#ffd257; } 58.451% { fill:#c99a1e; } 66.197% { fill:#7a5c14; } 79.527% { fill:#7a5c14; } 79.577% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c48_0 { animation:kc48_0 14.2s linear infinite; }
-@keyframes kc48_1 { 0.0% { fill:#3d2f0e; } 52.063% { fill:#3d2f0e; } 52.113% { fill:#fff2c2; } 52.817% { fill:#fff2c2; } 54.93% { fill:#ffd257; } 59.155% { fill:#c99a1e; } 66.901% { fill:#7a5c14; } 80.232% { fill:#7a5c14; } 80.282% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c48_1 { animation:kc48_1 14.2s linear infinite; }
-@keyframes kc48_2 { 0.0% { fill:#3d2f0e; } 52.767% { fill:#3d2f0e; } 52.817% { fill:#fff2c2; } 53.521% { fill:#fff2c2; } 55.634% { fill:#ffd257; } 59.859% { fill:#c99a1e; } 67.606% { fill:#7a5c14; } 80.936% { fill:#7a5c14; } 80.986% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c48_2 { animation:kc48_2 14.2s linear infinite; }
-@keyframes kc48_4 { 0.0% { fill:#1a1710; } 55.584% { fill:#1a1710; } 55.634% { fill:#fff2c2; } 56.338% { fill:#fff2c2; } 58.451% { fill:#ffd257; } 62.676% { fill:#c99a1e; } 70.423% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c48_4 { animation:kc48_4 14.2s linear infinite; }
-@keyframes kc48_5 { 0.0% { fill:#3d2f0e; } 42.204% { fill:#3d2f0e; } 42.254% { fill:#fff2c2; } 42.958% { fill:#fff2c2; } 45.07% { fill:#ffd257; } 49.296% { fill:#c99a1e; } 57.042% { fill:#7a5c14; } 70.373% { fill:#7a5c14; } 70.423% { fill:#1a1710; } 71.781% { fill:#1a1710; } 71.831% { fill:#fff2c2; } 72.535% { fill:#fff2c2; } 74.648% { fill:#ffd257; } 78.873% { fill:#c99a1e; } 86.62% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c48_5 { animation:kc48_5 14.2s linear infinite; }
-@keyframes kc48_6 { 0.0% { fill:#3d2f0e; } 42.908% { fill:#3d2f0e; } 42.958% { fill:#fff2c2; } 43.662% { fill:#fff2c2; } 45.775% { fill:#ffd257; } 50.0% { fill:#c99a1e; } 57.746% { fill:#7a5c14; } 71.077% { fill:#7a5c14; } 71.127% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c48_6 { animation:kc48_6 14.2s linear infinite; }
-@keyframes kc49_0 { 0.0% { fill:#1a1710; } 50.654% { fill:#1a1710; } 50.704% { fill:#fff2c2; } 51.408% { fill:#fff2c2; } 53.521% { fill:#ffd257; } 57.746% { fill:#c99a1e; } 65.493% { fill:#7a5c14; } 78.82300000000001% { fill:#7a5c14; } 78.873% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c49_0 { animation:kc49_0 14.2s linear infinite; }
-@keyframes kc49_2 { 0.0% { fill:#1a1710; } 53.471000000000004% { fill:#1a1710; } 53.521% { fill:#fff2c2; } 54.225% { fill:#fff2c2; } 56.338% { fill:#ffd257; } 60.563% { fill:#c99a1e; } 68.31% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c49_2 { animation:kc49_2 14.2s linear infinite; }
-@keyframes kc49_3 { 0.0% { fill:#3d2f0e; } 54.175000000000004% { fill:#3d2f0e; } 54.225% { fill:#fff2c2; } 54.93% { fill:#fff2c2; } 57.042% { fill:#ffd257; } 61.268% { fill:#c99a1e; } 69.014% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c49_3 { animation:kc49_3 14.2s linear infinite; }
-@keyframes kc49_4 { 0.0% { fill:#7a5c14; } 54.88% { fill:#7a5c14; } 54.93% { fill:#fff2c2; } 55.634% { fill:#fff2c2; } 57.746% { fill:#ffd257; } 61.972% { fill:#c99a1e; } 69.718% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c49_4 { animation:kc49_4 14.2s linear infinite; }
-@keyframes kc49_5 { 0.0% { fill:#7a5c14; } 72.485% { fill:#7a5c14; } 72.535% { fill:#fff2c2; } 73.239% { fill:#fff2c2; } 75.352% { fill:#ffd257; } 79.577% { fill:#c99a1e; } 87.324% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c49_5 { animation:kc49_5 14.2s linear infinite; }
-@keyframes kc49_6 { 0.0% { fill:#3d2f0e; } 43.612% { fill:#3d2f0e; } 43.662% { fill:#fff2c2; } 44.366% { fill:#fff2c2; } 46.479% { fill:#ffd257; } 50.704% { fill:#c99a1e; } 58.451% { fill:#7a5c14; } 71.781% { fill:#7a5c14; } 71.831% { fill:#1a1710; } 73.18900000000001% { fill:#1a1710; } 73.239% { fill:#fff2c2; } 73.944% { fill:#fff2c2; } 76.056% { fill:#ffd257; } 80.282% { fill:#c99a1e; } 88.028% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c49_6 { animation:kc49_6 14.2s linear infinite; }
-@keyframes kc50_0 { 0.0% { fill:#c99a1e; } 49.95% { fill:#c99a1e; } 50.0% { fill:#fff2c2; } 50.704% { fill:#fff2c2; } 52.817% { fill:#ffd257; } 57.042% { fill:#c99a1e; } 64.789% { fill:#7a5c14; } 78.119% { fill:#7a5c14; } 78.169% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c50_0 { animation:kc50_0 14.2s linear infinite; }
-@keyframes kc50_2 { 0.0% { fill:#7a5c14; } 78.119% { fill:#7a5c14; } 78.169% { fill:#fff2c2; } 78.873% { fill:#fff2c2; } 80.986% { fill:#ffd257; } 85.211% { fill:#c99a1e; } 92.958% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c50_2 { animation:kc50_2 14.2s linear infinite; }
-@keyframes kc50_3 { 0.0% { fill:#3d2f0e; } 46.429% { fill:#3d2f0e; } 46.479% { fill:#fff2c2; } 47.183% { fill:#fff2c2; } 49.296% { fill:#ffd257; } 53.521% { fill:#c99a1e; } 61.268% { fill:#7a5c14; } 74.598% { fill:#7a5c14; } 74.648% { fill:#1a1710; } 77.415% { fill:#1a1710; } 77.465% { fill:#fff2c2; } 78.169% { fill:#fff2c2; } 80.282% { fill:#ffd257; } 84.507% { fill:#c99a1e; } 92.254% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c50_3 { animation:kc50_3 14.2s linear infinite; }
-@keyframes kc50_4 { 0.0% { fill:#1a1710; } 45.725% { fill:#1a1710; } 45.775% { fill:#fff2c2; } 46.479% { fill:#fff2c2; } 48.592% { fill:#ffd257; } 52.817% { fill:#c99a1e; } 60.563% { fill:#7a5c14; } 73.894% { fill:#7a5c14; } 73.944% { fill:#1a1710; } 76.711% { fill:#1a1710; } 76.761% { fill:#fff2c2; } 77.465% { fill:#fff2c2; } 79.577% { fill:#ffd257; } 83.803% { fill:#c99a1e; } 91.549% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c50_4 { animation:kc50_4 14.2s linear infinite; }
-@keyframes kc50_5 { 0.0% { fill:#3d2f0e; } 45.02% { fill:#3d2f0e; } 45.07% { fill:#fff2c2; } 45.775% { fill:#fff2c2; } 47.887% { fill:#ffd257; } 52.113% { fill:#c99a1e; } 59.859% { fill:#7a5c14; } 73.18900000000001% { fill:#7a5c14; } 73.239% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c50_5 { animation:kc50_5 14.2s linear infinite; }
-@keyframes kc50_6 { 0.0% { fill:#3d2f0e; } 44.316% { fill:#3d2f0e; } 44.366% { fill:#fff2c2; } 45.07% { fill:#fff2c2; } 47.183% { fill:#ffd257; } 51.408% { fill:#c99a1e; } 59.155% { fill:#7a5c14; } 72.485% { fill:#7a5c14; } 72.535% { fill:#1a1710; } 73.894% { fill:#1a1710; } 73.944% { fill:#fff2c2; } 74.648% { fill:#fff2c2; } 76.761% { fill:#ffd257; } 80.986% { fill:#c99a1e; } 88.732% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c50_6 { animation:kc50_6 14.2s linear infinite; }
-@keyframes kc51_0 { 0.0% { fill:#3d2f0e; } 49.246% { fill:#3d2f0e; } 49.296% { fill:#fff2c2; } 50.0% { fill:#fff2c2; } 52.113% { fill:#ffd257; } 56.338% { fill:#c99a1e; } 64.085% { fill:#7a5c14; } 77.415% { fill:#7a5c14; } 77.465% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c51_0 { animation:kc51_0 14.2s linear infinite; }
-@keyframes kc51_1 { 0.0% { fill:#1a1710; } 48.542% { fill:#1a1710; } 48.592% { fill:#fff2c2; } 49.296% { fill:#fff2c2; } 51.408% { fill:#ffd257; } 55.634% { fill:#c99a1e; } 63.38% { fill:#7a5c14; } 76.711% { fill:#7a5c14; } 76.761% { fill:#1a1710; } 79.527% { fill:#1a1710; } 79.577% { fill:#fff2c2; } 80.282% { fill:#fff2c2; } 82.394% { fill:#ffd257; } 86.62% { fill:#c99a1e; } 94.366% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c51_1 { animation:kc51_1 14.2s linear infinite; }
-@keyframes kc51_2 { 0.0% { fill:#1a1710; } 47.837% { fill:#1a1710; } 47.887% { fill:#fff2c2; } 48.592% { fill:#fff2c2; } 50.704% { fill:#ffd257; } 54.93% { fill:#c99a1e; } 62.676% { fill:#7a5c14; } 76.006% { fill:#7a5c14; } 76.056% { fill:#1a1710; } 78.82300000000001% { fill:#1a1710; } 78.873% { fill:#fff2c2; } 79.577% { fill:#fff2c2; } 81.69% { fill:#ffd257; } 85.915% { fill:#c99a1e; } 93.662% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c51_2 { animation:kc51_2 14.2s linear infinite; }
-@keyframes kc51_3 { 0.0% { fill:#3d2f0e; } 47.133% { fill:#3d2f0e; } 47.183% { fill:#fff2c2; } 47.887% { fill:#fff2c2; } 50.0% { fill:#ffd257; } 54.225% { fill:#c99a1e; } 61.972% { fill:#7a5c14; } 75.302% { fill:#7a5c14; } 75.352% { fill:#1a1710; } 100% { fill:#1a1710; } }
-.c51_3 { animation:kc51_3 14.2s linear infinite; }
-@keyframes kc51_4 { 0.0% { fill:#3d2f0e; } 76.006% { fill:#3d2f0e; } 76.056% { fill:#fff2c2; } 76.761% { fill:#fff2c2; } 78.873% { fill:#ffd257; } 83.099% { fill:#c99a1e; } 90.845% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c51_4 { animation:kc51_4 14.2s linear infinite; }
-@keyframes kc51_5 { 0.0% { fill:#c99a1e; } 75.302% { fill:#c99a1e; } 75.352% { fill:#fff2c2; } 76.056% { fill:#fff2c2; } 78.169% { fill:#ffd257; } 82.394% { fill:#c99a1e; } 90.141% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c51_5 { animation:kc51_5 14.2s linear infinite; }
-@keyframes kc51_6 { 0.0% { fill:#ffd257; } 74.598% { fill:#ffd257; } 74.648% { fill:#fff2c2; } 75.352% { fill:#fff2c2; } 77.465% { fill:#ffd257; } 81.69% { fill:#c99a1e; } 89.437% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c51_6 { animation:kc51_6 14.2s linear infinite; }
-@keyframes kc52_0 { 0.0% { fill:#ffd257; } 80.936% { fill:#ffd257; } 80.986% { fill:#fff2c2; } 81.69% { fill:#fff2c2; } 83.803% { fill:#ffd257; } 88.028% { fill:#c99a1e; } 95.775% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c52_0 { animation:kc52_0 14.2s linear infinite; }
-@keyframes kc52_1 { 0.0% { fill:#3d2f0e; } 80.232% { fill:#3d2f0e; } 80.282% { fill:#fff2c2; } 80.986% { fill:#fff2c2; } 83.099% { fill:#ffd257; } 87.324% { fill:#c99a1e; } 95.07% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
-.c52_1 { animation:kc52_1 14.2s linear infinite; }
-@keyframes m1 { 0% { opacity:0; } 0.0% { opacity:1; } 0.704% { opacity:0; } 100% { opacity:0; } }
-.m1 { animation:m1 14.2s steps(1,end) infinite; }
-@keyframes m2 { 0% { opacity:0; } 0.704% { opacity:1; } 1.408% { opacity:0; } 100% { opacity:0; } }
-.m2 { animation:m2 14.2s steps(1,end) infinite; }
-@keyframes m3 { 0% { opacity:0; } 1.408% { opacity:1; } 2.113% { opacity:0; } 100% { opacity:0; } }
-.m3 { animation:m3 14.2s steps(1,end) infinite; }
-@keyframes m4 { 0% { opacity:0; } 2.113% { opacity:1; } 2.817% { opacity:0; } 100% { opacity:0; } }
-.m4 { animation:m4 14.2s steps(1,end) infinite; }
-@keyframes m5 { 0% { opacity:0; } 2.817% { opacity:1; } 4.93% { opacity:0; } 100% { opacity:0; } }
-.m5 { animation:m5 14.2s steps(1,end) infinite; }
-@keyframes m6 { 0% { opacity:0; } 4.93% { opacity:1; } 6.338% { opacity:0; } 100% { opacity:0; } }
-.m6 { animation:m6 14.2s steps(1,end) infinite; }
-@keyframes m7 { 0% { opacity:0; } 6.338% { opacity:1; } 7.042% { opacity:0; } 100% { opacity:0; } }
-.m7 { animation:m7 14.2s steps(1,end) infinite; }
-@keyframes m8 { 0% { opacity:0; } 7.042% { opacity:1; } 8.451% { opacity:0; } 100% { opacity:0; } }
-.m8 { animation:m8 14.2s steps(1,end) infinite; }
-@keyframes m9 { 0% { opacity:0; } 8.451% { opacity:1; } 9.155% { opacity:0; } 100% { opacity:0; } }
-.m9 { animation:m9 14.2s steps(1,end) infinite; }
-@keyframes m10 { 0% { opacity:0; } 9.155% { opacity:1; } 9.859% { opacity:0; } 100% { opacity:0; } }
-.m10 { animation:m10 14.2s steps(1,end) infinite; }
-@keyframes m11 { 0% { opacity:0; } 9.859% { opacity:1; } 10.563% { opacity:0; } 100% { opacity:0; } }
-.m11 { animation:m11 14.2s steps(1,end) infinite; }
-@keyframes m12 { 0% { opacity:0; } 10.563% { opacity:1; } 11.268% { opacity:0; } 100% { opacity:0; } }
-.m12 { animation:m12 14.2s steps(1,end) infinite; }
-@keyframes m13 { 0% { opacity:0; } 11.268% { opacity:1; } 11.972% { opacity:0; } 100% { opacity:0; } }
-.m13 { animation:m13 14.2s steps(1,end) infinite; }
-@keyframes m14 { 0% { opacity:0; } 11.972% { opacity:1; } 13.38% { opacity:0; } 100% { opacity:0; } }
-.m14 { animation:m14 14.2s steps(1,end) infinite; }
-@keyframes m15 { 0% { opacity:0; } 13.38% { opacity:1; } 20.423% { opacity:0; } 100% { opacity:0; } }
-.m15 { animation:m15 14.2s steps(1,end) infinite; }
-@keyframes m16 { 0% { opacity:0; } 20.423% { opacity:1; } 21.127% { opacity:0; } 100% { opacity:0; } }
-.m16 { animation:m16 14.2s steps(1,end) infinite; }
-@keyframes m17 { 0% { opacity:0; } 21.127% { opacity:1; } 21.831% { opacity:0; } 100% { opacity:0; } }
-.m17 { animation:m17 14.2s steps(1,end) infinite; }
-@keyframes m18 { 0% { opacity:0; } 21.831% { opacity:1; } 22.535% { opacity:0; } 100% { opacity:0; } }
-.m18 { animation:m18 14.2s steps(1,end) infinite; }
-@keyframes m19 { 0% { opacity:0; } 22.535% { opacity:1; } 23.239% { opacity:0; } 100% { opacity:0; } }
-.m19 { animation:m19 14.2s steps(1,end) infinite; }
-@keyframes m20 { 0% { opacity:0; } 23.239% { opacity:1; } 23.944% { opacity:0; } 100% { opacity:0; } }
-.m20 { animation:m20 14.2s steps(1,end) infinite; }
-@keyframes m21 { 0% { opacity:0; } 23.944% { opacity:1; } 24.648% { opacity:0; } 100% { opacity:0; } }
-.m21 { animation:m21 14.2s steps(1,end) infinite; }
-@keyframes m22 { 0% { opacity:0; } 24.648% { opacity:1; } 25.352% { opacity:0; } 100% { opacity:0; } }
-.m22 { animation:m22 14.2s steps(1,end) infinite; }
-@keyframes m23 { 0% { opacity:0; } 25.352% { opacity:1; } 41.549% { opacity:0; } 100% { opacity:0; } }
-.m23 { animation:m23 14.2s steps(1,end) infinite; }
-@keyframes m24 { 0% { opacity:0; } 41.549% { opacity:1; } 42.254% { opacity:0; } 100% { opacity:0; } }
-.m24 { animation:m24 14.2s steps(1,end) infinite; }
-@keyframes m25 { 0% { opacity:0; } 42.254% { opacity:1; } 42.958% { opacity:0; } 100% { opacity:0; } }
-.m25 { animation:m25 14.2s steps(1,end) infinite; }
-@keyframes m26 { 0% { opacity:0; } 42.958% { opacity:1; } 43.662% { opacity:0; } 100% { opacity:0; } }
-.m26 { animation:m26 14.2s steps(1,end) infinite; }
-@keyframes m27 { 0% { opacity:0; } 43.662% { opacity:1; } 44.366% { opacity:0; } 100% { opacity:0; } }
-.m27 { animation:m27 14.2s steps(1,end) infinite; }
-@keyframes m28 { 0% { opacity:0; } 44.366% { opacity:1; } 45.07% { opacity:0; } 100% { opacity:0; } }
-.m28 { animation:m28 14.2s steps(1,end) infinite; }
-@keyframes m29 { 0% { opacity:0; } 45.07% { opacity:1; } 46.479% { opacity:0; } 100% { opacity:0; } }
-.m29 { animation:m29 14.2s steps(1,end) infinite; }
-@keyframes m30 { 0% { opacity:0; } 46.479% { opacity:1; } 47.183% { opacity:0; } 100% { opacity:0; } }
-.m30 { animation:m30 14.2s steps(1,end) infinite; }
-@keyframes m31 { 0% { opacity:0; } 47.183% { opacity:1; } 49.296% { opacity:0; } 100% { opacity:0; } }
-.m31 { animation:m31 14.2s steps(1,end) infinite; }
-@keyframes m32 { 0% { opacity:0; } 49.296% { opacity:1; } 50.0% { opacity:0; } 100% { opacity:0; } }
-.m32 { animation:m32 14.2s steps(1,end) infinite; }
-@keyframes m33 { 0% { opacity:0; } 50.0% { opacity:1; } 52.113% { opacity:0; } 100% { opacity:0; } }
-.m33 { animation:m33 14.2s steps(1,end) infinite; }
-@keyframes m34 { 0% { opacity:0; } 52.113% { opacity:1; } 52.817% { opacity:0; } 100% { opacity:0; } }
-.m34 { animation:m34 14.2s steps(1,end) infinite; }
-@keyframes m35 { 0% { opacity:0; } 52.817% { opacity:1; } 54.225% { opacity:0; } 100% { opacity:0; } }
-.m35 { animation:m35 14.2s steps(1,end) infinite; }
-@keyframes m36 { 0% { opacity:0; } 54.225% { opacity:1; } 54.93% { opacity:0; } 100% { opacity:0; } }
-.m36 { animation:m36 14.2s steps(1,end) infinite; }
-@keyframes m37 { 0% { opacity:0; } 54.93% { opacity:1; } 72.535% { opacity:0; } 100% { opacity:0; } }
-.m37 { animation:m37 14.2s steps(1,end) infinite; }
-@keyframes m38 { 0% { opacity:0; } 72.535% { opacity:1; } 74.648% { opacity:0; } 100% { opacity:0; } }
-.m38 { animation:m38 14.2s steps(1,end) infinite; }
-@keyframes m39 { 0% { opacity:0; } 74.648% { opacity:1; } 75.352% { opacity:0; } 100% { opacity:0; } }
-.m39 { animation:m39 14.2s steps(1,end) infinite; }
-@keyframes m40 { 0% { opacity:0; } 75.352% { opacity:1; } 76.056% { opacity:0; } 100% { opacity:0; } }
-.m40 { animation:m40 14.2s steps(1,end) infinite; }
-@keyframes m41 { 0% { opacity:0; } 76.056% { opacity:1; } 78.169% { opacity:0; } 100% { opacity:0; } }
-.m41 { animation:m41 14.2s steps(1,end) infinite; }
-@keyframes m42 { 0% { opacity:0; } 78.169% { opacity:1; } 80.282% { opacity:0; } 100% { opacity:0; } }
-.m42 { animation:m42 14.2s steps(1,end) infinite; }
-@keyframes m43 { 0% { opacity:0; } 80.282% { opacity:1; } 80.986% { opacity:0; } 100% { opacity:0; } }
-.m43 { animation:m43 14.2s steps(1,end) infinite; }
-@keyframes m44 { 0% { opacity:0; } 80.986% { opacity:1; } 100% { opacity:1; } }
-.m44 { animation:m44 14.2s steps(1,end) infinite; }
+    @keyframes kc41_0 { 0.0% { fill:#1a1710; } 60.224000000000004% { fill:#1a1710; } 60.274% { fill:#fff2c2; } 60.959% { fill:#fff2c2; } 63.014% { fill:#ffd257; } 67.123% { fill:#c99a1e; } 74.658% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c41_0 { animation:kc41_0 14.6s linear infinite; }
+@keyframes kc41_1 { 0.0% { fill:#1a1710; } 32.142% { fill:#1a1710; } 32.192% { fill:#fff2c2; } 32.877% { fill:#fff2c2; } 34.932% { fill:#ffd257; } 39.041% { fill:#c99a1e; } 46.575% { fill:#7a5c14; } 60.224000000000004% { fill:#7a5c14; } 60.274% { fill:#1a1710; } 60.909000000000006% { fill:#1a1710; } 60.959% { fill:#fff2c2; } 61.644% { fill:#fff2c2; } 63.699% { fill:#ffd257; } 67.808% { fill:#c99a1e; } 75.342% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c41_1 { animation:kc41_1 14.6s linear infinite; }
+@keyframes kc41_2 { 0.0% { fill:#1a1710; } 32.827000000000005% { fill:#1a1710; } 32.877% { fill:#fff2c2; } 33.562% { fill:#fff2c2; } 35.616% { fill:#ffd257; } 39.726% { fill:#c99a1e; } 47.26% { fill:#7a5c14; } 60.909000000000006% { fill:#7a5c14; } 60.959% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c41_2 { animation:kc41_2 14.6s linear infinite; }
+@keyframes kc41_6 { 0.0% { fill:#3d2f0e; } 0% { fill:#3d2f0e; } 0.0% { fill:#fff2c2; } 0.685% { fill:#fff2c2; } 2.74% { fill:#ffd257; } 6.849% { fill:#c99a1e; } 7.484% { fill:#c99a1e; } 7.534% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c41_6 { animation:kc41_6 14.6s linear infinite; }
+@keyframes kc42_0 { 0.0% { fill:#3d2f0e; } 11.594% { fill:#3d2f0e; } 11.644% { fill:#fff2c2; } 12.329% { fill:#fff2c2; } 14.384% { fill:#ffd257; } 18.493% { fill:#c99a1e; } 26.027% { fill:#7a5c14; } 29.402% { fill:#7a5c14; } 29.452% { fill:#1a1710; } 30.772% { fill:#1a1710; } 30.822% { fill:#fff2c2; } 31.507% { fill:#fff2c2; } 33.562% { fill:#ffd257; } 37.671% { fill:#c99a1e; } 45.205% { fill:#7a5c14; } 58.854000000000006% { fill:#7a5c14; } 58.904% { fill:#1a1710; } 59.539% { fill:#1a1710; } 59.589% { fill:#fff2c2; } 60.274% { fill:#fff2c2; } 62.329% { fill:#ffd257; } 66.438% { fill:#c99a1e; } 73.973% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c42_0 { animation:kc42_0 14.6s linear infinite; }
+@keyframes kc42_1 { 0.0% { fill:#1a1710; } 12.279% { fill:#1a1710; } 12.329% { fill:#fff2c2; } 13.014% { fill:#fff2c2; } 15.068% { fill:#ffd257; } 19.178% { fill:#c99a1e; } 26.712% { fill:#7a5c14; } 30.087% { fill:#7a5c14; } 30.137% { fill:#1a1710; } 31.457% { fill:#1a1710; } 31.507% { fill:#fff2c2; } 32.192% { fill:#fff2c2; } 34.247% { fill:#ffd257; } 38.356% { fill:#c99a1e; } 45.89% { fill:#7a5c14; } 59.539% { fill:#7a5c14; } 59.589% { fill:#1a1710; } 61.594% { fill:#1a1710; } 61.644% { fill:#fff2c2; } 62.329% { fill:#fff2c2; } 64.384% { fill:#ffd257; } 68.493% { fill:#c99a1e; } 76.027% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c42_1 { animation:kc42_1 14.6s linear infinite; }
+@keyframes kc42_2 { 0.0% { fill:#1a1710; } 14.334% { fill:#1a1710; } 14.384% { fill:#fff2c2; } 15.068% { fill:#fff2c2; } 17.123% { fill:#ffd257; } 21.233% { fill:#c99a1e; } 28.767% { fill:#7a5c14; } 32.142% { fill:#7a5c14; } 32.192% { fill:#1a1710; } 33.512% { fill:#1a1710; } 33.562% { fill:#fff2c2; } 34.247% { fill:#fff2c2; } 36.301% { fill:#ffd257; } 40.411% { fill:#c99a1e; } 47.945% { fill:#7a5c14; } 61.594% { fill:#7a5c14; } 61.644% { fill:#1a1710; } 62.279% { fill:#1a1710; } 62.329% { fill:#fff2c2; } 63.014% { fill:#fff2c2; } 65.068% { fill:#ffd257; } 69.178% { fill:#c99a1e; } 76.712% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c42_2 { animation:kc42_2 14.6s linear infinite; }
+@keyframes kc42_3 { 0.0% { fill:#1a1710; } 15.017999999999999% { fill:#1a1710; } 15.068% { fill:#fff2c2; } 15.753% { fill:#fff2c2; } 17.808% { fill:#ffd257; } 21.918% { fill:#c99a1e; } 29.452% { fill:#7a5c14; } 32.827000000000005% { fill:#7a5c14; } 32.877% { fill:#1a1710; } 34.197% { fill:#1a1710; } 34.247% { fill:#fff2c2; } 34.932% { fill:#fff2c2; } 36.986% { fill:#ffd257; } 41.096% { fill:#c99a1e; } 48.63% { fill:#7a5c14; } 62.279% { fill:#7a5c14; } 62.329% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c42_3 { animation:kc42_3 14.6s linear infinite; }
+@keyframes kc42_4 { 0.0% { fill:#1a1710; } 15.703% { fill:#1a1710; } 15.753% { fill:#fff2c2; } 16.438% { fill:#fff2c2; } 18.493% { fill:#ffd257; } 22.603% { fill:#c99a1e; } 30.137% { fill:#7a5c14; } 33.512% { fill:#7a5c14; } 33.562% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c42_4 { animation:kc42_4 14.6s linear infinite; }
+@keyframes kc42_5 { 0.0% { fill:#3d2f0e; } 1.32% { fill:#3d2f0e; } 1.37% { fill:#fff2c2; } 2.055% { fill:#fff2c2; } 4.11% { fill:#ffd257; } 8.219% { fill:#c99a1e; } 13.649% { fill:#c99a1e; } 13.699% { fill:#1a1710; } 16.387999999999998% { fill:#1a1710; } 16.438% { fill:#fff2c2; } 17.123% { fill:#fff2c2; } 19.178% { fill:#ffd257; } 23.288% { fill:#c99a1e; } 30.822% { fill:#7a5c14; } 34.197% { fill:#7a5c14; } 34.247% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c42_5 { animation:kc42_5 14.6s linear infinite; }
+@keyframes kc42_6 { 0.0% { fill:#3d2f0e; } 0.635% { fill:#3d2f0e; } 0.685% { fill:#fff2c2; } 1.37% { fill:#fff2c2; } 3.425% { fill:#ffd257; } 7.534% { fill:#c99a1e; } 12.279% { fill:#c99a1e; } 12.329% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c42_6 { animation:kc42_6 14.6s linear infinite; }
+@keyframes kc43_0 { 0.0% { fill:#3d2f0e; } 10.908999999999999% { fill:#3d2f0e; } 10.959% { fill:#fff2c2; } 11.644% { fill:#fff2c2; } 13.699% { fill:#ffd257; } 17.808% { fill:#c99a1e; } 25.342% { fill:#7a5c14; } 28.717% { fill:#7a5c14; } 28.767% { fill:#1a1710; } 30.087% { fill:#1a1710; } 30.137% { fill:#fff2c2; } 30.822% { fill:#fff2c2; } 32.877% { fill:#ffd257; } 36.986% { fill:#c99a1e; } 44.521% { fill:#7a5c14; } 58.169000000000004% { fill:#7a5c14; } 58.219% { fill:#1a1710; } 58.854000000000006% { fill:#1a1710; } 58.904% { fill:#fff2c2; } 59.589% { fill:#fff2c2; } 61.644% { fill:#ffd257; } 65.753% { fill:#c99a1e; } 73.288% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c43_0 { animation:kc43_0 14.6s linear infinite; }
+@keyframes kc43_1 { 0.0% { fill:#3d2f0e; } 12.963999999999999% { fill:#3d2f0e; } 13.014% { fill:#fff2c2; } 13.699% { fill:#fff2c2; } 15.753% { fill:#ffd257; } 19.863% { fill:#c99a1e; } 27.397% { fill:#7a5c14; } 30.772% { fill:#7a5c14; } 30.822% { fill:#1a1710; } 58.169000000000004% { fill:#1a1710; } 58.219% { fill:#fff2c2; } 58.904% { fill:#fff2c2; } 60.959% { fill:#ffd257; } 65.068% { fill:#c99a1e; } 72.603% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c43_1 { animation:kc43_1 14.6s linear infinite; }
+@keyframes kc43_2 { 0.0% { fill:#1a1710; } 13.649% { fill:#1a1710; } 13.699% { fill:#fff2c2; } 14.384% { fill:#fff2c2; } 16.438% { fill:#ffd257; } 20.548% { fill:#c99a1e; } 28.082% { fill:#7a5c14; } 31.457% { fill:#7a5c14; } 31.507% { fill:#1a1710; } 62.964000000000006% { fill:#1a1710; } 63.014% { fill:#fff2c2; } 63.699% { fill:#fff2c2; } 65.753% { fill:#ffd257; } 69.863% { fill:#c99a1e; } 77.397% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c43_2 { animation:kc43_2 14.6s linear infinite; }
+@keyframes kc43_3 { 0.0% { fill:#3d2f0e; } 6.114% { fill:#3d2f0e; } 6.164% { fill:#fff2c2; } 6.849% { fill:#fff2c2; } 8.904% { fill:#ffd257; } 13.014% { fill:#c99a1e; } 18.442999999999998% { fill:#c99a1e; } 18.493% { fill:#1a1710; } 34.882000000000005% { fill:#1a1710; } 34.932% { fill:#fff2c2; } 35.616% { fill:#fff2c2; } 37.671% { fill:#ffd257; } 41.781% { fill:#c99a1e; } 49.315% { fill:#7a5c14; } 62.964000000000006% { fill:#7a5c14; } 63.014% { fill:#1a1710; } 63.649% { fill:#1a1710; } 63.699% { fill:#fff2c2; } 64.384% { fill:#fff2c2; } 66.438% { fill:#ffd257; } 70.548% { fill:#c99a1e; } 78.082% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c43_3 { animation:kc43_3 14.6s linear infinite; }
+@keyframes kc43_4 { 0.0% { fill:#1a1710; } 5.429% { fill:#1a1710; } 5.479% { fill:#fff2c2; } 6.164% { fill:#fff2c2; } 8.219% { fill:#ffd257; } 12.329% { fill:#c99a1e; } 17.758% { fill:#c99a1e; } 17.808% { fill:#1a1710; } 35.566% { fill:#1a1710; } 35.616% { fill:#fff2c2; } 36.301% { fill:#fff2c2; } 38.356% { fill:#ffd257; } 42.466% { fill:#c99a1e; } 50.0% { fill:#7a5c14; } 63.649% { fill:#7a5c14; } 63.699% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c43_4 { animation:kc43_4 14.6s linear infinite; }
+@keyframes kc43_5 { 0.0% { fill:#3d2f0e; } 2.0050000000000003% { fill:#3d2f0e; } 2.055% { fill:#fff2c2; } 2.74% { fill:#fff2c2; } 4.795% { fill:#ffd257; } 8.904% { fill:#c99a1e; } 14.334% { fill:#c99a1e; } 14.384% { fill:#1a1710; } 17.073% { fill:#1a1710; } 17.123% { fill:#fff2c2; } 17.808% { fill:#fff2c2; } 19.863% { fill:#ffd257; } 23.973% { fill:#c99a1e; } 31.507% { fill:#7a5c14; } 34.882000000000005% { fill:#7a5c14; } 34.932% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c43_5 { animation:kc43_5 14.6s linear infinite; }
+@keyframes kc43_6 { 0.0% { fill:#3d2f0e; } 2.6900000000000004% { fill:#3d2f0e; } 2.74% { fill:#fff2c2; } 3.425% { fill:#fff2c2; } 5.479% { fill:#ffd257; } 9.589% { fill:#c99a1e; } 15.017999999999999% { fill:#c99a1e; } 15.068% { fill:#1a1710; } 17.758% { fill:#1a1710; } 17.808% { fill:#fff2c2; } 18.493% { fill:#fff2c2; } 20.548% { fill:#ffd257; } 24.658% { fill:#c99a1e; } 32.192% { fill:#7a5c14; } 35.566% { fill:#7a5c14; } 35.616% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c43_6 { animation:kc43_6 14.6s linear infinite; }
+@keyframes kc44_0 { 0.0% { fill:#3d2f0e; } 10.223999999999998% { fill:#3d2f0e; } 10.274% { fill:#fff2c2; } 10.959% { fill:#fff2c2; } 13.014% { fill:#ffd257; } 17.123% { fill:#c99a1e; } 24.658% { fill:#7a5c14; } 28.032% { fill:#7a5c14; } 28.082% { fill:#1a1710; } 29.402% { fill:#1a1710; } 29.452% { fill:#fff2c2; } 30.137% { fill:#fff2c2; } 32.192% { fill:#ffd257; } 36.301% { fill:#c99a1e; } 43.836% { fill:#7a5c14; } 57.484% { fill:#7a5c14; } 57.534% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c44_0 { animation:kc44_0 14.6s linear infinite; }
+@keyframes kc44_1 { 0.0% { fill:#1a1710; } 28.717% { fill:#1a1710; } 28.767% { fill:#fff2c2; } 29.452% { fill:#fff2c2; } 31.507% { fill:#ffd257; } 35.616% { fill:#c99a1e; } 43.151% { fill:#7a5c14; } 56.799% { fill:#7a5c14; } 56.849% { fill:#1a1710; } 57.484% { fill:#1a1710; } 57.534% { fill:#fff2c2; } 58.219% { fill:#fff2c2; } 60.274% { fill:#ffd257; } 64.384% { fill:#c99a1e; } 71.918% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c44_1 { animation:kc44_1 14.6s linear infinite; }
+@keyframes kc44_2 { 0.0% { fill:#1a1710; } 28.032% { fill:#1a1710; } 28.082% { fill:#fff2c2; } 28.767% { fill:#fff2c2; } 30.822% { fill:#ffd257; } 34.932% { fill:#c99a1e; } 42.466% { fill:#7a5c14; } 56.114000000000004% { fill:#7a5c14; } 56.164% { fill:#1a1710; } 56.799% { fill:#1a1710; } 56.849% { fill:#fff2c2; } 57.534% { fill:#fff2c2; } 59.589% { fill:#ffd257; } 63.699% { fill:#c99a1e; } 71.233% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c44_2 { animation:kc44_2 14.6s linear infinite; }
+@keyframes kc44_3 { 0.0% { fill:#3d2f0e; } 6.799% { fill:#3d2f0e; } 6.849% { fill:#fff2c2; } 7.534% { fill:#fff2c2; } 9.589% { fill:#ffd257; } 13.699% { fill:#c99a1e; } 19.128% { fill:#c99a1e; } 19.178% { fill:#1a1710; } 64.334% { fill:#1a1710; } 64.384% { fill:#fff2c2; } 65.068% { fill:#fff2c2; } 67.123% { fill:#ffd257; } 71.233% { fill:#c99a1e; } 78.767% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c44_3 { animation:kc44_3 14.6s linear infinite; }
+@keyframes kc44_4 { 0.0% { fill:#3d2f0e; } 4.745% { fill:#3d2f0e; } 4.795% { fill:#fff2c2; } 5.479% { fill:#fff2c2; } 7.534% { fill:#ffd257; } 11.644% { fill:#c99a1e; } 17.073% { fill:#c99a1e; } 17.123% { fill:#1a1710; } 36.251000000000005% { fill:#1a1710; } 36.301% { fill:#fff2c2; } 36.986% { fill:#fff2c2; } 39.041% { fill:#ffd257; } 43.151% { fill:#c99a1e; } 50.685% { fill:#7a5c14; } 64.334% { fill:#7a5c14; } 64.384% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c44_4 { animation:kc44_4 14.6s linear infinite; }
+@keyframes kc44_5 { 0.0% { fill:#1a1710; } 4.0600000000000005% { fill:#1a1710; } 4.11% { fill:#fff2c2; } 4.795% { fill:#fff2c2; } 6.849% { fill:#ffd257; } 10.959% { fill:#c99a1e; } 16.387999999999998% { fill:#c99a1e; } 16.438% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c44_5 { animation:kc44_5 14.6s linear infinite; }
+@keyframes kc44_6 { 0.0% { fill:#1a1710; } 3.375% { fill:#1a1710; } 3.425% { fill:#fff2c2; } 4.11% { fill:#fff2c2; } 6.164% { fill:#ffd257; } 10.274% { fill:#c99a1e; } 15.703% { fill:#c99a1e; } 15.753% { fill:#1a1710; } 18.442999999999998% { fill:#1a1710; } 18.493% { fill:#fff2c2; } 19.178% { fill:#fff2c2; } 21.233% { fill:#ffd257; } 25.342% { fill:#c99a1e; } 32.877% { fill:#7a5c14; } 36.251000000000005% { fill:#7a5c14; } 36.301% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c44_6 { animation:kc44_6 14.6s linear infinite; }
+@keyframes kc45_0 { 0.0% { fill:#3d2f0e; } 9.539% { fill:#3d2f0e; } 9.589% { fill:#fff2c2; } 10.274% { fill:#fff2c2; } 12.329% { fill:#ffd257; } 16.438% { fill:#c99a1e; } 23.973% { fill:#7a5c14; } 27.346999999999998% { fill:#7a5c14; } 27.397% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c45_0 { animation:kc45_0 14.6s linear infinite; }
+@keyframes kc45_1 { 0.0% { fill:#3d2f0e; } 8.854% { fill:#3d2f0e; } 8.904% { fill:#fff2c2; } 9.589% { fill:#fff2c2; } 11.644% { fill:#ffd257; } 15.753% { fill:#c99a1e; } 23.288% { fill:#7a5c14; } 26.662% { fill:#7a5c14; } 26.712% { fill:#1a1710; } 55.429% { fill:#1a1710; } 55.479% { fill:#fff2c2; } 56.164% { fill:#fff2c2; } 58.219% { fill:#ffd257; } 62.329% { fill:#c99a1e; } 69.863% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c45_1 { animation:kc45_1 14.6s linear infinite; }
+@keyframes kc45_2 { 0.0% { fill:#3d2f0e; } 8.168999999999999% { fill:#3d2f0e; } 8.219% { fill:#fff2c2; } 8.904% { fill:#fff2c2; } 10.959% { fill:#ffd257; } 15.068% { fill:#c99a1e; } 22.603% { fill:#7a5c14; } 25.977% { fill:#7a5c14; } 26.027% { fill:#1a1710; } 27.346999999999998% { fill:#1a1710; } 27.397% { fill:#fff2c2; } 28.082% { fill:#fff2c2; } 30.137% { fill:#ffd257; } 34.247% { fill:#c99a1e; } 41.781% { fill:#7a5c14; } 55.429% { fill:#7a5c14; } 55.479% { fill:#1a1710; } 56.114000000000004% { fill:#1a1710; } 56.164% { fill:#fff2c2; } 56.849% { fill:#fff2c2; } 58.904% { fill:#ffd257; } 63.014% { fill:#c99a1e; } 70.548% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c45_2 { animation:kc45_2 14.6s linear infinite; }
+@keyframes kc45_3 { 0.0% { fill:#1a1710; } 7.484% { fill:#1a1710; } 7.534% { fill:#fff2c2; } 8.219% { fill:#fff2c2; } 10.274% { fill:#ffd257; } 14.384% { fill:#c99a1e; } 21.918% { fill:#7a5c14; } 25.291999999999998% { fill:#7a5c14; } 25.342% { fill:#1a1710; } 65.018% { fill:#1a1710; } 65.068% { fill:#fff2c2; } 65.753% { fill:#fff2c2; } 67.808% { fill:#ffd257; } 71.918% { fill:#c99a1e; } 79.452% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c45_3 { animation:kc45_3 14.6s linear infinite; }
+@keyframes kc45_4 { 0.0% { fill:#1a1710; } 36.936% { fill:#1a1710; } 36.986% { fill:#fff2c2; } 37.671% { fill:#fff2c2; } 39.726% { fill:#ffd257; } 43.836% { fill:#c99a1e; } 51.37% { fill:#7a5c14; } 65.018% { fill:#7a5c14; } 65.068% { fill:#1a1710; } 65.703% { fill:#1a1710; } 65.753% { fill:#fff2c2; } 66.438% { fill:#fff2c2; } 68.493% { fill:#ffd257; } 72.603% { fill:#c99a1e; } 80.137% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c45_4 { animation:kc45_4 14.6s linear infinite; }
+@keyframes kc45_5 { 0.0% { fill:#1a1710; } 37.621% { fill:#1a1710; } 37.671% { fill:#fff2c2; } 38.356% { fill:#fff2c2; } 40.411% { fill:#ffd257; } 44.521% { fill:#c99a1e; } 52.055% { fill:#7a5c14; } 65.703% { fill:#7a5c14; } 65.753% { fill:#1a1710; } 66.388% { fill:#1a1710; } 66.438% { fill:#fff2c2; } 67.123% { fill:#fff2c2; } 69.178% { fill:#ffd257; } 73.288% { fill:#c99a1e; } 80.822% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c45_5 { animation:kc45_5 14.6s linear infinite; }
+@keyframes kc45_6 { 0.0% { fill:#1a1710; } 19.128% { fill:#1a1710; } 19.178% { fill:#fff2c2; } 19.863% { fill:#fff2c2; } 21.918% { fill:#ffd257; } 26.027% { fill:#c99a1e; } 33.562% { fill:#7a5c14; } 36.936% { fill:#7a5c14; } 36.986% { fill:#1a1710; } 38.306000000000004% { fill:#1a1710; } 38.356% { fill:#fff2c2; } 39.041% { fill:#fff2c2; } 41.096% { fill:#ffd257; } 45.205% { fill:#c99a1e; } 52.74% { fill:#7a5c14; } 66.388% { fill:#7a5c14; } 66.438% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c45_6 { animation:kc45_6 14.6s linear infinite; }
+@keyframes kc46_0 { 0.0% { fill:#1a1710; } 25.291999999999998% { fill:#1a1710; } 25.342% { fill:#fff2c2; } 26.027% { fill:#fff2c2; } 28.082% { fill:#ffd257; } 32.192% { fill:#c99a1e; } 39.726% { fill:#7a5c14; } 53.375% { fill:#7a5c14; } 53.425% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c46_0 { animation:kc46_0 14.6s linear infinite; }
+@keyframes kc46_1 { 0.0% { fill:#1a1710; } 25.977% { fill:#1a1710; } 26.027% { fill:#fff2c2; } 26.712% { fill:#fff2c2; } 28.767% { fill:#ffd257; } 32.877% { fill:#c99a1e; } 40.411% { fill:#7a5c14; } 54.06% { fill:#7a5c14; } 54.11% { fill:#1a1710; } 54.745000000000005% { fill:#1a1710; } 54.795% { fill:#fff2c2; } 55.479% { fill:#fff2c2; } 57.534% { fill:#ffd257; } 61.644% { fill:#c99a1e; } 69.178% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c46_1 { animation:kc46_1 14.6s linear infinite; }
+@keyframes kc46_2 { 0.0% { fill:#1a1710; } 26.662% { fill:#1a1710; } 26.712% { fill:#fff2c2; } 27.397% { fill:#fff2c2; } 29.452% { fill:#ffd257; } 33.562% { fill:#c99a1e; } 41.096% { fill:#7a5c14; } 54.745000000000005% { fill:#7a5c14; } 54.795% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c46_2 { animation:kc46_2 14.6s linear infinite; }
+@keyframes kc46_4 { 0.0% { fill:#3d2f0e; } 21.183% { fill:#3d2f0e; } 21.233% { fill:#fff2c2; } 21.918% { fill:#fff2c2; } 23.973% { fill:#ffd257; } 28.082% { fill:#c99a1e; } 35.616% { fill:#7a5c14; } 38.991% { fill:#7a5c14; } 39.041% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c46_4 { animation:kc46_4 14.6s linear infinite; }
+@keyframes kc46_5 { 0.0% { fill:#3d2f0e; } 20.497999999999998% { fill:#3d2f0e; } 20.548% { fill:#fff2c2; } 21.233% { fill:#fff2c2; } 23.288% { fill:#ffd257; } 27.397% { fill:#c99a1e; } 34.932% { fill:#7a5c14; } 38.306000000000004% { fill:#7a5c14; } 38.356% { fill:#1a1710; } 67.07300000000001% { fill:#1a1710; } 67.123% { fill:#fff2c2; } 67.808% { fill:#fff2c2; } 69.863% { fill:#ffd257; } 73.973% { fill:#c99a1e; } 81.507% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c46_5 { animation:kc46_5 14.6s linear infinite; }
+@keyframes kc46_6 { 0.0% { fill:#3d2f0e; } 19.813% { fill:#3d2f0e; } 19.863% { fill:#fff2c2; } 20.548% { fill:#fff2c2; } 22.603% { fill:#ffd257; } 26.712% { fill:#c99a1e; } 34.247% { fill:#7a5c14; } 37.621% { fill:#7a5c14; } 37.671% { fill:#1a1710; } 38.991% { fill:#1a1710; } 39.041% { fill:#fff2c2; } 39.726% { fill:#fff2c2; } 41.781% { fill:#ffd257; } 45.89% { fill:#c99a1e; } 53.425% { fill:#7a5c14; } 67.07300000000001% { fill:#7a5c14; } 67.123% { fill:#1a1710; } 67.75800000000001% { fill:#1a1710; } 67.808% { fill:#fff2c2; } 68.493% { fill:#fff2c2; } 70.548% { fill:#ffd257; } 74.658% { fill:#c99a1e; } 82.192% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c46_6 { animation:kc46_6 14.6s linear infinite; }
+@keyframes kc47_0 { 0.0% { fill:#3d2f0e; } 24.608% { fill:#3d2f0e; } 24.658% { fill:#fff2c2; } 25.342% { fill:#fff2c2; } 27.397% { fill:#ffd257; } 31.507% { fill:#c99a1e; } 39.041% { fill:#7a5c14; } 51.32% { fill:#7a5c14; } 51.37% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c47_0 { animation:kc47_0 14.6s linear infinite; }
+@keyframes kc47_1 { 0.0% { fill:#3d2f0e; } 23.923% { fill:#3d2f0e; } 23.973% { fill:#fff2c2; } 24.658% { fill:#fff2c2; } 26.712% { fill:#ffd257; } 30.822% { fill:#c99a1e; } 38.356% { fill:#7a5c14; } 50.635000000000005% { fill:#7a5c14; } 50.685% { fill:#1a1710; } 54.06% { fill:#1a1710; } 54.11% { fill:#fff2c2; } 54.795% { fill:#fff2c2; } 56.849% { fill:#ffd257; } 60.959% { fill:#c99a1e; } 68.493% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c47_1 { animation:kc47_1 14.6s linear infinite; }
+@keyframes kc47_2 { 0.0% { fill:#3d2f0e; } 23.238% { fill:#3d2f0e; } 23.288% { fill:#fff2c2; } 23.973% { fill:#fff2c2; } 26.027% { fill:#ffd257; } 30.137% { fill:#c99a1e; } 37.671% { fill:#7a5c14; } 48.580000000000005% { fill:#7a5c14; } 48.63% { fill:#1a1710; } 53.375% { fill:#1a1710; } 53.425% { fill:#fff2c2; } 54.11% { fill:#fff2c2; } 56.164% { fill:#ffd257; } 60.274% { fill:#c99a1e; } 67.808% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c47_2 { animation:kc47_2 14.6s linear infinite; }
+@keyframes kc47_3 { 0.0% { fill:#3d2f0e; } 22.553% { fill:#3d2f0e; } 22.603% { fill:#fff2c2; } 23.288% { fill:#fff2c2; } 25.342% { fill:#ffd257; } 29.452% { fill:#c99a1e; } 36.986% { fill:#7a5c14; } 47.895% { fill:#7a5c14; } 47.945% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c47_3 { animation:kc47_3 14.6s linear infinite; }
+@keyframes kc47_4 { 0.0% { fill:#3d2f0e; } 21.868% { fill:#3d2f0e; } 21.918% { fill:#fff2c2; } 22.603% { fill:#fff2c2; } 24.658% { fill:#ffd257; } 28.767% { fill:#c99a1e; } 36.301% { fill:#7a5c14; } 39.676% { fill:#7a5c14; } 39.726% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c47_4 { animation:kc47_4 14.6s linear infinite; }
+@keyframes kc47_5 { 0.0% { fill:#3d2f0e; } 40.361000000000004% { fill:#3d2f0e; } 40.411% { fill:#fff2c2; } 41.096% { fill:#fff2c2; } 43.151% { fill:#ffd257; } 47.26% { fill:#c99a1e; } 54.795% { fill:#7a5c14; } 68.443% { fill:#7a5c14; } 68.493% { fill:#1a1710; } 69.128% { fill:#1a1710; } 69.178% { fill:#fff2c2; } 69.863% { fill:#fff2c2; } 71.918% { fill:#ffd257; } 76.027% { fill:#c99a1e; } 83.562% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c47_5 { animation:kc47_5 14.6s linear infinite; }
+@keyframes kc47_6 { 0.0% { fill:#1a1710; } 39.676% { fill:#1a1710; } 39.726% { fill:#fff2c2; } 40.411% { fill:#fff2c2; } 42.466% { fill:#ffd257; } 46.575% { fill:#c99a1e; } 54.11% { fill:#7a5c14; } 67.75800000000001% { fill:#7a5c14; } 67.808% { fill:#1a1710; } 68.443% { fill:#1a1710; } 68.493% { fill:#fff2c2; } 69.178% { fill:#fff2c2; } 71.233% { fill:#ffd257; } 75.342% { fill:#c99a1e; } 82.877% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c47_6 { animation:kc47_6 14.6s linear infinite; }
+@keyframes kc48_0 { 0.0% { fill:#1a1710; } 51.32% { fill:#1a1710; } 51.37% { fill:#fff2c2; } 52.055% { fill:#fff2c2; } 54.11% { fill:#ffd257; } 58.219% { fill:#c99a1e; } 65.753% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c48_0 { animation:kc48_0 14.6s linear infinite; }
+@keyframes kc48_1 { 0.0% { fill:#3d2f0e; } 52.005% { fill:#3d2f0e; } 52.055% { fill:#fff2c2; } 52.74% { fill:#fff2c2; } 54.795% { fill:#ffd257; } 58.904% { fill:#c99a1e; } 66.438% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c48_1 { animation:kc48_1 14.6s linear infinite; }
+@keyframes kc48_2 { 0.0% { fill:#3d2f0e; } 52.690000000000005% { fill:#3d2f0e; } 52.74% { fill:#fff2c2; } 53.425% { fill:#fff2c2; } 55.479% { fill:#ffd257; } 59.589% { fill:#c99a1e; } 67.123% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c48_2 { animation:kc48_2 14.6s linear infinite; }
+@keyframes kc48_5 { 0.0% { fill:#3d2f0e; } 41.046% { fill:#3d2f0e; } 41.096% { fill:#fff2c2; } 41.781% { fill:#fff2c2; } 43.836% { fill:#ffd257; } 47.945% { fill:#c99a1e; } 55.479% { fill:#7a5c14; } 69.128% { fill:#7a5c14; } 69.178% { fill:#1a1710; } 69.813% { fill:#1a1710; } 69.863% { fill:#fff2c2; } 70.548% { fill:#fff2c2; } 72.603% { fill:#ffd257; } 76.712% { fill:#c99a1e; } 84.247% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c48_5 { animation:kc48_5 14.6s linear infinite; }
+@keyframes kc48_6 { 0.0% { fill:#3d2f0e; } 41.731% { fill:#3d2f0e; } 41.781% { fill:#fff2c2; } 42.466% { fill:#fff2c2; } 44.521% { fill:#ffd257; } 48.63% { fill:#c99a1e; } 56.164% { fill:#7a5c14; } 69.813% { fill:#7a5c14; } 69.863% { fill:#1a1710; } 70.498% { fill:#1a1710; } 70.548% { fill:#fff2c2; } 71.233% { fill:#fff2c2; } 73.288% { fill:#ffd257; } 77.397% { fill:#c99a1e; } 84.932% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c48_6 { animation:kc48_6 14.6s linear infinite; }
+@keyframes kc49_0 { 0.0% { fill:#1a1710; } 50.635000000000005% { fill:#1a1710; } 50.685% { fill:#fff2c2; } 51.37% { fill:#fff2c2; } 53.425% { fill:#ffd257; } 57.534% { fill:#c99a1e; } 65.068% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c49_0 { animation:kc49_0 14.6s linear infinite; }
+@keyframes kc49_2 { 0.0% { fill:#1a1710; } 78.032% { fill:#1a1710; } 78.082% { fill:#fff2c2; } 78.767% { fill:#fff2c2; } 80.822% { fill:#ffd257; } 84.932% { fill:#c99a1e; } 92.466% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c49_2 { animation:kc49_2 14.6s linear infinite; }
+@keyframes kc49_3 { 0.0% { fill:#3d2f0e; } 45.84% { fill:#3d2f0e; } 45.89% { fill:#fff2c2; } 46.575% { fill:#fff2c2; } 48.63% { fill:#ffd257; } 52.74% { fill:#c99a1e; } 60.274% { fill:#7a5c14; } 75.977% { fill:#7a5c14; } 76.027% { fill:#1a1710; } 77.34700000000001% { fill:#1a1710; } 77.397% { fill:#fff2c2; } 78.082% { fill:#fff2c2; } 80.137% { fill:#ffd257; } 84.247% { fill:#c99a1e; } 91.781% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c49_3 { animation:kc49_3 14.6s linear infinite; }
+@keyframes kc49_4 { 0.0% { fill:#3d2f0e; } 45.155% { fill:#3d2f0e; } 45.205% { fill:#fff2c2; } 45.89% { fill:#fff2c2; } 47.945% { fill:#ffd257; } 52.055% { fill:#c99a1e; } 59.589% { fill:#7a5c14; } 75.292% { fill:#7a5c14; } 75.342% { fill:#1a1710; } 76.662% { fill:#1a1710; } 76.712% { fill:#fff2c2; } 77.397% { fill:#fff2c2; } 79.452% { fill:#ffd257; } 83.562% { fill:#c99a1e; } 91.096% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c49_4 { animation:kc49_4 14.6s linear infinite; }
+@keyframes kc49_5 { 0.0% { fill:#3d2f0e; } 44.471000000000004% { fill:#3d2f0e; } 44.521% { fill:#fff2c2; } 45.205% { fill:#fff2c2; } 47.26% { fill:#ffd257; } 51.37% { fill:#c99a1e; } 58.904% { fill:#7a5c14; } 74.608% { fill:#7a5c14; } 74.658% { fill:#1a1710; } 75.977% { fill:#1a1710; } 76.027% { fill:#fff2c2; } 76.712% { fill:#fff2c2; } 78.767% { fill:#ffd257; } 82.877% { fill:#c99a1e; } 90.411% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c49_5 { animation:kc49_5 14.6s linear infinite; }
+@keyframes kc49_6 { 0.0% { fill:#3d2f0e; } 42.416000000000004% { fill:#3d2f0e; } 42.466% { fill:#fff2c2; } 43.151% { fill:#fff2c2; } 45.205% { fill:#ffd257; } 49.315% { fill:#c99a1e; } 56.849% { fill:#7a5c14; } 70.498% { fill:#7a5c14; } 70.548% { fill:#1a1710; } 71.183% { fill:#1a1710; } 71.233% { fill:#fff2c2; } 71.918% { fill:#fff2c2; } 73.973% { fill:#ffd257; } 78.082% { fill:#c99a1e; } 85.616% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c49_6 { animation:kc49_6 14.6s linear infinite; }
+@keyframes kc50_0 { 0.0% { fill:#c99a1e; } 49.95% { fill:#c99a1e; } 50.0% { fill:#fff2c2; } 50.685% { fill:#fff2c2; } 52.74% { fill:#ffd257; } 56.849% { fill:#c99a1e; } 64.384% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c50_0 { animation:kc50_0 14.6s linear infinite; }
+@keyframes kc50_2 { 0.0% { fill:#c99a1e; } 78.717% { fill:#c99a1e; } 78.767% { fill:#fff2c2; } 79.452% { fill:#fff2c2; } 81.507% { fill:#ffd257; } 85.616% { fill:#c99a1e; } 93.151% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c50_2 { animation:kc50_2 14.6s linear infinite; }
+@keyframes kc50_3 { 0.0% { fill:#3d2f0e; } 46.525000000000006% { fill:#3d2f0e; } 46.575% { fill:#fff2c2; } 47.26% { fill:#fff2c2; } 49.315% { fill:#ffd257; } 53.425% { fill:#c99a1e; } 60.959% { fill:#7a5c14; } 76.662% { fill:#7a5c14; } 76.712% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c50_3 { animation:kc50_3 14.6s linear infinite; }
+@keyframes kc50_4 { 0.0% { fill:#1a1710; } 74.608% { fill:#1a1710; } 74.658% { fill:#fff2c2; } 75.342% { fill:#fff2c2; } 77.397% { fill:#ffd257; } 81.507% { fill:#c99a1e; } 89.041% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c50_4 { animation:kc50_4 14.6s linear infinite; }
+@keyframes kc50_5 { 0.0% { fill:#3d2f0e; } 43.786% { fill:#3d2f0e; } 43.836% { fill:#fff2c2; } 44.521% { fill:#fff2c2; } 46.575% { fill:#ffd257; } 50.685% { fill:#c99a1e; } 58.219% { fill:#7a5c14; } 71.86800000000001% { fill:#7a5c14; } 71.918% { fill:#1a1710; } 75.292% { fill:#1a1710; } 75.342% { fill:#fff2c2; } 76.027% { fill:#fff2c2; } 78.082% { fill:#ffd257; } 82.192% { fill:#c99a1e; } 89.726% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c50_5 { animation:kc50_5 14.6s linear infinite; }
+@keyframes kc50_6 { 0.0% { fill:#3d2f0e; } 43.101000000000006% { fill:#3d2f0e; } 43.151% { fill:#fff2c2; } 43.836% { fill:#fff2c2; } 45.89% { fill:#ffd257; } 50.0% { fill:#c99a1e; } 57.534% { fill:#7a5c14; } 71.183% { fill:#7a5c14; } 71.233% { fill:#1a1710; } 71.86800000000001% { fill:#1a1710; } 71.918% { fill:#fff2c2; } 72.603% { fill:#fff2c2; } 74.658% { fill:#ffd257; } 78.767% { fill:#c99a1e; } 86.301% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c50_6 { animation:kc50_6 14.6s linear infinite; }
+@keyframes kc51_0 { 0.0% { fill:#3d2f0e; } 49.265% { fill:#3d2f0e; } 49.315% { fill:#fff2c2; } 50.0% { fill:#fff2c2; } 52.055% { fill:#ffd257; } 56.164% { fill:#c99a1e; } 63.699% { fill:#7a5c14; } 80.087% { fill:#7a5c14; } 80.137% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c51_0 { animation:kc51_0 14.6s linear infinite; }
+@keyframes kc51_1 { 0.0% { fill:#1a1710; } 48.580000000000005% { fill:#1a1710; } 48.63% { fill:#fff2c2; } 49.315% { fill:#fff2c2; } 51.37% { fill:#ffd257; } 55.479% { fill:#c99a1e; } 63.014% { fill:#7a5c14; } 79.402% { fill:#7a5c14; } 79.452% { fill:#1a1710; } 80.087% { fill:#1a1710; } 80.137% { fill:#fff2c2; } 80.822% { fill:#fff2c2; } 82.877% { fill:#ffd257; } 86.986% { fill:#c99a1e; } 94.521% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c51_1 { animation:kc51_1 14.6s linear infinite; }
+@keyframes kc51_2 { 0.0% { fill:#1a1710; } 47.895% { fill:#1a1710; } 47.945% { fill:#fff2c2; } 48.63% { fill:#fff2c2; } 50.685% { fill:#ffd257; } 54.795% { fill:#c99a1e; } 62.329% { fill:#7a5c14; } 78.032% { fill:#7a5c14; } 78.082% { fill:#1a1710; } 79.402% { fill:#1a1710; } 79.452% { fill:#fff2c2; } 80.137% { fill:#fff2c2; } 82.192% { fill:#ffd257; } 86.301% { fill:#c99a1e; } 93.836% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c51_2 { animation:kc51_2 14.6s linear infinite; }
+@keyframes kc51_3 { 0.0% { fill:#3d2f0e; } 47.21% { fill:#3d2f0e; } 47.26% { fill:#fff2c2; } 47.945% { fill:#fff2c2; } 50.0% { fill:#ffd257; } 54.11% { fill:#c99a1e; } 61.644% { fill:#7a5c14; } 77.34700000000001% { fill:#7a5c14; } 77.397% { fill:#1a1710; } 100% { fill:#1a1710; } }
+.c51_3 { animation:kc51_3 14.6s linear infinite; }
+@keyframes kc51_4 { 0.0% { fill:#3d2f0e; } 73.923% { fill:#3d2f0e; } 73.973% { fill:#fff2c2; } 74.658% { fill:#fff2c2; } 76.712% { fill:#ffd257; } 80.822% { fill:#c99a1e; } 88.356% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c51_4 { animation:kc51_4 14.6s linear infinite; }
+@keyframes kc51_5 { 0.0% { fill:#7a5c14; } 73.238% { fill:#7a5c14; } 73.288% { fill:#fff2c2; } 73.973% { fill:#fff2c2; } 76.027% { fill:#ffd257; } 80.137% { fill:#c99a1e; } 87.671% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c51_5 { animation:kc51_5 14.6s linear infinite; }
+@keyframes kc51_6 { 0.0% { fill:#ffd257; } 72.553% { fill:#ffd257; } 72.603% { fill:#fff2c2; } 73.288% { fill:#fff2c2; } 75.342% { fill:#ffd257; } 79.452% { fill:#c99a1e; } 86.986% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c51_6 { animation:kc51_6 14.6s linear infinite; }
+@keyframes kc52_0 { 0.0% { fill:#ffd257; } 81.45700000000001% { fill:#ffd257; } 81.507% { fill:#fff2c2; } 82.192% { fill:#fff2c2; } 84.247% { fill:#ffd257; } 88.356% { fill:#c99a1e; } 95.89% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c52_0 { animation:kc52_0 14.6s linear infinite; }
+@keyframes kc52_1 { 0.0% { fill:#3d2f0e; } 80.772% { fill:#3d2f0e; } 80.822% { fill:#fff2c2; } 81.507% { fill:#fff2c2; } 83.562% { fill:#ffd257; } 87.671% { fill:#c99a1e; } 95.205% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+.c52_1 { animation:kc52_1 14.6s linear infinite; }
+@keyframes m1 { 0% { opacity:0; } 0.0% { opacity:1; } 0.685% { opacity:0; } 100% { opacity:0; } }
+.m1 { animation:m1 14.6s steps(1,end) infinite; }
+@keyframes m2 { 0% { opacity:0; } 0.685% { opacity:1; } 1.37% { opacity:0; } 100% { opacity:0; } }
+.m2 { animation:m2 14.6s steps(1,end) infinite; }
+@keyframes m3 { 0% { opacity:0; } 1.37% { opacity:1; } 2.055% { opacity:0; } 100% { opacity:0; } }
+.m3 { animation:m3 14.6s steps(1,end) infinite; }
+@keyframes m4 { 0% { opacity:0; } 2.055% { opacity:1; } 2.74% { opacity:0; } 100% { opacity:0; } }
+.m4 { animation:m4 14.6s steps(1,end) infinite; }
+@keyframes m5 { 0% { opacity:0; } 2.74% { opacity:1; } 4.795% { opacity:0; } 100% { opacity:0; } }
+.m5 { animation:m5 14.6s steps(1,end) infinite; }
+@keyframes m6 { 0% { opacity:0; } 4.795% { opacity:1; } 6.164% { opacity:0; } 100% { opacity:0; } }
+.m6 { animation:m6 14.6s steps(1,end) infinite; }
+@keyframes m7 { 0% { opacity:0; } 6.164% { opacity:1; } 6.849% { opacity:0; } 100% { opacity:0; } }
+.m7 { animation:m7 14.6s steps(1,end) infinite; }
+@keyframes m8 { 0% { opacity:0; } 6.849% { opacity:1; } 8.219% { opacity:0; } 100% { opacity:0; } }
+.m8 { animation:m8 14.6s steps(1,end) infinite; }
+@keyframes m9 { 0% { opacity:0; } 8.219% { opacity:1; } 8.904% { opacity:0; } 100% { opacity:0; } }
+.m9 { animation:m9 14.6s steps(1,end) infinite; }
+@keyframes m10 { 0% { opacity:0; } 8.904% { opacity:1; } 9.589% { opacity:0; } 100% { opacity:0; } }
+.m10 { animation:m10 14.6s steps(1,end) infinite; }
+@keyframes m11 { 0% { opacity:0; } 9.589% { opacity:1; } 10.274% { opacity:0; } 100% { opacity:0; } }
+.m11 { animation:m11 14.6s steps(1,end) infinite; }
+@keyframes m12 { 0% { opacity:0; } 10.274% { opacity:1; } 10.959% { opacity:0; } 100% { opacity:0; } }
+.m12 { animation:m12 14.6s steps(1,end) infinite; }
+@keyframes m13 { 0% { opacity:0; } 10.959% { opacity:1; } 11.644% { opacity:0; } 100% { opacity:0; } }
+.m13 { animation:m13 14.6s steps(1,end) infinite; }
+@keyframes m14 { 0% { opacity:0; } 11.644% { opacity:1; } 13.014% { opacity:0; } 100% { opacity:0; } }
+.m14 { animation:m14 14.6s steps(1,end) infinite; }
+@keyframes m15 { 0% { opacity:0; } 13.014% { opacity:1; } 19.863% { opacity:0; } 100% { opacity:0; } }
+.m15 { animation:m15 14.6s steps(1,end) infinite; }
+@keyframes m16 { 0% { opacity:0; } 19.863% { opacity:1; } 20.548% { opacity:0; } 100% { opacity:0; } }
+.m16 { animation:m16 14.6s steps(1,end) infinite; }
+@keyframes m17 { 0% { opacity:0; } 20.548% { opacity:1; } 21.233% { opacity:0; } 100% { opacity:0; } }
+.m17 { animation:m17 14.6s steps(1,end) infinite; }
+@keyframes m18 { 0% { opacity:0; } 21.233% { opacity:1; } 21.918% { opacity:0; } 100% { opacity:0; } }
+.m18 { animation:m18 14.6s steps(1,end) infinite; }
+@keyframes m19 { 0% { opacity:0; } 21.918% { opacity:1; } 22.603% { opacity:0; } 100% { opacity:0; } }
+.m19 { animation:m19 14.6s steps(1,end) infinite; }
+@keyframes m20 { 0% { opacity:0; } 22.603% { opacity:1; } 23.288% { opacity:0; } 100% { opacity:0; } }
+.m20 { animation:m20 14.6s steps(1,end) infinite; }
+@keyframes m21 { 0% { opacity:0; } 23.288% { opacity:1; } 23.973% { opacity:0; } 100% { opacity:0; } }
+.m21 { animation:m21 14.6s steps(1,end) infinite; }
+@keyframes m22 { 0% { opacity:0; } 23.973% { opacity:1; } 24.658% { opacity:0; } 100% { opacity:0; } }
+.m22 { animation:m22 14.6s steps(1,end) infinite; }
+@keyframes m23 { 0% { opacity:0; } 24.658% { opacity:1; } 40.411% { opacity:0; } 100% { opacity:0; } }
+.m23 { animation:m23 14.6s steps(1,end) infinite; }
+@keyframes m24 { 0% { opacity:0; } 40.411% { opacity:1; } 41.096% { opacity:0; } 100% { opacity:0; } }
+.m24 { animation:m24 14.6s steps(1,end) infinite; }
+@keyframes m25 { 0% { opacity:0; } 41.096% { opacity:1; } 41.781% { opacity:0; } 100% { opacity:0; } }
+.m25 { animation:m25 14.6s steps(1,end) infinite; }
+@keyframes m26 { 0% { opacity:0; } 41.781% { opacity:1; } 42.466% { opacity:0; } 100% { opacity:0; } }
+.m26 { animation:m26 14.6s steps(1,end) infinite; }
+@keyframes m27 { 0% { opacity:0; } 42.466% { opacity:1; } 43.151% { opacity:0; } 100% { opacity:0; } }
+.m27 { animation:m27 14.6s steps(1,end) infinite; }
+@keyframes m28 { 0% { opacity:0; } 43.151% { opacity:1; } 43.836% { opacity:0; } 100% { opacity:0; } }
+.m28 { animation:m28 14.6s steps(1,end) infinite; }
+@keyframes m29 { 0% { opacity:0; } 43.836% { opacity:1; } 44.521% { opacity:0; } 100% { opacity:0; } }
+.m29 { animation:m29 14.6s steps(1,end) infinite; }
+@keyframes m30 { 0% { opacity:0; } 44.521% { opacity:1; } 45.205% { opacity:0; } 100% { opacity:0; } }
+.m30 { animation:m30 14.6s steps(1,end) infinite; }
+@keyframes m31 { 0% { opacity:0; } 45.205% { opacity:1; } 45.89% { opacity:0; } 100% { opacity:0; } }
+.m31 { animation:m31 14.6s steps(1,end) infinite; }
+@keyframes m32 { 0% { opacity:0; } 45.89% { opacity:1; } 46.575% { opacity:0; } 100% { opacity:0; } }
+.m32 { animation:m32 14.6s steps(1,end) infinite; }
+@keyframes m33 { 0% { opacity:0; } 46.575% { opacity:1; } 47.26% { opacity:0; } 100% { opacity:0; } }
+.m33 { animation:m33 14.6s steps(1,end) infinite; }
+@keyframes m34 { 0% { opacity:0; } 47.26% { opacity:1; } 49.315% { opacity:0; } 100% { opacity:0; } }
+.m34 { animation:m34 14.6s steps(1,end) infinite; }
+@keyframes m35 { 0% { opacity:0; } 49.315% { opacity:1; } 50.0% { opacity:0; } 100% { opacity:0; } }
+.m35 { animation:m35 14.6s steps(1,end) infinite; }
+@keyframes m36 { 0% { opacity:0; } 50.0% { opacity:1; } 52.055% { opacity:0; } 100% { opacity:0; } }
+.m36 { animation:m36 14.6s steps(1,end) infinite; }
+@keyframes m37 { 0% { opacity:0; } 52.055% { opacity:1; } 52.74% { opacity:0; } 100% { opacity:0; } }
+.m37 { animation:m37 14.6s steps(1,end) infinite; }
+@keyframes m38 { 0% { opacity:0; } 52.74% { opacity:1; } 72.603% { opacity:0; } 100% { opacity:0; } }
+.m38 { animation:m38 14.6s steps(1,end) infinite; }
+@keyframes m39 { 0% { opacity:0; } 72.603% { opacity:1; } 73.288% { opacity:0; } 100% { opacity:0; } }
+.m39 { animation:m39 14.6s steps(1,end) infinite; }
+@keyframes m40 { 0% { opacity:0; } 73.288% { opacity:1; } 73.973% { opacity:0; } 100% { opacity:0; } }
+.m40 { animation:m40 14.6s steps(1,end) infinite; }
+@keyframes m41 { 0% { opacity:0; } 73.973% { opacity:1; } 78.767% { opacity:0; } 100% { opacity:0; } }
+.m41 { animation:m41 14.6s steps(1,end) infinite; }
+@keyframes m42 { 0% { opacity:0; } 78.767% { opacity:1; } 80.822% { opacity:0; } 100% { opacity:0; } }
+.m42 { animation:m42 14.6s steps(1,end) infinite; }
+@keyframes m43 { 0% { opacity:0; } 80.822% { opacity:1; } 81.507% { opacity:0; } 100% { opacity:0; } }
+.m43 { animation:m43 14.6s steps(1,end) infinite; }
+@keyframes m44 { 0% { opacity:0; } 81.507% { opacity:1; } 100% { opacity:1; } }
+.m44 { animation:m44 14.6s steps(1,end) infinite; }
   </style>
   <rect x="1" y="1" width="769" height="149" rx="12" fill="#0d0b07" stroke="#4d3d16" />
     <rect class="c0_0" x="16" y="26" width="11" height="11" rx="2.5" fill="#1a1710" />
@@ -585,12 +583,12 @@
   <rect class="c49_1" x="702" y="40" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c49_2" x="702" y="54" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c49_3" x="702" y="68" width="11" height="11" rx="2.5" fill="#3d2f0e" />
-  <rect class="c49_4" x="702" y="82" width="11" height="11" rx="2.5" fill="#7a5c14" />
-  <rect class="c49_5" x="702" y="96" width="11" height="11" rx="2.5" fill="#7a5c14" />
+  <rect class="c49_4" x="702" y="82" width="11" height="11" rx="2.5" fill="#3d2f0e" />
+  <rect class="c49_5" x="702" y="96" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c49_6" x="702" y="110" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c50_0" x="716" y="26" width="11" height="11" rx="2.5" fill="#c99a1e" />
   <rect class="c50_1" x="716" y="40" width="11" height="11" rx="2.5" fill="#1a1710" />
-  <rect class="c50_2" x="716" y="54" width="11" height="11" rx="2.5" fill="#7a5c14" />
+  <rect class="c50_2" x="716" y="54" width="11" height="11" rx="2.5" fill="#c99a1e" />
   <rect class="c50_3" x="716" y="68" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c50_4" x="716" y="82" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c50_5" x="716" y="96" width="11" height="11" rx="2.5" fill="#3d2f0e" />
@@ -600,7 +598,7 @@
   <rect class="c51_2" x="730" y="54" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c51_3" x="730" y="68" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c51_4" x="730" y="82" width="11" height="11" rx="2.5" fill="#3d2f0e" />
-  <rect class="c51_5" x="730" y="96" width="11" height="11" rx="2.5" fill="#c99a1e" />
+  <rect class="c51_5" x="730" y="96" width="11" height="11" rx="2.5" fill="#7a5c14" />
   <rect class="c51_6" x="730" y="110" width="11" height="11" rx="2.5" fill="#ffd257" />
   <rect class="c52_0" x="744" y="26" width="11" height="11" rx="2.5" fill="#ffd257" />
   <rect class="c52_1" x="744" y="40" width="11" height="11" rx="2.5" fill="#3d2f0e" />
@@ -624,49 +622,49 @@
   <rect x="679" y="132" width="11" height="11" rx="2.5" fill="#ffd257" />
   <text class="lab" x="701" y="141">more</text>
   <text class="lab" x="16" y="141">$ commits eaten:</text>
-  <text class="cnt m1" opacity="0" x="118" y="141">4/1064</text>
-  <text class="cnt m2" opacity="0" x="118" y="141">6/1064</text>
-  <text class="cnt m3" opacity="0" x="118" y="141">10/1064</text>
-  <text class="cnt m4" opacity="0" x="118" y="141">17/1064</text>
-  <text class="cnt m5" opacity="0" x="118" y="141">21/1064</text>
-  <text class="cnt m6" opacity="0" x="118" y="141">28/1064</text>
-  <text class="cnt m7" opacity="0" x="118" y="141">33/1064</text>
-  <text class="cnt m8" opacity="0" x="118" y="141">35/1064</text>
-  <text class="cnt m9" opacity="0" x="118" y="141">42/1064</text>
-  <text class="cnt m10" opacity="0" x="118" y="141">51/1064</text>
-  <text class="cnt m11" opacity="0" x="118" y="141">62/1064</text>
-  <text class="cnt m12" opacity="0" x="118" y="141">63/1064</text>
-  <text class="cnt m13" opacity="0" x="118" y="141">67/1064</text>
-  <text class="cnt m14" opacity="0" x="118" y="141">68/1064</text>
-  <text class="cnt m15" opacity="0" x="118" y="141">70/1064</text>
-  <text class="cnt m16" opacity="0" x="118" y="141">77/1064</text>
-  <text class="cnt m17" opacity="0" x="118" y="141">83/1064</text>
-  <text class="cnt m18" opacity="0" x="118" y="141">96/1064</text>
-  <text class="cnt m19" opacity="0" x="118" y="141">113/1064</text>
-  <text class="cnt m20" opacity="0" x="118" y="141">120/1064</text>
-  <text class="cnt m21" opacity="0" x="118" y="141">122/1064</text>
-  <text class="cnt m22" opacity="0" x="118" y="141">141/1064</text>
-  <text class="cnt m23" opacity="0" x="118" y="141">164/1064</text>
-  <text class="cnt m24" opacity="0" x="118" y="141">166/1064</text>
-  <text class="cnt m25" opacity="0" x="118" y="141">167/1064</text>
-  <text class="cnt m26" opacity="0" x="118" y="141">202/1064</text>
-  <text class="cnt m27" opacity="0" x="118" y="141">212/1064</text>
-  <text class="cnt m28" opacity="0" x="118" y="141">218/1064</text>
-  <text class="cnt m29" opacity="0" x="118" y="141">250/1064</text>
-  <text class="cnt m30" opacity="0" x="118" y="141">267/1064</text>
-  <text class="cnt m31" opacity="0" x="118" y="141">277/1064</text>
-  <text class="cnt m32" opacity="0" x="118" y="141">282/1064</text>
-  <text class="cnt m33" opacity="0" x="118" y="141">399/1064</text>
-  <text class="cnt m34" opacity="0" x="118" y="141">403/1064</text>
-  <text class="cnt m35" opacity="0" x="118" y="141">404/1064</text>
-  <text class="cnt m36" opacity="0" x="118" y="141">416/1064</text>
-  <text class="cnt m37" opacity="0" x="118" y="141">468/1064</text>
-  <text class="cnt m38" opacity="0" x="118" y="141">519/1064</text>
-  <text class="cnt m39" opacity="0" x="118" y="141">731/1064</text>
-  <text class="cnt m40" opacity="0" x="118" y="141">825/1064</text>
-  <text class="cnt m41" opacity="0" x="118" y="141">831/1064</text>
-  <text class="cnt m42" opacity="0" x="118" y="141">888/1064</text>
-  <text class="cnt m43" opacity="0" x="118" y="141">901/1064</text>
-  <text class="cnt m44" opacity="0" x="118" y="141">1064/1064</text>
+  <text class="cnt m1" opacity="0" x="118" y="141">4/1137</text>
+  <text class="cnt m2" opacity="0" x="118" y="141">6/1137</text>
+  <text class="cnt m3" opacity="0" x="118" y="141">10/1137</text>
+  <text class="cnt m4" opacity="0" x="118" y="141">17/1137</text>
+  <text class="cnt m5" opacity="0" x="118" y="141">21/1137</text>
+  <text class="cnt m6" opacity="0" x="118" y="141">28/1137</text>
+  <text class="cnt m7" opacity="0" x="118" y="141">33/1137</text>
+  <text class="cnt m8" opacity="0" x="118" y="141">35/1137</text>
+  <text class="cnt m9" opacity="0" x="118" y="141">42/1137</text>
+  <text class="cnt m10" opacity="0" x="118" y="141">51/1137</text>
+  <text class="cnt m11" opacity="0" x="118" y="141">62/1137</text>
+  <text class="cnt m12" opacity="0" x="118" y="141">63/1137</text>
+  <text class="cnt m13" opacity="0" x="118" y="141">67/1137</text>
+  <text class="cnt m14" opacity="0" x="118" y="141">68/1137</text>
+  <text class="cnt m15" opacity="0" x="118" y="141">70/1137</text>
+  <text class="cnt m16" opacity="0" x="118" y="141">77/1137</text>
+  <text class="cnt m17" opacity="0" x="118" y="141">83/1137</text>
+  <text class="cnt m18" opacity="0" x="118" y="141">96/1137</text>
+  <text class="cnt m19" opacity="0" x="118" y="141">113/1137</text>
+  <text class="cnt m20" opacity="0" x="118" y="141">120/1137</text>
+  <text class="cnt m21" opacity="0" x="118" y="141">122/1137</text>
+  <text class="cnt m22" opacity="0" x="118" y="141">141/1137</text>
+  <text class="cnt m23" opacity="0" x="118" y="141">164/1137</text>
+  <text class="cnt m24" opacity="0" x="118" y="141">166/1137</text>
+  <text class="cnt m25" opacity="0" x="118" y="141">167/1137</text>
+  <text class="cnt m26" opacity="0" x="118" y="141">202/1137</text>
+  <text class="cnt m27" opacity="0" x="118" y="141">212/1137</text>
+  <text class="cnt m28" opacity="0" x="118" y="141">218/1137</text>
+  <text class="cnt m29" opacity="0" x="118" y="141">250/1137</text>
+  <text class="cnt m30" opacity="0" x="118" y="141">301/1137</text>
+  <text class="cnt m31" opacity="0" x="118" y="141">354/1137</text>
+  <text class="cnt m32" opacity="0" x="118" y="141">366/1137</text>
+  <text class="cnt m33" opacity="0" x="118" y="141">386/1137</text>
+  <text class="cnt m34" opacity="0" x="118" y="141">396/1137</text>
+  <text class="cnt m35" opacity="0" x="118" y="141">401/1137</text>
+  <text class="cnt m36" opacity="0" x="118" y="141">518/1137</text>
+  <text class="cnt m37" opacity="0" x="118" y="141">522/1137</text>
+  <text class="cnt m38" opacity="0" x="118" y="141">523/1137</text>
+  <text class="cnt m39" opacity="0" x="118" y="141">735/1137</text>
+  <text class="cnt m40" opacity="0" x="118" y="141">829/1137</text>
+  <text class="cnt m41" opacity="0" x="118" y="141">835/1137</text>
+  <text class="cnt m42" opacity="0" x="118" y="141">949/1137</text>
+  <text class="cnt m43" opacity="0" x="118" y="141">974/1137</text>
+  <text class="cnt m44" opacity="0" x="118" y="141">1137/1137</text>
   <rect x="1" y="1" width="769" height="149" rx="12" fill="none" stroke="#4d3d16" />
 </svg>
