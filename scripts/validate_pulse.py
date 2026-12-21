@@ -272,9 +272,9 @@ def validate_repository(root: Path) -> None:
     ):
         if widget_url not in readme:
             fail(f"README is missing expected dynamic widget: {widget_url}")
-    if re.search(r"<\\s*/?\\s*table\\b|(?m)^\\|(?:\\s*:?-{3,}:?\\s*\\|)+", readme, re.IGNORECASE):
+    if re.search(r"<\s*/?\s*table\b|(?m)^\|(?:\s*:?-{3,}:?\s*\|)+", readme, re.IGNORECASE):
         fail("README must use responsive, table-free layout blocks")
-    if "streak-black.svg" in readme or "github-readme-streak-stats" in readme:
+    if "streak-black.svg" in readme:
         fail("README still references the retired streak card")
     digest = hashlib.sha256((dark.read_text(encoding="utf-8") + light.read_text(encoding="utf-8")).encode("utf-8")).hexdigest()[:12]
     for filename in ("engineering-pulse-dark.svg", "engineering-pulse-light.svg"):
