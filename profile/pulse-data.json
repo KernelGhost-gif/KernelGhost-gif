@@ -48,17 +48,17 @@
     {
       "ci": {
         "source": "actions",
-        "state": "failure",
-        "updated_at": "2026-12-21T08:56:36Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50764553587",
-        "workflow": "LunaOS nightly deep fuzz"
+        "state": "success",
+        "updated_at": "2026-12-21T12:23:04Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50799742414",
+        "workflow": "LunaOS security baseline"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-20T14:28:11Z",
-        "message": "docs(shell): reflect clean desktop widget layout",
-        "sha": "2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17"
+        "date": "2026-12-21T12:22:51Z",
+        "message": "docs: link desktop shell repository (KernelGhost-gif/lunaos-desktop)",
+        "sha": "e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2"
       },
       "name": "LunaOS",
       "release": null,
@@ -115,16 +115,16 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-21T11:13:14Z",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50787459041",
-        "workflow": "Tell Studio (Rust / GPUI)"
+        "updated_at": "2026-12-21T12:25:29Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823634",
+        "workflow": "Native runtime"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-09T14:24:04Z",
+        "date": "2026-12-21T12:29:41Z",
         "message": "docs: render animated graphical README section demos",
-        "sha": "6a10003962f9e23bb57dd6100ece729b3dff90db",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/6a10003962f9e23bb57dd6100ece729b3dff90db"
+        "sha": "0434a6d88fe86cddf92ad64c05f91af6086b44d7",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/0434a6d88fe86cddf92ad64c05f91af6086b44d7"
       },
       "name": "Tell Code",
       "release": {
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }

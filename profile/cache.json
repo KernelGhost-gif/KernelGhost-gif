@@ -52,21 +52,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-09T14:24:04Z",
+              "date": "2026-12-21T12:29:41Z",
               "email": "41898282+github-actions[bot]@users.noreply.github.com",
               "name": "github-actions[bot]"
             },
             "committer": {
-              "date": "2026-12-09T14:24:04Z",
+              "date": "2026-12-21T12:29:41Z",
               "email": "41898282+github-actions[bot]@users.noreply.github.com",
               "name": "github-actions[bot]"
             },
             "message": "docs: render animated graphical README section demos"
           },
-          "html_url": "https://github.com/KernelGhost-gif/Tell-Code/commit/6a10003962f9e23bb57dd6100ece729b3dff90db",
-          "sha": "6a10003962f9e23bb57dd6100ece729b3dff90db"
+          "html_url": "https://github.com/KernelGhost-gif/Tell-Code/commit/0434a6d88fe86cddf92ad64c05f91af6086b44d7",
+          "sha": "0434a6d88fe86cddf92ad64c05f91af6086b44d7"
         },
-        "etag": "W/\"e6bd03c523b5c72edcfe84e8d6bbc95523e10c7178120ca927d0c85f4d62500b\""
+        "etag": "W/\"9f78a734cebcf7fed00c72fd591060fdf0a5407ce8ba54e5c5414e0367acd9bc\""
       },
       "release": {
         "data": {
@@ -82,23 +82,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"0565b740cab67332fb55ade49151bdf1cbefd459e873fa5b73dc2a1193099861\""
+        "etag": "W/\"895e155f43a74561ce656ff5fabbdbfaae850131139133b433d53cd9b5659efc\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50787459041",
-              "name": "Tell Studio (Rust / GPUI)",
-              "path": ".github/workflows/studio.yml",
-              "run_started_at": "2026-12-21T11:10:04Z",
+              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823634",
+              "name": "Native runtime",
+              "path": ".github/workflows/native.yml",
+              "run_started_at": "2026-12-21T12:23:25Z",
               "status": "completed",
-              "updated_at": "2026-12-21T11:13:14Z"
+              "updated_at": "2026-12-21T12:25:29Z"
             }
           ]
         },
-        "etag": "W/\"19545a2ec4e869df6bb67e5aebd646d765eb4cd27961d703b7fb1bbafec2333a\""
+        "etag": "W/\"5311227458c2a6657df1b728ccb9e93771b070316bc279d41dfb7e3cb3afd972\""
       }
     },
     "KernelGhost-gif/agent-engineering-toolkit": {
@@ -349,21 +349,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-20T14:28:11Z",
+              "date": "2026-12-21T12:22:51Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-20T14:28:11Z",
+              "date": "2026-12-21T12:22:51Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "docs(shell): reflect clean desktop widget layout"
+            "message": "docs: link desktop shell repository (KernelGhost-gif/lunaos-desktop)"
           },
-          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17",
-          "sha": "2dbcaf05dbd49d1c35ae2fa94bee5ddd9d9fdc3cd29cec8884633b72bc8cfd17"
+          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2",
+          "sha": "e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2"
         },
-        "etag": "W/\"7e3c85aac1778598abb02371810690e3da514cb84886d3654a3b933cb8fa5608\""
+        "etag": "W/\"1a5fe24cc0750451b07fc963e111d7e07e863cea0ab8ddbd647197fcb9c29a0b\""
       },
       "release": {
         "data": null,
@@ -374,23 +374,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"bef27642e4ebd20c100aa3e008200403b7f43f81bbcfb3ef1b797a3170d7e871\""
+        "etag": "W/\"25d7a786ed4a491d6dbb2c03d0b1523c8e93bb729f4bbb59a5ea78dda3193a33\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
-              "conclusion": "failure",
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50764553587",
-              "name": "LunaOS nightly deep fuzz",
-              "path": ".github/workflows/nightly-fuzz.yml",
-              "run_started_at": "2026-12-21T08:55:14Z",
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50799742414",
+              "name": "LunaOS security baseline",
+              "path": ".github/workflows/security-baseline.yml",
+              "run_started_at": "2026-12-21T12:22:57Z",
               "status": "completed",
-              "updated_at": "2026-12-21T08:56:36Z"
+              "updated_at": "2026-12-21T12:23:04Z"
             }
           ]
         },
-        "etag": "W/\"504c2ff645e15470b579fa6e40adab7d445e313e45068a55c737cd1d642afa61\""
+        "etag": "W/\"83f07e810d0fefe40b82f5c03d771828465a7ed4d23d1280f181f19cf7ccee92\""
       }
     },
     "KernelGhost-gif/orbit": {
