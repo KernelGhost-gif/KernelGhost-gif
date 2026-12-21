@@ -88,17 +88,17 @@
         "data": {
           "workflow_runs": [
             {
-              "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485223",
-              "name": "Record README section demos",
-              "path": ".github/workflows/demo-recordings.yml",
+              "conclusion": null,
+              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485181",
+              "name": "TellC LLVM compiler",
+              "path": ".github/workflows/tellc.yml",
               "run_started_at": "2026-12-21T12:33:07Z",
-              "status": "completed",
-              "updated_at": "2026-12-21T12:38:52Z"
+              "status": "in_progress",
+              "updated_at": "2026-12-21T12:33:43Z"
             }
           ]
         },
-        "etag": "W/\"84dc4496f5d52d843e0d5a8c17a16dce291dd435a45ef40a63a76d064f6cbb79\""
+        "etag": "W/\"cfb0e63a3cac7c94bb5be304b712b81545015842a4237063af70541eb23bc356\""
       }
     },
     "KernelGhost-gif/agent-engineering-toolkit": {
