@@ -260,6 +260,12 @@ def validate_repository(root: Path) -> None:
     validate_svg(metrics_light)
     if metrics_dark.read_bytes() == metrics_light.read_bytes():
         fail("project metrics dark and light variants must not be identical")
+    metrics_digest = hashlib.sha256(
+        (metrics_dark.read_text(encoding="utf-8") + metrics_light.read_text(encoding="utf-8")).encode("utf-8")
+    ).hexdigest()[:12]
+    for filename in ("project-metrics-dark.svg", "project-metrics-light.svg"):
+        if f"profile/{filename}?v={metrics_digest}" not in readme:
+            fail(f"README cache fingerprint does not match {filename}")
 
     readme = (root / "README.md").read_text(encoding="utf-8")
     validate_readme_assets(root, readme)
