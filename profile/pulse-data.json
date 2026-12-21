@@ -115,16 +115,16 @@
       "ci": {
         "source": "actions",
         "state": "running",
-        "updated_at": "2026-12-21T12:33:14Z",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485223",
-        "workflow": "Record README section demos"
+        "updated_at": "2026-12-21T12:33:43Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485181",
+        "workflow": "TellC LLVM compiler"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-21T12:33:04Z",
-        "message": "Merge pull request #34 from KernelGhost-gif/merge/agent-chat",
-        "sha": "e32f02ca06230129d7e46947d7109b1509db8901",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/e32f02ca06230129d7e46947d7109b1509db8901"
+        "date": "2026-12-21T12:38:39Z",
+        "message": "docs: render animated graphical README section demos",
+        "sha": "377f57aa572c930b57a8dc363f289c5a69c9e8a3",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/commit/377f57aa572c930b57a8dc363f289c5a69c9e8a3"
       },
       "name": "Tell Code",
       "release": {
