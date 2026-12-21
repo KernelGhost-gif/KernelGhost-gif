@@ -262,8 +262,18 @@ def validate_repository(root: Path) -> None:
     for local_asset in ("assets/arcade-header.svg", "profile/commit-caterpillar.svg", "profile/commit-pet.svg"):
         if local_asset not in readme:
             fail(f"README is missing expected local asset reference: {local_asset}")
-    if "github/stars/" in readme or "github-readme-stats.vercel.app" in readme or "streak-stats.demolab.com" in readme:
-        fail("README contains removed vanity statistics widgets")
+    if "komarev.com/ghpvc/?username=KernelGhost-gif" not in readme:
+        fail("README is missing the requested profile-view counter")
+    for widget_url in (
+        "github-readme-stats.vercel.app/api?username=",
+        "github-readme-stats.vercel.app/api/top-langs/",
+        "streak-stats.demolab.com?user=",
+        "github-profile-trophy.vercel.app/",
+    ):
+        if widget_url not in readme:
+            fail(f"README is missing expected dynamic widget: {widget_url}")
+    if re.search(r"<\\s*/?\\s*table\\b|(?m)^\\|(?:\\s*:?-{3,}:?\\s*\\|)+", readme, re.IGNORECASE):
+        fail("README must use responsive, table-free layout blocks")
     if "streak-black.svg" in readme or "github-readme-streak-stats" in readme:
         fail("README still references the retired streak card")
     digest = hashlib.sha256((dark.read_text(encoding="utf-8") + light.read_text(encoding="utf-8")).encode("utf-8")).hexdigest()[:12]
