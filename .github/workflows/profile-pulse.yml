@@ -75,7 +75,7 @@ jobs:
         run: python3 scripts/render_pulse.py --input profile/pulse-data.json --output-dir profile --readme README.md
 
       - name: Render local project metrics cards
-        run: python3 scripts/render_profile_metrics.py --input profile/pulse-data.json --output-dir profile
+        run: python3 scripts/render_profile_metrics.py --input profile/pulse-data.json --output-dir profile --readme README.md
 
       - name: Exercise the fixture renderer
         run: |
