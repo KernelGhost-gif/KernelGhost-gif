@@ -105,8 +105,8 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=b0b39f106286" />
-    <img src="profile/engineering-pulse-dark.svg?v=b0b39f106286" alt="Latest visible CI status, recent commits, releases and data freshness for selected repositories" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=3c7fc63d964b" />
+    <img src="profile/engineering-pulse-dark.svg?v=3c7fc63d964b" alt="Latest visible CI status, recent commits, releases and data freshness for selected repositories" width="100%" />
   </picture>
 </p>
 <p align="center"><sub>A snapshot of public repository signals. Workflow states are the latest visible default-branch results, not a quality rating.</sub></p>
