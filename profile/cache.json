@@ -89,16 +89,16 @@
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823634",
-              "name": "Native runtime",
-              "path": ".github/workflows/native.yml",
+              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823550",
+              "name": "Tell Studio (Rust / GPUI)",
+              "path": ".github/workflows/studio.yml",
               "run_started_at": "2026-12-21T12:23:25Z",
               "status": "completed",
-              "updated_at": "2026-12-21T12:25:29Z"
+              "updated_at": "2026-12-21T12:26:56Z"
             }
           ]
         },
-        "etag": "W/\"5311227458c2a6657df1b728ccb9e93771b070316bc279d41dfb7e3cb3afd972\""
+        "etag": "W/\"ded60727be928d1b2cb759f6beec9aea48440e72ac250337b89cee96b562cfb7\""
       }
     },
     "KernelGhost-gif/agent-engineering-toolkit": {

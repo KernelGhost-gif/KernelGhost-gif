@@ -120,8 +120,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=workshop-2" />
-    <img src="profile/engineering-pulse-dark.svg?v=workshop-2" alt="Latest visible CI status, recent commits, releases and data freshness for selected repositories" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=331fed1f6d14" />
+    <img src="profile/engineering-pulse-dark.svg?v=331fed1f6d14" alt="Latest visible CI status, recent commits, releases and data freshness for selected repositories" width="100%" />
   </picture>
 </p>
 <p align="center"><sub>A snapshot of public repository signals. Workflow states are the latest visible default-branch results, not a quality rating.</sub></p>

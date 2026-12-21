@@ -115,9 +115,9 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-21T12:25:29Z",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823634",
-        "workflow": "Native runtime"
+        "updated_at": "2026-12-21T12:26:56Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50799823550",
+        "workflow": "Tell Studio (Rust / GPUI)"
       },
       "default_branch": "main",
       "last_commit": {
