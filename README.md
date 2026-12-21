@@ -38,19 +38,19 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 
 ## Featured builds
 
-**01 — Boottrace · Linux startup diagnostics**
+**01 — [Boottrace](https://github.com/KernelGhost-gif/boottrace) · Linux startup diagnostics**
 
 <a href="https://github.com/KernelGhost-gif/boottrace"><img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=boottrace&theme=transparent&hide_border=true" alt="Boottrace repository card" width="49%" /></a>
 <a href="https://github.com/KernelGhost-gif/resource-autopsy"><img align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=resource-autopsy&theme=transparent&hide_border=true" alt="Resource Autopsy repository card" width="49%" /></a>
 <br clear="both" />
 
-**03 — Device Test Farm · real-device automation**
+**03 — [Device Test Farm](https://github.com/KernelGhost-gif/device-test-farm) · real-device automation**
 
 <a href="https://github.com/KernelGhost-gif/device-test-farm"><img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=device-test-farm&theme=transparent&hide_border=true" alt="Device Test Farm repository card" width="49%" /></a>
 <a href="https://github.com/KernelGhost-gif/dependency-trust-engine"><img align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=dependency-trust-engine&theme=transparent&hide_border=true" alt="Dependency Trust Engine repository card" width="49%" /></a>
 <br clear="both" />
 
-**05 — Runtime Permission Observer · process behaviour and permission visibility**
+**05 — [Runtime Permission Observer](https://github.com/KernelGhost-gif/runtime-permission-observer) · process behaviour and permission visibility**
 
 [Explore Runtime Permission Observer](https://github.com/KernelGhost-gif/runtime-permission-observer)
 
