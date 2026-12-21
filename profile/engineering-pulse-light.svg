@@ -87,7 +87,7 @@
 <text x="755" y="632" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">6c412ae5</text>
 <text x="985" y="614" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="632" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="624" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="624" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="661" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="686" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">Tell Code</text>
 <text x="58" y="706" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/Tell-Code</text>
@@ -99,7 +99,7 @@
 <text x="755" y="706" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">377f57aa</text>
 <text x="985" y="688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">v0.3.8</text>
 <text x="985" y="706" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">2026-11-18</text>
-<text x="1180" y="698" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="698" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="735" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="760" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">Boottrace</text>
 <text x="58" y="780" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/boottrace</text>
@@ -111,7 +111,7 @@
 <text x="755" y="780" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">415780f4</text>
 <text x="985" y="762" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="780" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="772" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="772" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="809" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="834" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">Resource Autopsy</text>
 <text x="58" y="854" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/resource-autopsy</text>
@@ -123,7 +123,7 @@
 <text x="755" y="854" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">9dd4c25e</text>
 <text x="985" y="836" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="854" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="846" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="846" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="883" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="908" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">Device Test Farm</text>
 <text x="58" y="928" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/device-test-farm</text>
@@ -135,7 +135,7 @@
 <text x="755" y="928" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">a5e3e0eb</text>
 <text x="985" y="910" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="928" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="920" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="920" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="957" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="982" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">SZH</text>
 <text x="58" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/szh</text>
@@ -147,7 +147,7 @@
 <text x="755" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">0214fcc7</text>
 <text x="985" y="984" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="994" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="994" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="1031" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">BrainOS Desktop</text>
 <text x="58" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/brainos-desktop</text>
@@ -159,7 +159,7 @@
 <text x="755" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">b67c52c1</text>
 <text x="985" y="1058" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="1076" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="1068" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="1068" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <rect x="40" y="1105" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="1130" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">Peer Grid</text>
 <text x="58" y="1150" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/peer-grid</text>
@@ -171,7 +171,7 @@
 <text x="755" y="1150" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">a698ab71</text>
 <text x="985" y="1132" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">NO RELEASE</text>
 <text x="985" y="1150" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">No published release observed</text>
-<text x="1180" y="1142" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#087e72">LIVE</text>
+<text x="1180" y="1142" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#94600b">CACHED</text>
 <path d="M40 1231H1200" stroke="#d7e0eb"/>
 <text x="48" y="1254" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">Latest visible evidence only · no quality score · API failures preserve the last good snapshot</text>
 <text x="1190" y="1254" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">GITHUB REST / SNAPSHOT V1</text>
