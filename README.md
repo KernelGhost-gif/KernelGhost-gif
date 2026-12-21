@@ -40,11 +40,15 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 
 **01 — [Boottrace](https://github.com/KernelGhost-gif/boottrace) · Linux startup diagnostics**
 
+**02 — [Resource Autopsy](https://github.com/KernelGhost-gif/resource-autopsy) · Linux performance investigation**
+
 <a href="https://github.com/KernelGhost-gif/boottrace"><img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=boottrace&theme=transparent&hide_border=true" alt="Boottrace repository card" width="49%" /></a>
 <a href="https://github.com/KernelGhost-gif/resource-autopsy"><img align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=resource-autopsy&theme=transparent&hide_border=true" alt="Resource Autopsy repository card" width="49%" /></a>
 <br clear="both" />
 
 **03 — [Device Test Farm](https://github.com/KernelGhost-gif/device-test-farm) · real-device automation**
+
+**04 — [Dependency Trust Engine](https://github.com/KernelGhost-gif/dependency-trust-engine) · software supply-chain analysis**
 
 <a href="https://github.com/KernelGhost-gif/device-test-farm"><img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=device-test-farm&theme=transparent&hide_border=true" alt="Device Test Farm repository card" width="49%" /></a>
 <a href="https://github.com/KernelGhost-gif/dependency-trust-engine"><img align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=KernelGhost-gif&repo=dependency-trust-engine&theme=transparent&hide_border=true" alt="Dependency Trust Engine repository card" width="49%" /></a>
