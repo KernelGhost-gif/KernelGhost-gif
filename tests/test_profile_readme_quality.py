@@ -130,6 +130,7 @@ class ProfileReadmeQualityTests(unittest.TestCase):
             "commit-caterpillar.svg",
             "commit-pet.svg",
             "komarev.com/ghpvc/",
+            "img.shields.io/github/followers/KernelGhost-gif",
             "github-readme-stats.vercel.app/api?username=",
             "github-readme-stats.vercel.app/api/top-langs/",
             "streak-stats.demolab.com?user=",
