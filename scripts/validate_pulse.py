@@ -254,22 +254,42 @@ def validate_repository(root: Path) -> None:
     if dark.read_bytes() == light.read_bytes():
         fail("dark and light variants must not be identical")
 
+    metrics_dark = root / "profile" / "project-metrics-dark.svg"
+    metrics_light = root / "profile" / "project-metrics-light.svg"
+    validate_svg(metrics_dark)
+    validate_svg(metrics_light)
+    if metrics_dark.read_bytes() == metrics_light.read_bytes():
+        fail("project metrics dark and light variants must not be identical")
+
     readme = (root / "README.md").read_text(encoding="utf-8")
     validate_readme_assets(root, readme)
     validate_profile_metadata(root, readme)
     if "<picture>" not in readme or "prefers-color-scheme: light" not in readme:
         fail("README does not provide a dark/light picture source")
-    for local_asset in ("assets/arcade-header.svg", "profile/commit-caterpillar.svg", "profile/commit-pet.svg"):
+    for local_asset in (
+        "assets/arcade-header.svg",
+        "assets/project-constellation.svg",
+        "profile/commit-caterpillar.svg",
+        "profile/commit-pet.svg",
+        "profile/project-metrics-dark.svg",
+        "profile/project-metrics-light.svg",
+    ):
         if local_asset not in readme:
             fail(f"README is missing expected local asset reference: {local_asset}")
-    if "komarev.com/ghpvc/?username=KernelGhost-gif" not in readme:
-        fail("README is missing the requested profile-view counter")
+    if "hits.sh/github.com/KernelGhost-gif.svg" not in readme:
+        fail("README is missing the Hits.sh profile-view counter")
+    if "komarev.com/ghpvc/" in readme:
+        fail("README still references the intermittently failing Komarev image proxy endpoint")
+    if "include_all_commits=true" in readme:
+        fail("README stats card still requests the fragile all-time commit endpoint")
+    if "github-profile-trophy.vercel.app/" in readme:
+        fail("README still references the broken external trophy image")
     for widget_url in (
         "github-readme-stats.vercel.app/api?username=",
         "github-readme-stats.vercel.app/api/top-langs/",
         "streak-stats.demolab.com?user=",
-        "github-profile-trophy.vercel.app/",
         "img.shields.io/github/followers/KernelGhost-gif",
+        "profile/project-metrics-dark.svg",
     ):
         if widget_url not in readme:
             fail(f"README is missing expected dynamic widget: {widget_url}")
@@ -283,10 +303,11 @@ def validate_repository(root: Path) -> None:
             fail(f"README cache fingerprint does not match {filename}")
 
     validate_svg(root / "assets" / "arcade-header.svg")
+    validate_svg(root / "assets" / "project-constellation.svg")
 
     validate_workflow(root)
     print(
-        f"VALID: {len(projects)} projects, {len(snapshot['projects']) + 5} SVG assets, "
+        f"VALID: {len(projects)} projects, {len(snapshot['projects']) + 8} SVG assets, "
         "XML safety, light/dark pairing, cache fingerprint, workflow permissions, and pinned actions"
     )
 
