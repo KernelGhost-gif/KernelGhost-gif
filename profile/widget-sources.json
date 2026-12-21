@@ -70,6 +70,13 @@
       "url": "https://github.com/ryo-ma/github-profile-trophy",
       "purpose": "A visual display of GitHub profile achievement levels.",
       "fallback": "Trophies are optional decoration; project links carry the substantive information."
+    },
+    {
+      "id": "shields-badges",
+      "provider": "Shields.io",
+      "url": "https://shields.io/",
+      "purpose": "Dynamic badges for follower and public repository counts.",
+      "fallback": "The profile's GitHub repository and activity links remain available."
     }
   ]
 }
