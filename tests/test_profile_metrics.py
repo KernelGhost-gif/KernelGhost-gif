@@ -74,6 +74,22 @@ class ProfileMetricsTests(unittest.TestCase):
                 root = ET.parse(path).getroot()
                 self.assertEqual(root.get("role"), "img")
 
+    def test_render_updates_readme_cache_fingerprint(self) -> None:
+        snapshot = json.loads(FIXTURE.read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            readme = root / "README.md"
+            readme.write_text(
+                '<img src="profile/project-metrics-dark.svg?v=1" />'
+                '<source srcset="profile/project-metrics-light.svg?v=1" />',
+                encoding="utf-8",
+            )
+            digest = render(snapshot, root / "profile", readme)
+            updated = readme.read_text(encoding="utf-8")
+            self.assertEqual(len(digest), 12)
+            self.assertIn(f"project-metrics-dark.svg?v={digest}", updated)
+            self.assertIn(f"project-metrics-light.svg?v={digest}", updated)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
