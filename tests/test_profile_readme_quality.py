@@ -21,6 +21,7 @@ AREAS = {
 }
 STATIC_SVGS = (
     "assets/arcade-header.svg",
+    "assets/project-constellation.svg",
     "profile/engineering-pulse-dark.svg",
     "profile/engineering-pulse-light.svg",
 )
@@ -140,10 +141,21 @@ class ProfileReadmeQualityTests(unittest.TestCase):
 
     def test_readme_uses_distinct_visual_styles(self) -> None:
         self.assertIn("assets/arcade-header.svg", self.readme)
+        self.assertIn("assets/project-constellation.svg", self.readme)
         self.assertIn("commit-caterpillar.svg", self.readme)
         self.assertIn("commit-pet.svg", self.readme)
+        self.assertIn("skillicons.dev/icons?i=rust", self.readme)
         self.assertNotIn("assets/workbench.svg", self.readme)
         self.assertNotIn("assets/project-map.svg", self.readme)
+
+    def test_readme_has_project_map_two_column_playground_and_visible_telemetry(self) -> None:
+        self.assertIn("## Mission map", self.readme)
+        self.assertIn("## Playground", self.readme)
+        self.assertIn("The commit-eating caterpillar", self.readme)
+        self.assertIn("Local wildlife", self.readme)
+        self.assertIn("## Workshop telemetry", self.readme)
+        self.assertIn("profile/engineering-pulse-dark.svg", self.readme)
+        self.assertIn("## Recent activity", self.readme)
 
     def test_commit_pet_is_generated_without_diary_or_pr_automation(self) -> None:
         self.assertIn("--species cat", self.workflow)
@@ -159,10 +171,12 @@ class ProfileReadmeQualityTests(unittest.TestCase):
 
     def test_readme_has_concise_sections_and_fun_fallbacks(self) -> None:
         expected = (
-            "## The commit-eating caterpillar",
-            "## Local wildlife",
+            "## Playground",
+            "The commit-eating caterpillar",
+            "Local wildlife",
             "## What I'm tinkering with",
             "## Other tabs",
+            "## Workshop telemetry",
             "## Recent activity",
             "Widget credits, fallback notes and CI details",
             "GitHub activity page",
