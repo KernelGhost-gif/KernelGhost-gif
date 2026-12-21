@@ -74,6 +74,9 @@ jobs:
       - name: Render dark and light profile assets
         run: python3 scripts/render_pulse.py --input profile/pulse-data.json --output-dir profile --readme README.md
 
+      - name: Render local project metrics cards
+        run: python3 scripts/render_profile_metrics.py --input profile/pulse-data.json --output-dir profile
+
       - name: Exercise the fixture renderer
         run: |
           python3 scripts/render_pulse.py --input tests/fixtures/pulse.json --output-dir "$RUNNER_TEMP/pulse-fixture" --no-readme
@@ -90,7 +93,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/cache.json profile/pulse-data.json profile/engineering-pulse-dark.svg profile/engineering-pulse-light.svg profile/commit-caterpillar.svg profile/commit-pet.svg README.md
+          git add profile/cache.json profile/pulse-data.json profile/engineering-pulse-dark.svg profile/engineering-pulse-light.svg profile/project-metrics-dark.svg profile/project-metrics-light.svg profile/commit-caterpillar.svg profile/commit-pet.svg README.md
           if git diff --cached --quiet; then
             echo "Evidence is unchanged; skipping commit."
             exit 0
