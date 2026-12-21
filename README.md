@@ -134,7 +134,7 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 <details>
 <summary>Widget credits, fallback notes and CI details</summary>
 
-**Visitor counter:** [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter). It counts rendered profile-view requests, not verified unique people.
+**Badges:** [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) · [Shields.io](https://shields.io/) for live follower and public-repository counts. The visitor badge counts rendered profile-view requests, not verified unique people.
 
 **Stats and streaks:** [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) · [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) · [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy).
 
