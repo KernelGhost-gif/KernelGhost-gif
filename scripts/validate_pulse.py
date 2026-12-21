@@ -269,6 +269,7 @@ def validate_repository(root: Path) -> None:
         "github-readme-stats.vercel.app/api/top-langs/",
         "streak-stats.demolab.com?user=",
         "github-profile-trophy.vercel.app/",
+        "img.shields.io/github/followers/KernelGhost-gif",
     ):
         if widget_url not in readme:
             fail(f"README is missing expected dynamic widget: {widget_url}")
