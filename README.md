@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KernelGhost-gif&label=PROFILE%20VIEWS&color=ef6b3b&style=for-the-badge" alt="Profile views counter" width="160" />
+  <a href="https://hits.sh/github.com/KernelGhost-gif/"><img src="https://hits.sh/github.com/KernelGhost-gif.svg?style=for-the-badge&color=ef6b3b&label=PROFILE+VIEWS" alt="Profile views counter powered by Hits.sh" width="190" /></a>
   <img src="https://img.shields.io/github/followers/KernelGhost-gif?label=FOLLOWERS&style=for-the-badge&color=235b78&logo=github" alt="GitHub followers" width="150" />
   <img src="https://img.shields.io/github/repos/KernelGhost-gif?label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=14273c&logo=github" alt="Public repositories" width="210" />
 </p>
@@ -69,7 +69,7 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true" alt="GitHub statistics including total stars, commits, and pull request activity" width="54%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=KernelGhost-gif&show_icons=true&rank_icon=github&theme=transparent&hide_border=true" alt="GitHub statistics including total stars, commits, and pull request activity" width="54%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KernelGhost-gif&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Most used programming languages on GitHub" width="40%" />
 </p>
 
@@ -78,8 +78,12 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KernelGhost-gif&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies and achievement levels" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="profile/project-metrics-light.svg?v=1" />
+    <img src="profile/project-metrics-dark.svg?v=1" alt="Locally generated project metrics: selected repositories monitored, latest visible CI passing, running and other states" width="100%" />
+  </picture>
 </p>
+<p align="center"><sub>Generated in this repository from public GitHub data. The card reports observed project states, not lifetime commit totals or a quality score.</sub></p>
 
 ## Things that keep showing up
 
@@ -134,13 +138,17 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 <details>
 <summary>Widget credits, fallback notes and CI details</summary>
 
-**Badges:** [GitHub Profile Views Counter](https://github.com/antonkomarev/github-profile-views-counter) · [Shields.io](https://shields.io/) for live follower and public-repository counts. The visitor badge counts rendered profile-view requests, not verified unique people.
+**Visitor counter:** [Hits.sh](https://github.com/silentsoft/hits). The visitor counter is a page-hit counter, not a verified unique-visitor count.
 
-**Stats and streaks:** [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) · [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) · [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy).
+**Badges:** [Shields.io](https://shields.io/) for live follower and public-repository counts.
+
+**Stats and streaks:** [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) · [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats).
+
+**Local metrics:** [Project metrics renderer](https://github.com/KernelGhost-gif/KernelGhost-gif/blob/main/scripts/render_profile_metrics.py) generates dark/light project-signal cards from the public repository snapshot.
 
 **Other widgets:** [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) · [Skill Icons](https://github.com/tandpfun/skill-icons) · [Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) · [snake-and-commits](https://github.com/dahan8473/snake-and-commits) · [Commit Pet](https://github.com/yukurash/commit-pet).
 
-The caterpillar and pixel pet are generated into this repository by pinned source revisions. Stats cards, activity graph, typing text, badges and trophy graphics are hosted by public services and may occasionally rate-limit or fail to load. Public repositories and services determine their own displayed data.
+The caterpillar, pixel pet and project metrics cards are generated in this repository. External stats, streak, activity, typing and badge services may occasionally be rate-limited. The local project metrics card remains available when a third-party stats host is not.
 
 </details>
 
