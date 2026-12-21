@@ -38,10 +38,10 @@
     },
     {
       "id": "visitor-counter",
-      "provider": "GitHub Profile Views Counter",
-      "url": "https://github.com/antonkomarev/github-profile-views-counter",
-      "purpose": "Counts profile-view requests using a visitor badge.",
-      "fallback": "The badge is decorative telemetry; it is not a verified unique-person count."
+      "provider": "Hits.sh",
+      "url": "https://github.com/silentsoft/hits",
+      "purpose": "Counts page-hit requests for the profile using a visitor badge.",
+      "fallback": "The counter is a page-hit count, not a verified unique-person count."
     },
     {
       "id": "profile-stats",
@@ -65,11 +65,11 @@
       "fallback": "GitHub's contribution calendar remains the source of record."
     },
     {
-      "id": "trophies",
-      "provider": "GitHub Profile Trophy",
-      "url": "https://github.com/ryo-ma/github-profile-trophy",
-      "purpose": "A visual display of GitHub profile achievement levels.",
-      "fallback": "Trophies are optional decoration; project links carry the substantive information."
+      "id": "project-metrics",
+      "provider": "Local profile metrics renderer",
+      "url": "https://github.com/KernelGhost-gif/KernelGhost-gif/blob/main/scripts/render_profile_metrics.py",
+      "purpose": "Renders dark and light metric cards from the latest public CI states of selected repositories.",
+      "fallback": "The renderer runs in GitHub Actions and commits local SVGs, so no third-party image host is required."
     },
     {
       "id": "shields-badges",
