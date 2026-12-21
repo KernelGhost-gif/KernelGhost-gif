@@ -25,21 +25,8 @@ STATIC_SVGS = (
     "profile/engineering-pulse-dark.svg",
     "profile/engineering-pulse-light.svg",
 )
-ANIMATED_SVGS = (
-    "profile/commit-caterpillar.svg",
-    "profile/commit-pet.svg",
-)
+ANIMATED_SVGS = ("profile/commit-caterpillar.svg", "profile/commit-pet.svg")
 FORBIDDEN_SVG_ELEMENTS = {"script", "foreignObject", "iframe", "object", "embed", "image", "use", "set"}
-VANITY_WIDGETS = (
-    "github/stars/",
-    "github-readme-stats.vercel.app",
-    "streak-stats.demolab.com",
-    "github-readme-streak-stats",
-    "komarev.com",
-    "github-profile-trophy",
-    "metrics.lecoq.io",
-    "profile-counter.glitch.me",
-)
 
 
 class ProfileReadmeQualityTests(unittest.TestCase):
@@ -72,8 +59,7 @@ class ProfileReadmeQualityTests(unittest.TestCase):
     def test_static_svgs_are_accessible_and_safe(self) -> None:
         for relative in STATIC_SVGS:
             with self.subTest(asset=relative):
-                path = ROOT / relative
-                root = ET.parse(path).getroot()
+                root = ET.parse(ROOT / relative).getroot()
                 self.assertEqual(root.tag.rsplit("}", 1)[-1], "svg")
                 self.assertTrue(root.get("viewBox"))
                 self.assertEqual(root.get("role"), "img")
@@ -85,8 +71,7 @@ class ProfileReadmeQualityTests(unittest.TestCase):
     def test_animated_widgets_have_accessible_motion_aware_markup(self) -> None:
         for relative in ANIMATED_SVGS:
             with self.subTest(asset=relative):
-                path = ROOT / relative
-                content = path.read_text(encoding="utf-8")
+                content = (ROOT / relative).read_text(encoding="utf-8")
                 root = ET.fromstring(content)
                 self.assertEqual(root.tag.rsplit("}", 1)[-1], "svg")
                 self.assertTrue(root.get("viewBox"))
@@ -101,23 +86,22 @@ class ProfileReadmeQualityTests(unittest.TestCase):
                 else:
                     self.assertIn("animateTransform", tags)
 
-    def test_widget_manifest_has_working_purpose_and_fallback_fields(self) -> None:
+    def test_widget_manifest_has_dynamic_widgets_and_fallbacks(self) -> None:
         self.assertEqual(self.widgets.get("schema_version"), 1)
-        self.assertEqual(len(self.widgets.get("widgets", [])), 5)
+        self.assertGreaterEqual(len(self.widgets.get("widgets", [])), 10)
         seen = set()
         for widget in self.widgets["widgets"]:
             with self.subTest(widget=widget["id"]):
                 self.assertNotIn(widget["id"], seen)
                 seen.add(widget["id"])
-                self.assertTrue(widget["provider"])
-                self.assertTrue(widget["purpose"])
-                self.assertTrue(widget["fallback"])
+                for field in ("provider", "purpose", "fallback"):
+                    self.assertTrue(widget[field])
                 self.assertEqual(urlparse(widget["url"]).scheme, "https")
                 self.assertIn(widget["url"], self.readme)
 
     def test_readme_images_have_alt_text_and_explicit_widths(self) -> None:
         tags = re.findall(r"<img\b([^>]*)>", self.readme, re.IGNORECASE)
-        self.assertGreaterEqual(len(tags), 7)
+        self.assertGreaterEqual(len(tags), 18)
         for attributes in tags:
             with self.subTest(image=attributes[:70]):
                 self.assertRegex(attributes, r'\balt="[^"]*"')
@@ -139,23 +123,44 @@ class ProfileReadmeQualityTests(unittest.TestCase):
                 self.assertNotIn("..", Path(relative).parts)
                 self.assertTrue((ROOT / relative).is_file())
 
-    def test_readme_uses_distinct_visual_styles(self) -> None:
-        self.assertIn("assets/arcade-header.svg", self.readme)
-        self.assertIn("assets/project-constellation.svg", self.readme)
-        self.assertIn("commit-caterpillar.svg", self.readme)
-        self.assertIn("commit-pet.svg", self.readme)
-        self.assertIn("skillicons.dev/icons?i=rust", self.readme)
-        self.assertNotIn("assets/workbench.svg", self.readme)
-        self.assertNotIn("assets/project-map.svg", self.readme)
+    def test_profile_uses_multiple_distinct_widget_families(self) -> None:
+        for value in (
+            "assets/arcade-header.svg",
+            "assets/project-constellation.svg",
+            "commit-caterpillar.svg",
+            "commit-pet.svg",
+            "komarev.com/ghpvc/",
+            "github-readme-stats.vercel.app/api?username=",
+            "github-readme-stats.vercel.app/api/top-langs/",
+            "streak-stats.demolab.com?user=",
+            "github-profile-trophy.vercel.app/",
+            "github-readme-activity-graph",
+            "skillicons.dev/icons?i=rust",
+        ):
+            with self.subTest(widget=value):
+                self.assertIn(value, self.readme)
 
-    def test_readme_has_project_map_two_column_playground_and_visible_telemetry(self) -> None:
-        self.assertIn("## Mission map", self.readme)
-        self.assertIn("## Playground", self.readme)
-        self.assertIn("The commit-eating caterpillar", self.readme)
-        self.assertIn("Local wildlife", self.readme)
-        self.assertIn("## Workshop telemetry", self.readme)
-        self.assertIn("profile/engineering-pulse-dark.svg", self.readme)
-        self.assertIn("## Recent activity", self.readme)
+    def test_visitor_badge_is_a_profile_view_counter(self) -> None:
+        self.assertIn("komarev.com/ghpvc/?username=KernelGhost-gif", self.readme)
+        self.assertIn("label=PROFILE%20VIEWS", self.readme)
+        self.assertIn("It counts rendered profile-view requests", self.readme)
+
+    def test_readme_contains_no_tables(self) -> None:
+        self.assertNotRegex(self.readme.lower(), r"<\s*/?\s*table\b")
+        self.assertNotRegex(self.readme, r"(?m)^\|(?:\s*:?-{3,}:?\s*\|)+")
+
+    def test_readme_has_project_map_playground_visible_telemetry_and_recent_activity(self) -> None:
+        for phrase in (
+            "## Mission map",
+            "## Featured builds",
+            "## Playground",
+            "## GitHub stats",
+            "## Workshop telemetry",
+            "## Recent activity",
+            "## Other projects",
+        ):
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, self.readme)
 
     def test_commit_pet_is_generated_without_diary_or_pr_automation(self) -> None:
         self.assertIn("--species cat", self.workflow)
@@ -163,27 +168,6 @@ class ProfileReadmeQualityTests(unittest.TestCase):
         self.assertNotIn("--diary", self.workflow)
         self.assertNotIn("pull-requests: write", self.workflow)
         self.assertNotIn("models: read", self.workflow)
-
-    def test_vanity_statistics_stay_absent(self) -> None:
-        for widget in VANITY_WIDGETS:
-            with self.subTest(widget=widget):
-                self.assertNotIn(widget, self.readme)
-
-    def test_readme_has_concise_sections_and_fun_fallbacks(self) -> None:
-        expected = (
-            "## Playground",
-            "The commit-eating caterpillar",
-            "Local wildlife",
-            "## What I'm tinkering with",
-            "## Other tabs",
-            "## Workshop telemetry",
-            "## Recent activity",
-            "Widget credits, fallback notes and CI details",
-            "GitHub activity page",
-        )
-        for phrase in expected:
-            with self.subTest(phrase=phrase):
-                self.assertIn(phrase, self.readme)
 
     def test_workflow_pins_all_actions_and_only_needs_contents_write(self) -> None:
         pins = re.findall(r"^\s+uses:\s+([^\s]+)", self.workflow, re.MULTILINE)
