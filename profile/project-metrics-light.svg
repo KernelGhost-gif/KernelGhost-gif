@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">KernelGhost project signals</title>
+<desc id="desc">A locally generated summary of the latest visible CI status for selected public repositories. It shows the number monitored, passing, running and in other states.</desc>
+<rect width="1200" height="310" rx="18" fill="#f5f2e9"/>
+<rect x="1" y="1" width="1198" height="308" rx="17" fill="none" stroke="#d6d0c2" stroke-width="2"/>
+<text x="38" y="42" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2.6" fill="#247c63">KERNELGHOST / ENGINEERING SNAPSHOT</text>
+<text x="38" y="78" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#182b40">Project signals, not vanity scores</text>
+<text x="38" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#53677b">Latest visible default-branch CI state across the selected public repositories.</text>
+<rect x="36" y="130" width="246" height="116" rx="12" fill="#fffdf7" stroke="#d6d0c2" stroke-width="1.2"/>
+<rect x="36" y="130" width="5" height="116" rx="2.5" fill="#247c63"/>
+<text x="56" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#53677b">PROJECTS MONITORED</text>
+<text x="56" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#247c63">12</text>
+<text x="56" y="229" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#748395">Curated public repositories</text>
+<rect x="330" y="130" width="246" height="116" rx="12" fill="#fffdf7" stroke="#d6d0c2" stroke-width="1.2"/>
+<rect x="330" y="130" width="5" height="116" rx="2.5" fill="#286caa"/>
+<text x="350" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#53677b">PASSING</text>
+<text x="350" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#286caa">10</text>
+<text x="350" y="229" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#748395">Latest visible CI signal</text>
+<rect x="624" y="130" width="246" height="116" rx="12" fill="#fffdf7" stroke="#d6d0c2" stroke-width="1.2"/>
+<rect x="624" y="130" width="5" height="116" rx="2.5" fill="#9b6a14"/>
+<text x="644" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#53677b">RUNNING</text>
+<text x="644" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#9b6a14">1</text>
+<text x="644" y="229" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#748395">Queued or in-progress checks</text>
+<rect x="918" y="130" width="246" height="116" rx="12" fill="#fffdf7" stroke="#d6d0c2" stroke-width="1.2"/>
+<rect x="918" y="130" width="5" height="116" rx="2.5" fill="#77509b"/>
+<text x="938" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#53677b">OTHER STATES</text>
+<text x="938" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#77509b">1</text>
+<text x="938" y="229" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#748395">Failed, skipped or no signal</text>
+<path d="M38 267H1162" stroke="#d6d0c2"/>
+<text x="38" y="290" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#748395">OTHER STATES includes failed, cancelled, neutral, no-signal and unknown results. It is not a quality rating.</text>
+<text x="1162" y="290" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#748395">GENERATED FROM PUBLIC GITHUB API DATA</text>
+</svg>
