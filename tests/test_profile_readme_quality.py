@@ -24,6 +24,8 @@ STATIC_SVGS = (
     "assets/project-constellation.svg",
     "profile/engineering-pulse-dark.svg",
     "profile/engineering-pulse-light.svg",
+    "profile/project-metrics-dark.svg",
+    "profile/project-metrics-light.svg",
 )
 ANIMATED_SVGS = ("profile/commit-caterpillar.svg", "profile/commit-pet.svg")
 FORBIDDEN_SVG_ELEMENTS = {"script", "foreignObject", "iframe", "object", "embed", "image", "use", "set"}
@@ -129,12 +131,12 @@ class ProfileReadmeQualityTests(unittest.TestCase):
             "assets/project-constellation.svg",
             "commit-caterpillar.svg",
             "commit-pet.svg",
-            "komarev.com/ghpvc/",
+            "hits.sh/github.com/KernelGhost-gif.svg",
             "img.shields.io/github/followers/KernelGhost-gif",
             "github-readme-stats.vercel.app/api?username=",
             "github-readme-stats.vercel.app/api/top-langs/",
             "streak-stats.demolab.com?user=",
-            "github-profile-trophy.vercel.app/",
+            "profile/project-metrics-dark.svg",
             "github-readme-activity-graph",
             "skillicons.dev/icons?i=rust",
         ):
@@ -142,9 +144,19 @@ class ProfileReadmeQualityTests(unittest.TestCase):
                 self.assertIn(value, self.readme)
 
     def test_visitor_badge_is_a_profile_view_counter(self) -> None:
-        self.assertIn("komarev.com/ghpvc/?username=KernelGhost-gif", self.readme)
-        self.assertIn("label=PROFILE%20VIEWS", self.readme)
-        self.assertIn("The visitor badge counts rendered profile-view requests", self.readme)
+        self.assertIn("hits.sh/github.com/KernelGhost-gif.svg", self.readme)
+        self.assertIn("label=PROFILE+VIEWS", self.readme)
+        self.assertIn("The visitor counter is a page-hit counter", self.readme)
+        self.assertNotIn("komarev.com/ghpvc/", self.readme)
+
+    def test_stats_card_avoids_the_all_time_commit_api_path(self) -> None:
+        self.assertNotIn("include_all_commits=true", self.readme)
+        self.assertIn("github-readme-stats.vercel.app/api?username=KernelGhost-gif", self.readme)
+
+    def test_local_project_metrics_are_theme_aware(self) -> None:
+        self.assertIn("profile/project-metrics-dark.svg", self.readme)
+        self.assertIn("profile/project-metrics-light.svg", self.readme)
+        self.assertIn("scripts/render_profile_metrics.py", self.readme)
 
     def test_readme_contains_no_tables(self) -> None:
         self.assertNotRegex(self.readme.lower(), r"<\s*/?\s*table\b")
@@ -182,6 +194,9 @@ class ProfileReadmeQualityTests(unittest.TestCase):
         self.assertNotIn("\npull_request:", self.workflow)
         self.assertIn("python3 scripts/prepare_profile_widgets.py", self.workflow)
         self.assertIn("python3 scripts/validate_pulse.py", self.workflow)
+        self.assertIn("python3 scripts/render_profile_metrics.py", self.workflow)
+        self.assertIn("profile/project-metrics-dark.svg", self.workflow)
+        self.assertIn("profile/project-metrics-light.svg", self.workflow)
         self.assertIn("python3 -m unittest discover -s tests -v", self.workflow)
         self.assertIn("actions/upload-artifact@", self.workflow)
 
