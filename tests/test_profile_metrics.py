@@ -9,7 +9,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from render_profile_metrics import read_snapshot, render, render_svg, summarize
+from scripts.render_profile_metrics import read_snapshot, render, render_svg, summarize
 
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = ROOT / "tests" / "fixtures" / "pulse.json"
