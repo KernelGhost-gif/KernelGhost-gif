@@ -144,7 +144,7 @@ class ProfileReadmeQualityTests(unittest.TestCase):
     def test_visitor_badge_is_a_profile_view_counter(self) -> None:
         self.assertIn("komarev.com/ghpvc/?username=KernelGhost-gif", self.readme)
         self.assertIn("label=PROFILE%20VIEWS", self.readme)
-        self.assertIn("It counts rendered profile-view requests", self.readme)
+        self.assertIn("The visitor badge counts rendered profile-view requests", self.readme)
 
     def test_readme_contains_no_tables(self) -> None:
         self.assertNotRegex(self.readme.lower(), r"<\s*/?\s*table\b")
