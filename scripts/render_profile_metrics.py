@@ -7,7 +7,6 @@ import argparse
 import hashlib
 import json
 import os
-import re
 import tempfile
 from pathlib import Path
 from typing import Any
@@ -133,10 +132,14 @@ def render(snapshot: dict[str, Any], output_dir: Path, readme_path: Path | None 
     if readme_path is not None:
         readme = readme_path.read_text(encoding="utf-8")
         for filename in ("project-metrics-dark.svg", "project-metrics-light.svg"):
-            pattern = re.compile(rf"(profile/{re.escape(filename)}\\?v=)[A-Za-z0-9_-]+")
-            readme, count = pattern.subn(rf"\\g<1>{digest}", readme)
-            if count != 1:
-                raise ValueError(f"Expected exactly one cache-versioned README reference for {filename}; found {count}")
+            prefix = f"profile/{filename}?v="
+            if readme.count(prefix) != 1:
+                raise ValueError(f"Expected exactly one cache-versioned README reference for {filename}")
+            start = readme.index(prefix)
+            end = readme.find('"', start)
+            if end < 0:
+                raise ValueError(f"Malformed README image reference for {filename}")
+            readme = readme[:start] + prefix + digest + readme[end:]
         atomic_write(readme_path, readme)
     return digest
 
