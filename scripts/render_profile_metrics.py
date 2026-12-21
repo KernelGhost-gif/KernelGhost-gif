@@ -4,8 +4,10 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
+import re
 import tempfile
 from pathlib import Path
 from typing import Any
@@ -122,22 +124,36 @@ def atomic_write(path: Path, content: str) -> None:
             os.unlink(temp_path)
 
 
-def render(snapshot: dict[str, Any], output_dir: Path) -> None:
-    atomic_write(output_dir / "project-metrics-dark.svg", render_svg(snapshot, "dark"))
-    atomic_write(output_dir / "project-metrics-light.svg", render_svg(snapshot, "light"))
+def render(snapshot: dict[str, Any], output_dir: Path, readme_path: Path | None = None) -> str:
+    dark_svg = render_svg(snapshot, "dark")
+    light_svg = render_svg(snapshot, "light")
+    atomic_write(output_dir / "project-metrics-dark.svg", dark_svg)
+    atomic_write(output_dir / "project-metrics-light.svg", light_svg)
+    digest = hashlib.sha256((dark_svg + light_svg).encode("utf-8")).hexdigest()[:12]
+    if readme_path is not None:
+        readme = readme_path.read_text(encoding="utf-8")
+        for filename in ("project-metrics-dark.svg", "project-metrics-light.svg"):
+            pattern = re.compile(rf"(profile/{re.escape(filename)}\\?v=)[A-Za-z0-9_-]+")
+            readme, count = pattern.subn(rf"\\g<1>{digest}", readme)
+            if count != 1:
+                raise ValueError(f"Expected exactly one cache-versioned README reference for {filename}; found {count}")
+        atomic_write(readme_path, readme)
+    return digest
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=Path("profile/pulse-data.json"))
     parser.add_argument("--output-dir", type=Path, default=Path("profile"))
+    parser.add_argument("--readme", type=Path, default=None)
     args = parser.parse_args()
     snapshot = read_snapshot(args.input)
-    render(snapshot, args.output_dir)
+    digest = render(snapshot, args.output_dir, args.readme)
     summary = summarize(snapshot)
     print(
         "Rendered project metrics: "
         + ", ".join(f"{key}={value}" for key, value in summary.items())
+        + f" (fingerprint {digest})"
     )
     return 0
 
