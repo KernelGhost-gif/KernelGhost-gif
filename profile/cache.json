@@ -82,23 +82,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"78efb7abbc5828639a6bf6a5f44b18f11c0342e001ef5936c7afbed2a3096d2a\""
+        "etag": "W/\"ea1786d1b96937f8b8c36c3496c1aee31ccfebdb2a2308724bd8818d4c0c0f3d\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
-              "conclusion": null,
-              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485181",
-              "name": "TellC LLVM compiler",
-              "path": ".github/workflows/tellc.yml",
+              "conclusion": "success",
+              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485112",
+              "name": "Tell Studio (Rust / GPUI)",
+              "path": ".github/workflows/studio.yml",
               "run_started_at": "2026-12-21T12:33:07Z",
-              "status": "in_progress",
-              "updated_at": "2026-12-21T12:33:43Z"
+              "status": "completed",
+              "updated_at": "2026-12-21T12:35:53Z"
             }
           ]
         },
-        "etag": "W/\"cfb0e63a3cac7c94bb5be304b712b81545015842a4237063af70541eb23bc356\""
+        "etag": "W/\"5acdac4b1a5fad390d81dc8b82d9eb7be9f40291ce8f9999beabf7456117c225\""
       }
     },
     "KernelGhost-gif/agent-engineering-toolkit": {
@@ -374,23 +374,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"25d7a786ed4a491d6dbb2c03d0b1523c8e93bb729f4bbb59a5ea78dda3193a33\""
+        "etag": "W/\"1162ef840d3b5885cb1ecf6ce4462227f76f82e2d7fa61b6a02301a355a43019\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
-              "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/50799742414",
-              "name": "LunaOS security baseline",
-              "path": ".github/workflows/security-baseline.yml",
-              "run_started_at": "2026-12-21T12:22:57Z",
+              "conclusion": "failure",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/51015850423",
+              "name": "LunaOS nightly deep fuzz",
+              "path": ".github/workflows/nightly-fuzz.yml",
+              "run_started_at": "2026-12-22T08:55:01Z",
               "status": "completed",
-              "updated_at": "2026-12-21T12:23:04Z"
+              "updated_at": "2026-12-22T08:56:25Z"
             }
           ]
         },
-        "etag": "W/\"83f07e810d0fefe40b82f5c03d771828465a7ed4d23d1280f181f19cf7ccee92\""
+        "etag": "W/\"4d7812cb21e552972f28d3d462fcedf3077833c4531c96ce2aac4e8fadd2cd71\""
       }
     },
     "KernelGhost-gif/orbit": {

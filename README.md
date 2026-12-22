@@ -79,8 +79,8 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/project-metrics-light.svg?v=5d1f5e119149" />
-    <img src="profile/project-metrics-dark.svg?v=5d1f5e119149" alt="Locally generated project metrics: selected repositories monitored, latest visible CI passing, running and other states" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/project-metrics-light.svg?v=16fc7171daca" />
+    <img src="profile/project-metrics-dark.svg?v=16fc7171daca" alt="Locally generated project metrics: selected repositories monitored, latest visible CI passing, running and other states" width="100%" />
   </picture>
 </p>
 <p align="center"><sub>Generated in this repository from public GitHub data. The card reports observed project states, not lifetime commit totals or a quality score.</sub></p>
@@ -109,8 +109,8 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=3c7fc63d964b" />
-    <img src="profile/engineering-pulse-dark.svg?v=3c7fc63d964b" alt="Latest visible CI status, recent commits, releases and data freshness for selected repositories" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/engineering-pulse-light.svg?v=82f826cb8cd4" />
+    <img src="profile/engineering-pulse-dark.svg?v=82f826cb8cd4" alt="Latest visible CI status, recent commits, releases and data freshness for selected repositories" width="100%" />
   </picture>
 </p>
 <p align="center"><sub>A snapshot of public repository signals. Workflow states are the latest visible default-branch results, not a quality rating.</sub></p>
