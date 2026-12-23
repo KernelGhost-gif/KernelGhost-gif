@@ -171,7 +171,7 @@
 <text x="755" y="1150" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#72869e">a698ab71</text>
 <text x="985" y="1132" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#f0f5fb">NO RELEASE</text>
 <text x="985" y="1150" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#72869e">No published release observed</text>
-<text x="1180" y="1142" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#79dec9">LIVE</text>
+<text x="1180" y="1142" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6" fill="#f0bc68">CACHED</text>
 <path d="M40 1231H1200" stroke="#2a3b52"/>
 <text x="48" y="1254" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#72869e">Latest visible evidence only · no quality score · API failures preserve the last good snapshot</text>
 <text x="1190" y="1254" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#72869e">GITHUB REST / SNAPSHOT V1</text>

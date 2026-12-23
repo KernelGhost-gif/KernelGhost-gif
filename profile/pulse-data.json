@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "live",
+      "source_state": "cached",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }
