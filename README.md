@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://hits.sh/github.com/KernelGhost-gif/"><img src="https://hits.sh/github.com/KernelGhost-gif.svg?style=for-the-badge&color=ef6b3b&label=PROFILE+VIEWS" alt="Profile views counter powered by Hits.sh" width="190" /></a>
   <img src="https://img.shields.io/github/followers/KernelGhost-gif?label=FOLLOWERS&style=for-the-badge&color=235b78&logo=github" alt="GitHub followers" width="150" />
-  <img src="https://img.shields.io/github/repos/KernelGhost-gif?label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=14273c&logo=github" alt="Public repositories" width="210" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKernelGhost-gif&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=14273c&logo=github" alt="Public repositories" width="210" />
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ I build tools to inspect, test and understand the system beneath the screen. Mos
 **Current rabbit holes:** boot paths · resource bottlenecks · physical-device testing · dependency trust · runtime permissions.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&pause=1100&color=EF6B3B&center=true&vCenter=true&width=650&height=32&lines=%24+reproduce+the+bug; %24+measure+the+system; %24+find+the+actual+cause; %24+fix+it+and+test+again" alt="A terminal-style sequence: reproduce, measure, diagnose, fix and test" width="100%" />
+  <img src="assets/terminal-sequence.svg?v=1" alt="A terminal workflow showing reproduce the bug, measure the system, find the root cause, and verify the fix" width="100%" />
 </p>
 
 ## Mission map
