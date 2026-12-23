@@ -14,7 +14,7 @@
 <rect x="330" y="130" width="246" height="116" rx="12" fill="#15243a" stroke="#32465f" stroke-width="1.2"/>
 <rect x="330" y="130" width="5" height="116" rx="2.5" fill="#8ac7ff"/>
 <text x="350" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#aab9c9">PASSING</text>
-<text x="350" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#8ac7ff">9</text>
+<text x="350" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#8ac7ff">10</text>
 <text x="350" y="229" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#7890a7">Latest visible CI signal</text>
 <rect x="624" y="130" width="246" height="116" rx="12" fill="#15243a" stroke="#32465f" stroke-width="1.2"/>
 <rect x="624" y="130" width="5" height="116" rx="2.5" fill="#e9bd63"/>
@@ -24,7 +24,7 @@
 <rect x="918" y="130" width="246" height="116" rx="12" fill="#15243a" stroke="#32465f" stroke-width="1.2"/>
 <rect x="918" y="130" width="5" height="116" rx="2.5" fill="#d7a6ef"/>
 <text x="938" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#aab9c9">OTHER STATES</text>
-<text x="938" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#d7a6ef">3</text>
+<text x="938" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#d7a6ef">2</text>
 <text x="938" y="229" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#7890a7">Failed, skipped or no signal</text>
 <path d="M38 267H1162" stroke="#32465f"/>
 <text x="38" y="290" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#7890a7">OTHER STATES includes failed, cancelled, neutral, no-signal and unknown results. It is not a quality rating.</text>

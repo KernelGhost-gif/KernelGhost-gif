@@ -11,11 +11,11 @@
 <rect x="48" y="151" width="262" height="82" rx="12" fill="#ffffff" stroke="#d7e0eb"/>
 <rect x="48" y="151" width="4" height="82" rx="2" fill="#087c52"/>
 <text x="68" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3" fill="#52647b">PASS</text>
-<text x="68" y="215" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172338">9</text>
+<text x="68" y="215" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172338">10</text>
 <rect x="342" y="151" width="262" height="82" rx="12" fill="#ffffff" stroke="#d7e0eb"/>
 <rect x="342" y="151" width="4" height="82" rx="2" fill="#bd303b"/>
 <text x="362" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3" fill="#52647b">FAIL</text>
-<text x="362" y="215" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172338">2</text>
+<text x="362" y="215" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#172338">1</text>
 <rect x="636" y="151" width="262" height="82" rx="12" fill="#ffffff" stroke="#d7e0eb"/>
 <rect x="636" y="151" width="4" height="82" rx="2" fill="#94600b"/>
 <text x="656" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.3" fill="#52647b">RUNNING</text>
@@ -91,10 +91,10 @@
 <rect x="40" y="661" width="1160" height="62" rx="10" fill="#ffffff" stroke="#d7e0eb"/>
 <text x="58" y="686" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172338">Tell Code</text>
 <text x="58" y="706" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">KernelGhost-gif/Tell-Code</text>
-<rect x="440" y="675" width="104" height="24" rx="12" fill="#bd303b" fill-opacity="0.14" stroke="#bd303b" stroke-opacity="0.65"/>
-<text x="492" y="691" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="#bd303b">FAIL</text>
+<rect x="440" y="675" width="104" height="24" rx="12" fill="#087c52" fill-opacity="0.14" stroke="#087c52" stroke-opacity="0.65"/>
+<text x="492" y="691" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="#087c52">PASS</text>
 <text x="556" y="686" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#172338">2026-12-21</text>
-<text x="556" y="705" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#718198">TellC LLVM compiler</text>
+<text x="556" y="705" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#718198">Record README section demos</text>
 <text x="755" y="688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">2026-12-21</text>
 <text x="755" y="706" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#718198">377f57aa</text>
 <text x="985" y="688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#172338">v0.3.8</text>
