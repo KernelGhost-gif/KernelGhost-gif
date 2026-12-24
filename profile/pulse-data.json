@@ -49,16 +49,16 @@
       "ci": {
         "source": "actions",
         "state": "failure",
-        "updated_at": "2026-12-23T08:49:42Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/51290442891",
+        "updated_at": "2026-12-24T08:53:15Z",
+        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/51549609265",
         "workflow": "LunaOS nightly deep fuzz"
       },
       "default_branch": "main",
       "last_commit": {
-        "date": "2026-12-21T12:22:51Z",
-        "message": "docs: link desktop shell repository (KernelGhost-gif/lunaos-desktop)",
-        "sha": "e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2"
+        "date": "2026-12-24T05:22:24Z",
+        "message": "docs(lunacore): clarify canary page-table reuse",
+        "sha": "7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c",
+        "url": "https://github.com/KernelGhost-gif/lunaos/commit/7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c"
       },
       "name": "LunaOS",
       "release": null,
@@ -266,7 +266,7 @@
       "name": "Peer Grid",
       "release": null,
       "repo": "KernelGhost-gif/peer-grid",
-      "source_state": "cached",
+      "source_state": "live",
       "url": "https://github.com/KernelGhost-gif/peer-grid",
       "visibility": "public"
     }

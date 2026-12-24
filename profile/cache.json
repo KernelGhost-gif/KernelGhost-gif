@@ -349,21 +349,21 @@
         "data": {
           "commit": {
             "author": {
-              "date": "2026-12-21T12:22:51Z",
+              "date": "2026-12-24T05:22:24Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
             "committer": {
-              "date": "2026-12-21T12:22:51Z",
+              "date": "2026-12-24T05:22:24Z",
               "email": "suhith4ever@gmail.com",
               "name": "KernelGhost-gif"
             },
-            "message": "docs: link desktop shell repository (KernelGhost-gif/lunaos-desktop)"
+            "message": "docs(lunacore): clarify canary page-table reuse"
           },
-          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2",
-          "sha": "e6866f8439e194cbebde27b9b32c8a898b1ec0a2540b00f9f3e65a8ff01e3ad2"
+          "html_url": "https://github.com/KernelGhost-gif/lunaos/commit/7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c",
+          "sha": "7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c"
         },
-        "etag": "W/\"1a5fe24cc0750451b07fc963e111d7e07e863cea0ab8ddbd647197fcb9c29a0b\""
+        "etag": "W/\"f7ef2bc88bf2f626317a8fdd34610d21815b7fd20efaaf95de3b7eb8b3f3d713\""
       },
       "release": {
         "data": null,
@@ -374,23 +374,23 @@
           "default_branch": "main",
           "private": false
         },
-        "etag": "W/\"604b43f661d301b725ac756223b9c5498b30be95409886bd14023d34798f8c14\""
+        "etag": "W/\"d6b093563f0053020765d688f2e1419d6920e1d5d03bc6e5e8fcc7e219de8e94\""
       },
       "runs": {
         "data": {
           "workflow_runs": [
             {
               "conclusion": "failure",
-              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/51290442891",
+              "html_url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/51549609265",
               "name": "LunaOS nightly deep fuzz",
               "path": ".github/workflows/nightly-fuzz.yml",
-              "run_started_at": "2026-12-23T08:48:19Z",
+              "run_started_at": "2026-12-24T08:52:18Z",
               "status": "completed",
-              "updated_at": "2026-12-23T08:49:42Z"
+              "updated_at": "2026-12-24T08:53:15Z"
             }
           ]
         },
-        "etag": "W/\"dd9ba2ccaada2900253a9871d5941e2b5329bd21fb4314fe6c83804386761a22\""
+        "etag": "W/\"669b3decb4d31142f7351159ebda4222ca176881400666c0d0f577421402018a\""
       }
     },
     "KernelGhost-gif/orbit": {
