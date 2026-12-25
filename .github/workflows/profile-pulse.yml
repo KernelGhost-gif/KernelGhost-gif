@@ -1,41 +1,19 @@
-name: Profile widgets and repository pulse
+name: Refresh profile statistics
 
 on:
   schedule:
-    - cron: "17 4 * * *"
     - cron: "*/5 * * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/profile-pulse.yml"
-      - "README.md"
-      - "assets/**"
-      - "profile/projects.json"
-      - "profile/project-catalog.json"
-      - "profile/widget-sources.json"
-      - "scripts/**"
-      - "tests/**"
-      - ".gitignore"
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-widgets-main
-  cancel-in-progress: false
+  group: profile-stats-refresh
+  cancel-in-progress: true
 
 jobs:
-  refresh-stats:
-    if: >-
-      github.ref == 'refs/heads/main' &&
-      github.actor != 'github-actions[bot]' &&
-      (
-        github.event_name == 'push' ||
-        github.event_name == 'workflow_dispatch' ||
-        (github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *')
-      )
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -45,7 +23,7 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Regenerate Lantern streak and contribution SVGs
+      - name: Refresh Lantern streak and contribution cards
         env:
           REFRESH_KEY: ${{ github.run_id }}
         run: |
@@ -70,100 +48,3 @@ jobs:
           fi
           git commit -m "chore: refresh Lantern profile stats"
           git push origin HEAD:main
-
-  compile:
-    needs: refresh-stats
-    if: >-
-      always() &&
-      needs.refresh-stats.result != 'failure' &&
-      needs.refresh-stats.result != 'cancelled' &&
-      github.ref == 'refs/heads/main' &&
-      github.actor != 'github-actions[bot]' &&
-      !(github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *')
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      PYTHONDONTWRITEBYTECODE: "1"
-    steps:
-      - name: Check out profile repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          ref: main
-          fetch-depth: 1
-
-      - name: Generate the commit-eating caterpillar
-        uses: dahan8473/snake-and-commits@4ec3eec8531727c9679cd9f8e1c7d60ba1dc7b23
-        with:
-          github_user: KernelGhost-gif
-          output: profile/commit-caterpillar.svg
-          theme: amber
-          frame: "true"
-          counter: "true"
-
-      - name: Check out pinned pixel-pet renderer
-        run: |
-          mkdir -p .build
-          git clone --quiet --filter=blob:none --no-checkout https://github.com/yukurash/commit-pet.git .build/commit-pet
-          git -C .build/commit-pet fetch --quiet --depth=1 origin fa9237298c252caad75b2f1fa9bb194675cc83ab
-          git -C .build/commit-pet checkout --quiet --detach fa9237298c252caad75b2f1fa9bb194675cc83ab
-
-      - name: Generate Glitch the pixel cat
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: |
-          node --version
-          node .build/commit-pet/src/generate.js --user KernelGhost-gif --species cat --name Glitch --theme en --out profile/commit-pet.svg
-
-      - name: Prepare accessible animated widgets
-        run: |
-          python3 scripts/prepare_profile_widgets.py
-          rm -rf .build
-
-      - name: Collect public repository evidence
-        run: python3 scripts/collect_pulse.py
-
-      - name: Render dark and light profile assets
-        run: python3 scripts/render_pulse.py --input profile/pulse-data.json --output-dir profile --readme README.md
-
-      - name: Render local project metrics cards
-        run: python3 scripts/render_profile_metrics.py --input profile/pulse-data.json --output-dir profile --readme README.md
-
-      - name: Exercise the fixture renderer
-        run: |
-          python3 scripts/render_pulse.py --input tests/fixtures/pulse.json --output-dir "$RUNNER_TEMP/pulse-fixture" --no-readme
-          test -s "$RUNNER_TEMP/pulse-fixture/engineering-pulse-dark.svg"
-          test -s "$RUNNER_TEMP/pulse-fixture/engineering-pulse-light.svg"
-
-      - name: Validate generated files and workflow policy
-        run: python3 scripts/validate_pulse.py
-
-      - name: Run deterministic tests
-        run: python3 -m unittest discover -s tests -v
-
-      - name: Commit only changed evidence
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/cache.json profile/pulse-data.json profile/engineering-pulse-dark.svg profile/engineering-pulse-light.svg profile/project-metrics-dark.svg profile/project-metrics-light.svg profile/commit-caterpillar.svg profile/commit-pet.svg README.md
-          if git diff --cached --quiet; then
-            echo "Evidence is unchanged; skipping commit."
-            exit 0
-          fi
-          git commit -m "chore: refresh profile widgets and repository pulse"
-          git push origin HEAD:main
-
-      - name: Package complete profile repository
-        if: github.event_name == 'push'
-        run: |
-          zip -q -r "$RUNNER_TEMP/KernelGhost-gif-main.zip" . -x "./.git/*" "./.git" "*/__pycache__/*" "*.pyc"
-          test -s "$RUNNER_TEMP/KernelGhost-gif-main.zip"
-
-      - name: Upload repository archive
-        if: github.event_name == 'push'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: KernelGhost-gif-main
-          path: ${{ runner.temp }}/KernelGhost-gif-main.zip
-          if-no-files-found: error
-          retention-days: 5
-          compression-level: 1
