@@ -45,14 +45,31 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Refresh Lantern streak and contribution cards
-        uses: SAPTARSHI-coder/readme-store@bdf66584aef2259f98f5ca3b8df84ae4dc2572cb
-        with:
-          user: KernelGhost-gif
-          world: lantern
-          cards: saga, graph
-          folder: assets
-          commit: true
+      - name: Regenerate Lantern streak and contribution SVGs
+        env:
+          REFRESH_KEY: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          curl --fail --location --silent --show-error --retry 3 --retry-delay 2 \
+            "https://readme-store.coldempire.de/saga?user=KernelGhost-gif&style=lantern&title=KernelGhost-gif&refresh=${REFRESH_KEY}" \
+            --output assets/saga.svg.tmp
+          curl --fail --location --silent --show-error --retry 3 --retry-delay 2 \
+            "https://readme-store.coldempire.de/graph?user=KernelGhost-gif&style=area&theme=lantern&refresh=${REFRESH_KEY}" \
+            --output assets/graph.svg.tmp
+          grep -q "<svg" assets/saga.svg.tmp
+          grep -q "<svg" assets/graph.svg.tmp
+          mv assets/saga.svg.tmp assets/saga.svg
+          mv assets/graph.svg.tmp assets/graph.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/saga.svg assets/graph.svg
+          if git diff --cached --quiet; then
+            echo "Lantern stats are unchanged; skipping commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh Lantern profile stats"
+          git push origin HEAD:main
 
   compile:
     needs: refresh-stats
@@ -84,12 +101,11 @@ jobs:
           counter: "true"
 
       - name: Check out pinned pixel-pet renderer
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          repository: yukurash/commit-pet
-          ref: fa9237298c252caad75b2f1fa9bb194675cc83ab
-          path: .build/commit-pet
-          persist-credentials: false
+        run: |
+          mkdir -p .build
+          git clone --quiet --filter=blob:none --no-checkout https://github.com/yukurash/commit-pet.git .build/commit-pet
+          git -C .build/commit-pet fetch --quiet --depth=1 origin fa9237298c252caad75b2f1fa9bb194675cc83ab
+          git -C .build/commit-pet checkout --quiet --detach fa9237298c252caad75b2f1fa9bb194675cc83ab
 
       - name: Generate Glitch the pixel cat
         env:
