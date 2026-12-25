@@ -31,11 +31,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-store.coldempire.de/saga?user=KernelGhost-gif&amp;style=lantern&amp;title=KernelGhost-gif" width="100%" alt="GitHub streak and statistics" />
+  <img src="assets/saga.svg" width="100%" alt="GitHub streak and statistics" />
 </p>
 
 <p align="center">
-  <img src="https://readme-store.coldempire.de/graph?user=KernelGhost-gif&amp;style=area&amp;theme=lantern" width="100%" alt="GitHub contributions" />
+  <img src="assets/graph.svg" width="100%" alt="GitHub contributions" />
 </p>
 
 <p align="center">
