@@ -94,7 +94,7 @@
 <rect x="440" y="675" width="104" height="24" rx="12" fill="#39c994" fill-opacity="0.14" stroke="#39c994" stroke-opacity="0.65"/>
 <text x="492" y="691" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="0.7" fill="#39c994">PASS</text>
 <text x="556" y="686" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#f0f5fb">2026-12-21</text>
-<text x="556" y="705" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#72869e">Record README section demos</text>
+<text x="556" y="705" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#72869e">Tell conformance and differ…</text>
 <text x="755" y="688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#f0f5fb">2026-12-21</text>
 <text x="755" y="706" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#72869e">377f57aa</text>
 <text x="985" y="688" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#f0f5fb">v0.3.8</text>

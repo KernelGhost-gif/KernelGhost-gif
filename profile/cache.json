@@ -89,16 +89,16 @@
           "workflow_runs": [
             {
               "conclusion": "success",
-              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485223",
-              "name": "Record README section demos",
-              "path": ".github/workflows/demo-recordings.yml",
+              "html_url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485426",
+              "name": "Tell conformance and differential fuzzing",
+              "path": ".github/workflows/race.yml",
               "run_started_at": "2026-12-21T12:33:07Z",
               "status": "completed",
-              "updated_at": "2026-12-21T12:38:52Z"
+              "updated_at": "2026-12-21T12:34:58Z"
             }
           ]
         },
-        "etag": "W/\"84dc4496f5d52d843e0d5a8c17a16dce291dd435a45ef40a63a76d064f6cbb79\""
+        "etag": "W/\"0fa10ae8390d64e3be007819c93413af59ff4c7336ca544657f7afe649abc43e\""
       }
     },
     "KernelGhost-gif/agent-engineering-toolkit": {
