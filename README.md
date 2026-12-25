@@ -1,12 +1,13 @@
 <!-- KernelGhost-gif · Lantern profile README -->
 
 <p align="center">
-  <img src="https://readme-store.coldempire.de/poster?style=lantern&amp;text=KernelGhost-gif&amp;sub=Linux+%7C+Coding+%7C+AI+%28Reinforcement+Learning%29+%7C+Testing+and+Breaking+Things.&amp;height=360&amp;scale=75&amp;title=logo" width="100%" alt="KernelGhost-gif. Linux | Coding | AI (Reinforcement Learning) | Testing and Breaking Things." />
+  <img src="https://readme-store.coldempire.de/poster?style=lantern&amp;text=KernelGhost-gif&amp;sub=Linux+%7C+Coding+%7C+AI%2FRL+%7C+Test+%26+Break&amp;height=360&amp;scale=75&amp;title=logo" width="100%" alt="KernelGhost-gif. Linux | Coding | AI (Reinforcement Learning) | Testing and Breaking Things." />
 </p>
+
+<p align="center"><strong>Linux · Coding · AI (Reinforcement Learning) · Testing and Breaking Things</strong></p>
 
 <p align="center">
   <a href="https://github.com/KernelGhost-gif"><img src="https://readme-store.coldempire.de/social?name=github&amp;style=quiet&amp;theme=lantern" alt="GitHub" /></a>
-  <a href="https://hits.sh/github.com/KernelGhost-gif/"><img src="https://hits.sh/github.com/KernelGhost-gif.svg?style=for-the-badge&amp;color=ef6b3b&amp;label=PROFILE+VIEWS" alt="Profile views" width="190" /></a>
 </p>
 
 <p align="center">
@@ -61,4 +62,8 @@
 
 <p align="center">
   <img src="https://readme-store.coldempire.de/typing?lines=Thanks+for+stopping+by%3BLinux+%7C+Coding+%7C+AI+%28Reinforcement+Learning%29+%7C+Testing+and+Breaking+Things.&amp;align=center&amp;width=840&amp;size=24&amp;theme=lantern" width="100%" alt="Thanks for stopping by — Linux | Coding | AI (Reinforcement Learning) | Testing and Breaking Things." />
+</p>
+
+<p align="center">
+  <a href="https://hits.sh/github.com/KernelGhost-gif/"><img src="https://hits.sh/github.com/KernelGhost-gif.svg?style=for-the-badge&amp;color=ef6b3b&amp;label=PROFILE+VIEWS" alt="Profile views" width="190" /></a>
 </p>
