@@ -3,6 +3,7 @@ name: Profile widgets and repository pulse
 on:
   schedule:
     - cron: "17 4 * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
     branches:
@@ -26,15 +27,49 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  refresh-stats:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      github.actor != 'github-actions[bot]' &&
+      (
+        github.event_name == 'push' ||
+        github.event_name == 'workflow_dispatch' ||
+        (github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *')
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Refresh Lantern streak and contribution cards
+        uses: SAPTARSHI-coder/readme-store@bdf66584aef2259f98f5ca3b8df84ae4dc2572cb
+        with:
+          user: KernelGhost-gif
+          world: lantern
+          cards: saga, graph
+          folder: assets
+          commit: true
+
   compile:
-    if: github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]'
+    needs: refresh-stats
+    if: >-
+      always() &&
+      needs.refresh-stats.result != 'failure' &&
+      needs.refresh-stats.result != 'cancelled' &&
+      github.ref == 'refs/heads/main' &&
+      github.actor != 'github-actions[bot]' &&
+      !(github.event_name == 'schedule' && github.event.schedule == '*/5 * * * *')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
           fetch-depth: 1
@@ -49,7 +84,7 @@ jobs:
           counter: "true"
 
       - name: Check out pinned pixel-pet renderer
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: yukurash/commit-pet
           ref: fa9237298c252caad75b2f1fa9bb194675cc83ab
@@ -109,7 +144,7 @@ jobs:
 
       - name: Upload repository archive
         if: github.event_name == 'push'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: KernelGhost-gif-main
           path: ${{ runner.temp }}/KernelGhost-gif-main.zip
