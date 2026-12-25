@@ -110,7 +110,7 @@
 .c49_2 { animation:kc49_2 15.2s linear infinite; }
 @keyframes kc49_3 { 0.0% { fill:#3d2f0e; } 44.029% { fill:#3d2f0e; } 44.079% { fill:#fff2c2; } 44.737% { fill:#fff2c2; } 46.711% { fill:#ffd257; } 50.658% { fill:#c99a1e; } 57.895% { fill:#7a5c14; } 74.95% { fill:#7a5c14; } 75.0% { fill:#1a1710; } 75.608% { fill:#1a1710; } 75.658% { fill:#fff2c2; } 76.316% { fill:#fff2c2; } 78.289% { fill:#ffd257; } 82.237% { fill:#c99a1e; } 89.474% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
 .c49_3 { animation:kc49_3 15.2s linear infinite; }
-@keyframes kc49_4 { 0.0% { fill:#3d2f0e; } 43.371% { fill:#3d2f0e; } 43.421% { fill:#fff2c2; } 44.079% { fill:#fff2c2; } 46.053% { fill:#ffd257; } 50.0% { fill:#c99a1e; } 57.237% { fill:#7a5c14; } 74.292% { fill:#7a5c14; } 74.342% { fill:#1a1710; } 74.95% { fill:#1a1710; } 75.0% { fill:#fff2c2; } 75.658% { fill:#fff2c2; } 77.632% { fill:#ffd257; } 81.579% { fill:#c99a1e; } 88.816% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+@keyframes kc49_4 { 0.0% { fill:#7a5c14; } 43.371% { fill:#7a5c14; } 43.421% { fill:#fff2c2; } 44.079% { fill:#fff2c2; } 46.053% { fill:#ffd257; } 50.0% { fill:#c99a1e; } 57.237% { fill:#7a5c14; } 74.292% { fill:#7a5c14; } 74.342% { fill:#1a1710; } 74.95% { fill:#1a1710; } 75.0% { fill:#fff2c2; } 75.658% { fill:#fff2c2; } 77.632% { fill:#ffd257; } 81.579% { fill:#c99a1e; } 88.816% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
 .c49_4 { animation:kc49_4 15.2s linear infinite; }
 @keyframes kc49_5 { 0.0% { fill:#3d2f0e; } 42.713% { fill:#3d2f0e; } 42.763% { fill:#fff2c2; } 43.421% { fill:#fff2c2; } 45.395% { fill:#ffd257; } 49.342% { fill:#c99a1e; } 56.579% { fill:#7a5c14; } 73.634% { fill:#7a5c14; } 73.684% { fill:#1a1710; } 74.292% { fill:#1a1710; } 74.342% { fill:#fff2c2; } 75.0% { fill:#fff2c2; } 76.974% { fill:#ffd257; } 80.921% { fill:#c99a1e; } 88.158% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
 .c49_5 { animation:kc49_5 15.2s linear infinite; }
@@ -148,7 +148,7 @@
 .c52_2 { animation:kc52_2 15.2s linear infinite; }
 @keyframes kc52_3 { 0.0% { fill:#3d2f0e; } 47.318000000000005% { fill:#3d2f0e; } 47.368% { fill:#fff2c2; } 48.026% { fill:#fff2c2; } 50.0% { fill:#ffd257; } 53.947% { fill:#c99a1e; } 61.184% { fill:#7a5c14; } 78.897% { fill:#7a5c14; } 78.947% { fill:#1a1710; } 80.21300000000001% { fill:#1a1710; } 80.263% { fill:#fff2c2; } 80.921% { fill:#fff2c2; } 82.895% { fill:#ffd257; } 86.842% { fill:#c99a1e; } 94.079% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
 .c52_3 { animation:kc52_3 15.2s linear infinite; }
-@keyframes kc52_4 { 0.0% { fill:#3d2f0e; } 46.661% { fill:#3d2f0e; } 46.711% { fill:#fff2c2; } 47.368% { fill:#fff2c2; } 49.342% { fill:#ffd257; } 53.289% { fill:#c99a1e; } 60.526% { fill:#7a5c14; } 78.239% { fill:#7a5c14; } 78.289% { fill:#1a1710; } 79.555% { fill:#1a1710; } 79.605% { fill:#fff2c2; } 80.263% { fill:#fff2c2; } 82.237% { fill:#ffd257; } 86.184% { fill:#c99a1e; } 93.421% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
+@keyframes kc52_4 { 0.0% { fill:#7a5c14; } 46.661% { fill:#7a5c14; } 46.711% { fill:#fff2c2; } 47.368% { fill:#fff2c2; } 49.342% { fill:#ffd257; } 53.289% { fill:#c99a1e; } 60.526% { fill:#7a5c14; } 78.239% { fill:#7a5c14; } 78.289% { fill:#1a1710; } 79.555% { fill:#1a1710; } 79.605% { fill:#fff2c2; } 80.263% { fill:#fff2c2; } 82.237% { fill:#ffd257; } 86.184% { fill:#c99a1e; } 93.421% { fill:#7a5c14; } 100% { fill:#7a5c14; } }
 .c52_4 { animation:kc52_4 15.2s linear infinite; }
 @keyframes m1 { 0% { opacity:0; } 0.0% { opacity:1; } 0.658% { opacity:0; } 100% { opacity:0; } }
 .m1 { animation:m1 15.2s steps(1,end) infinite; }
@@ -249,7 +249,6 @@
     <rect class="c0_0" x="16" y="26" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c0_1" x="16" y="40" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c0_2" x="16" y="54" width="11" height="11" rx="2.5" fill="#1a1710" />
-  <rect class="c0_3" x="16" y="68" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c1_0" x="30" y="26" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c1_1" x="30" y="40" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c1_2" x="30" y="54" width="11" height="11" rx="2.5" fill="#1a1710" />
@@ -590,7 +589,7 @@
   <rect class="c49_1" x="702" y="40" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c49_2" x="702" y="54" width="11" height="11" rx="2.5" fill="#1a1710" />
   <rect class="c49_3" x="702" y="68" width="11" height="11" rx="2.5" fill="#3d2f0e" />
-  <rect class="c49_4" x="702" y="82" width="11" height="11" rx="2.5" fill="#3d2f0e" />
+  <rect class="c49_4" x="702" y="82" width="11" height="11" rx="2.5" fill="#7a5c14" />
   <rect class="c49_5" x="702" y="96" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c49_6" x="702" y="110" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c50_0" x="716" y="26" width="11" height="11" rx="2.5" fill="#c99a1e" />
@@ -611,7 +610,8 @@
   <rect class="c52_1" x="744" y="40" width="11" height="11" rx="2.5" fill="#7a5c14" />
   <rect class="c52_2" x="744" y="54" width="11" height="11" rx="2.5" fill="#3d2f0e" />
   <rect class="c52_3" x="744" y="68" width="11" height="11" rx="2.5" fill="#3d2f0e" />
-  <rect class="c52_4" x="744" y="82" width="11" height="11" rx="2.5" fill="#3d2f0e" />
+  <rect class="c52_4" x="744" y="82" width="11" height="11" rx="2.5" fill="#7a5c14" />
+  <rect class="c52_5" x="744" y="96" width="11" height="11" rx="2.5" fill="#1a1710" />
   <text class="lab" x="44" y="14">jan</text>
   <text class="lab" x="100" y="14">feb</text>
   <text class="lab" x="156" y="14">mar</text>
@@ -632,52 +632,52 @@
   <rect x="679" y="132" width="11" height="11" rx="2.5" fill="#ffd257" />
   <text class="lab" x="701" y="141">more</text>
   <text class="lab" x="16" y="141">$ commits eaten:</text>
-  <text class="cnt m1" opacity="0" x="118" y="141">4/1250</text>
-  <text class="cnt m2" opacity="0" x="118" y="141">6/1250</text>
-  <text class="cnt m3" opacity="0" x="118" y="141">10/1250</text>
-  <text class="cnt m4" opacity="0" x="118" y="141">17/1250</text>
-  <text class="cnt m5" opacity="0" x="118" y="141">21/1250</text>
-  <text class="cnt m6" opacity="0" x="118" y="141">28/1250</text>
-  <text class="cnt m7" opacity="0" x="118" y="141">33/1250</text>
-  <text class="cnt m8" opacity="0" x="118" y="141">35/1250</text>
-  <text class="cnt m9" opacity="0" x="118" y="141">42/1250</text>
-  <text class="cnt m10" opacity="0" x="118" y="141">51/1250</text>
-  <text class="cnt m11" opacity="0" x="118" y="141">62/1250</text>
-  <text class="cnt m12" opacity="0" x="118" y="141">63/1250</text>
-  <text class="cnt m13" opacity="0" x="118" y="141">67/1250</text>
-  <text class="cnt m14" opacity="0" x="118" y="141">68/1250</text>
-  <text class="cnt m15" opacity="0" x="118" y="141">70/1250</text>
-  <text class="cnt m16" opacity="0" x="118" y="141">77/1250</text>
-  <text class="cnt m17" opacity="0" x="118" y="141">83/1250</text>
-  <text class="cnt m18" opacity="0" x="118" y="141">96/1250</text>
-  <text class="cnt m19" opacity="0" x="118" y="141">113/1250</text>
-  <text class="cnt m20" opacity="0" x="118" y="141">120/1250</text>
-  <text class="cnt m21" opacity="0" x="118" y="141">122/1250</text>
-  <text class="cnt m22" opacity="0" x="118" y="141">141/1250</text>
-  <text class="cnt m23" opacity="0" x="118" y="141">164/1250</text>
-  <text class="cnt m24" opacity="0" x="118" y="141">166/1250</text>
-  <text class="cnt m25" opacity="0" x="118" y="141">167/1250</text>
-  <text class="cnt m26" opacity="0" x="118" y="141">202/1250</text>
-  <text class="cnt m27" opacity="0" x="118" y="141">212/1250</text>
-  <text class="cnt m28" opacity="0" x="118" y="141">218/1250</text>
-  <text class="cnt m29" opacity="0" x="118" y="141">250/1250</text>
-  <text class="cnt m30" opacity="0" x="118" y="141">301/1250</text>
-  <text class="cnt m31" opacity="0" x="118" y="141">354/1250</text>
-  <text class="cnt m32" opacity="0" x="118" y="141">366/1250</text>
-  <text class="cnt m33" opacity="0" x="118" y="141">386/1250</text>
-  <text class="cnt m34" opacity="0" x="118" y="141">396/1250</text>
-  <text class="cnt m35" opacity="0" x="118" y="141">402/1250</text>
-  <text class="cnt m36" opacity="0" x="118" y="141">447/1250</text>
-  <text class="cnt m37" opacity="0" x="118" y="141">475/1250</text>
-  <text class="cnt m38" opacity="0" x="118" y="141">486/1250</text>
-  <text class="cnt m39" opacity="0" x="118" y="141">491/1250</text>
-  <text class="cnt m40" opacity="0" x="118" y="141">608/1250</text>
-  <text class="cnt m41" opacity="0" x="118" y="141">612/1250</text>
-  <text class="cnt m42" opacity="0" x="118" y="141">613/1250</text>
-  <text class="cnt m43" opacity="0" x="118" y="141">825/1250</text>
-  <text class="cnt m44" opacity="0" x="118" y="141">919/1250</text>
-  <text class="cnt m45" opacity="0" x="118" y="141">1033/1250</text>
-  <text class="cnt m46" opacity="0" x="118" y="141">1087/1250</text>
-  <text class="cnt m47" opacity="0" x="118" y="141">1250/1250</text>
+  <text class="cnt m1" opacity="0" x="118" y="141">4/1258</text>
+  <text class="cnt m2" opacity="0" x="118" y="141">6/1258</text>
+  <text class="cnt m3" opacity="0" x="118" y="141">10/1258</text>
+  <text class="cnt m4" opacity="0" x="118" y="141">17/1258</text>
+  <text class="cnt m5" opacity="0" x="118" y="141">21/1258</text>
+  <text class="cnt m6" opacity="0" x="118" y="141">28/1258</text>
+  <text class="cnt m7" opacity="0" x="118" y="141">33/1258</text>
+  <text class="cnt m8" opacity="0" x="118" y="141">35/1258</text>
+  <text class="cnt m9" opacity="0" x="118" y="141">42/1258</text>
+  <text class="cnt m10" opacity="0" x="118" y="141">51/1258</text>
+  <text class="cnt m11" opacity="0" x="118" y="141">62/1258</text>
+  <text class="cnt m12" opacity="0" x="118" y="141">63/1258</text>
+  <text class="cnt m13" opacity="0" x="118" y="141">67/1258</text>
+  <text class="cnt m14" opacity="0" x="118" y="141">68/1258</text>
+  <text class="cnt m15" opacity="0" x="118" y="141">70/1258</text>
+  <text class="cnt m16" opacity="0" x="118" y="141">77/1258</text>
+  <text class="cnt m17" opacity="0" x="118" y="141">83/1258</text>
+  <text class="cnt m18" opacity="0" x="118" y="141">96/1258</text>
+  <text class="cnt m19" opacity="0" x="118" y="141">113/1258</text>
+  <text class="cnt m20" opacity="0" x="118" y="141">120/1258</text>
+  <text class="cnt m21" opacity="0" x="118" y="141">122/1258</text>
+  <text class="cnt m22" opacity="0" x="118" y="141">141/1258</text>
+  <text class="cnt m23" opacity="0" x="118" y="141">164/1258</text>
+  <text class="cnt m24" opacity="0" x="118" y="141">166/1258</text>
+  <text class="cnt m25" opacity="0" x="118" y="141">167/1258</text>
+  <text class="cnt m26" opacity="0" x="118" y="141">202/1258</text>
+  <text class="cnt m27" opacity="0" x="118" y="141">212/1258</text>
+  <text class="cnt m28" opacity="0" x="118" y="141">218/1258</text>
+  <text class="cnt m29" opacity="0" x="118" y="141">250/1258</text>
+  <text class="cnt m30" opacity="0" x="118" y="141">301/1258</text>
+  <text class="cnt m31" opacity="0" x="118" y="141">354/1258</text>
+  <text class="cnt m32" opacity="0" x="118" y="141">366/1258</text>
+  <text class="cnt m33" opacity="0" x="118" y="141">386/1258</text>
+  <text class="cnt m34" opacity="0" x="118" y="141">396/1258</text>
+  <text class="cnt m35" opacity="0" x="118" y="141">402/1258</text>
+  <text class="cnt m36" opacity="0" x="118" y="141">457/1258</text>
+  <text class="cnt m37" opacity="0" x="118" y="141">485/1258</text>
+  <text class="cnt m38" opacity="0" x="118" y="141">496/1258</text>
+  <text class="cnt m39" opacity="0" x="118" y="141">501/1258</text>
+  <text class="cnt m40" opacity="0" x="118" y="141">618/1258</text>
+  <text class="cnt m41" opacity="0" x="118" y="141">622/1258</text>
+  <text class="cnt m42" opacity="0" x="118" y="141">623/1258</text>
+  <text class="cnt m43" opacity="0" x="118" y="141">834/1258</text>
+  <text class="cnt m44" opacity="0" x="118" y="141">928/1258</text>
+  <text class="cnt m45" opacity="0" x="118" y="141">1042/1258</text>
+  <text class="cnt m46" opacity="0" x="118" y="141">1095/1258</text>
+  <text class="cnt m47" opacity="0" x="118" y="141">1258/1258</text>
   <rect x="1" y="1" width="769" height="149" rx="12" fill="none" stroke="#4d3d16" />
 </svg>

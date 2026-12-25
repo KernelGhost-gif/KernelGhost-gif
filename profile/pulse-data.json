@@ -49,8 +49,8 @@
       "ci": {
         "source": "actions",
         "state": "failure",
-        "updated_at": "2026-12-24T08:53:15Z",
-        "url": "https://github.com/KernelGhost-gif/lunaos/actions/runs/51549609265",
+        "updated_at": "2026-12-25T09:02:47Z",
+        "url": "https://github.com/Luna-Not-Unix/lunaos/actions/runs/51759539117",
         "workflow": "LunaOS nightly deep fuzz"
       },
       "default_branch": "main",
@@ -58,7 +58,7 @@
         "date": "2026-12-24T05:22:24Z",
         "message": "docs(lunacore): clarify canary page-table reuse",
         "sha": "7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c",
-        "url": "https://github.com/KernelGhost-gif/lunaos/commit/7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c"
+        "url": "https://github.com/Luna-Not-Unix/lunaos/commit/7053e16fb338c87235bd7fa1760b80f2528d942a859e69c9b15215d5309fdc8c"
       },
       "name": "LunaOS",
       "release": null,
