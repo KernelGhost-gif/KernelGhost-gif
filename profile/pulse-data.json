@@ -115,9 +115,9 @@
       "ci": {
         "source": "actions",
         "state": "success",
-        "updated_at": "2026-12-21T12:34:58Z",
-        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485426",
-        "workflow": "Tell conformance and differential fuzzing"
+        "updated_at": "2026-12-21T12:38:52Z",
+        "url": "https://github.com/KernelGhost-gif/Tell-Code/actions/runs/50801485223",
+        "workflow": "Record README section demos"
       },
       "default_branch": "main",
       "last_commit": {
